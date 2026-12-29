@@ -1,0 +1,81 @@
+# Mots d'Argentine et du Nord-Ouest ajoutés au paquet de départ, placés dès le niveau indiqué.
+# niveau | mot | sens (réponses acceptées /) | note
+A1 | con vos | avec toi | *Quiero ir con vos.* Ailleurs : *contigo*.
+A1 | la cuadra | pâté de maisons / cent mètres de rue | *Queda a tres cuadras* : c'est à trois rues d'ici.
+A1 | che | hé / dis | Pour appeler ou attirer l'attention : *Che, ¿vamos?*
+A2 | la valija | valise | Espagne : *la maleta*.
+A2 | la cartera | sac à main | Espagne : *el bolso*.
+A2 | la gaseosa | soda / boisson gazeuse | Espagne : *el refresco*.
+A2 | la soda | eau gazeuse | ≠ soda sucré : *la gaseosa*.
+A2 | el termo | thermos | Il accompagne toujours le maté.
+A2 | la medialuna | croissant | Plus petite et plus sucrée qu'un croissant français.
+A2 | la factura | viennoiserie / facture | *Una docena de facturas* : une douzaine de viennoiseries.
+A2 | el zapallo | courge / potiron | Espagne : *la calabaza*. Le mot vient du quechua.
+A2 | el morrón | poivron | Espagne : *el pimiento*.
+A2 | la arveja | petit pois | Espagne : *el guisante*.
+A2 | el chancho | cochon / porc | Neutre : *el cerdo*.
+A2 | el bife | steak / bifteck | Espagne : *el filete*.
+A2 | la batata | patate douce | Espagne : *el boniato*, *la batata*.
+A2 | el dulce de leche | confiture de lait | Sur les tartines, dans les gâteaux et les alfajores.
+A2 | el remís | voiture avec chauffeur / taxi réservé | On le commande par téléphone ou dans une agence.
+A2 | la verdulería | primeur / marchand de légumes | On y achète fruits et légumes.
+A2 | la secundaria | école secondaire / lycée | Du collège à la fin du lycée.
+A2 | la primaria | école primaire | *Ir a la primaria* : être à l'école primaire.
+A2 | el cuaderno | cahier | *El cuaderno de tareas* : le cahier de devoirs.
+A2 | la lapicera | stylo | Aussi *la birome*. Espagne : *el bolígrafo*.
+A2 | el foco | ampoule | À Buenos Aires, on dit plutôt *la lamparita*. Espagne : *la bombilla*.
+A2 | el tacho | poubelle | *Tiralo al tacho* : jette-le à la poubelle.
+A2 | el pasto | herbe / gazon | Espagne : *el césped*, *la hierba*.
+A2 | la siesta | sieste | À Salta, beaucoup de magasins ferment à l'heure de la sieste.
+A2 | la nena | petite fille / fillette | Au masculin : *el nene*.
+A2 | la cancha | terrain / stade | *La cancha de fútbol* : le terrain de foot. Mot d'origine quechua.
+A2 | las ojotas | tongs | Espagne : *las chanclas*. Mot d'origine quechua.
+A2 | el pochoclo | pop-corn | Espagne : *las palomitas*.
+A2 | la ferretería | quincaillerie | On y achète clous, peinture, outils.
+B1 | el laburo | boulot / travail | Familier. Neutre : *el trabajo*.
+B1 | la changa | petit boulot | *Hacer changas* : vivre de petits boulots.
+B1 | la guita | fric / argent | Familier. *No tengo guita*.
+B1 | el boliche | boîte de nuit / discothèque | *Salir al boliche* : sortir en boîte.
+B1 | la fiaca | flemme / paresse | *Me da fiaca* : j'ai la flemme.
+B1 | la bronca | colère | *Me da bronca* : ça m'énerve.
+B1 | bancar | supporter / soutenir | *No lo banco* : je ne le supporte pas. *Te banco* : je te soutiens.
+B1 | la macana | bêtise / erreur | *¡Qué macana!* : quel dommage !
+B1 | la pavada | bêtise / broutille | *Decir pavadas* : dire des bêtises.
+B1 | trucho | faux / contrefait | *Un billete trucho* : un faux billet.
+B1 | el hincha | supporter / fan | *Los hinchas de Boca*. L'ensemble : *la hinchada*.
+B1 | el arquero | gardien de but | Espagne : *el portero*.
+B1 | el changuito | chariot / caddie | À Salta, *changuito* veut aussi dire petit garçon.
+B1 | el colectivero | chauffeur de bus | De *colectivo*.
+B1 | la peña | soirée folklorique | On y mange, on y chante, on y danse. À Salta, la rue Balcarce en est pleine.
+B1 | la zamba | danse du foulard / zamba | Danse en couple du folklore argentin, avec un foulard. ≠ la samba brésilienne.
+B1 | la copla | couplet chanté / couplet | On la chante avec une *caja* (petit tambour) dans le Nord-Ouest.
+B1 | el bombo | grosse caisse / tambour | *El bombo legüero* donne le rythme des zambas et des chacareras.
+B1 | la artesanía | artisanat | *Una feria de artesanías* : un marché d'artisanat.
+B1 | el adobe | brique de terre crue | Beaucoup de maisons de la Quebrada sont en *adobe*.
+B1 | el barro | boue | *Estoy lleno de barro* : je suis plein de boue.
+B1 | la cabra | chèvre | Le petit : *el cabrito*.
+B1 | la vicuña | vigogne | Animal sauvage de la puna, à la laine très fine.
+B1 | el cardón | grand cactus / cactus candélabre | Le cactus géant des Vallées Calchaquíes et de la Quebrada.
+B1 | el arroyo | ruisseau | *Cruzar el arroyo* : traverser le ruisseau.
+B1 | el granizo | grêle | *Cayó granizo* : il a grêlé.
+B1 | el carnaval | carnaval | Dans le Nord-Ouest, on y « déterre » le diable de la fête.
+B1 | la tonada | accent régional / accent | *La tonada salteña* : l'accent de Salta. Le signe écrit se dit *la tilde*.
+B1 | la guagua | bébé | Nord-Ouest argentin, du quechua. Aux Caraïbes, c'est un bus.
+B1 | churo | chouette / joli | Nord-Ouest argentin : *¡Qué churo!*
+B1 | la yapa | petit supplément / petit plus | Ce que le marchand ajoute gratuitement. Mot d'origine quechua.
+B2 | la municipalidad | mairie | Espagne : *el ayuntamiento*.
+B2 | el intendente | maire | Espagne : *el alcalde*.
+B2 | el quesillo | fromage frais étiré / fromage frais | Spécialité du Nord-Ouest, servie avec du miel ou du *cayote*.
+B2 | el membrillo | coing | *Dulce de membrillo* : pâte de coing.
+B2 | el ahijado | filleul | *El padrino y su ahijado*.
+B2 | el compadre | compère / parrain de mon enfant | Lien très fort dans le Nord-Ouest.
+B2 | la alpargata | espadrille | Chaussure des gauchos.
+B2 | la vincha | bandeau / serre-tête | Mot d'origine quechua.
+B2 | el sorbete | paille | Pour boire. Espagne : *la pajita*. Pour le maté : *la bombilla*.
+B2 | el quilombo | bazar / bordel | Très familier, grossier selon le ton. Plus doux : *un lío*.
+B2 | la chicha | boisson de maïs fermenté | Boisson andine de fête.
+B2 | la chala | feuille de maïs | On y enveloppe les humitas et les tamales.
+B2 | el charqui | viande séchée | Mot d'origine quechua, il a donné l'anglais *jerky*.
+B2 | la apacheta | tas de pierres sacré | Au bord des chemins de montagne, en offrande à la Pachamama.
+B2 | el coyuyo | cigale | Mot du Nord-Ouest.
+B2 | machado | ivre / soûl | Nord-Ouest argentin. *Macharse* : se soûler.

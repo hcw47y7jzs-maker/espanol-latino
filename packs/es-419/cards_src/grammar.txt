@@ -1,0 +1,152 @@
+# Petites cartes de leçon : point | titre | exemple, [mot mis en valeur] | traduction | note courte
+a1-genero | Masculin en -o, féminin en -a | un chic[o], una chic[a] | un garçon, une fille | Le plus souvent, la dernière lettre donne le genre.
+a1-genero | Attention aux mots en -ma | [el] problema, [el] tema | le problème, le thème | Ils finissent en -a mais sont masculins. Et la main se dit la mano.
+a1-genero | Le pluriel : -s ou -es | dos empanada[s], dos ciudad[es] | deux empanadas, deux villes | Voyelle : on ajoute -s. Consonne : on ajoute -es.
+a1-articulos | El, la, los, las | [el] cerro, [la] peña | la montagne, la soirée folklorique | Apprends toujours le mot avec son article.
+a1-articulos | « Des » se dit souvent... rien | Compré empanadas. | J'ai acheté des empanadas. | Pas d'article pour une quantité indéfinie.
+a1-articulos | Le dimanche, le lundi | [Los] domingos hay feria. | Le dimanche, il y a un marché. | Los pour une habitude, el pour un jour précis.
+a1-adjetivos | L'adjectif s'accorde | una casa blanc[a] | une maison blanche | Comme en français : masculin, féminin, pluriel.
+a1-adjetivos | Il se place après le nom | un vino [salteño] | un vin de Salta | Presque toujours après, surtout pour l'origine et la couleur.
+a1-adjetivos | Buen et gran, plus courts devant | un [buen] amigo | un bon ami | Bueno devient buen, grande devient gran.
+a1-ser-estar | Ser dit ce que c'est | Yo [soy] de Francia. | Je viens de France. | Origine, métier, caractère, heure.
+a1-ser-estar | Estar dit où ça se trouve | Salta [está] en el norte de Argentina. | Salta est dans le nord de l'Argentine. | Une personne ou une chose dans un lieu.
+a1-ser-estar | Estar dit aussi comment ça va | Hoy [estoy] muy cansado. | Aujourd'hui, je suis très fatigué. | L'état du moment, l'humeur, la santé.
+a1-ser-estar | Le piège : un événement | La fiesta [es] en mi casa. | La fête a lieu chez moi. | Quand « être » veut dire « avoir lieu », c'est ser.
+a1-hay | Hay : il y a | [Hay] una farmacia en la esquina. | Il y a une pharmacie au coin. | Un seul mot, au singulier comme au pluriel.
+a1-hay | Está : le voilà | La farmacia [está] en la esquina. | La pharmacie est au coin. | Avec el, la, mi : on sait de quoi on parle, donc estar.
+a1-hay | La question du voyageur | ¿[Hay] un cajero por acá? | Il y a un distributeur par ici ? | Por acá : dans le coin. Très argentin.
+a1-preguntas | Deux points d'interrogation | [¿]Dónde queda la plaza[?] | Où se trouve la place ? | Un à l'envers au début, un à l'endroit à la fin.
+a1-preguntas | Les mots de question portent un accent | ¿[Cuánto] sale? | Combien ça coûte ? | Qué, quién, dónde, cuándo, cómo, cuánto.
+a1-preguntas | Dire non : un seul mot | [No] entiendo. | Je ne comprends pas. | No devant le verbe, et c'est tout.
+a1-posesivos | Mi, tu, su | [mi] hermana, [tu] casa | ma sœur, ta maison | Pas de masculin ni de féminin : mi hermano, mi hermana.
+a1-posesivos | Avec vos, on dit tu | ¿Vos y [tu] familia son de Salta? | Toi et ta famille, vous êtes de Salta ? | Vos change le verbe, pas le possessif.
+a1-posesivos | Su a plusieurs sens | [su] auto | sa voiture, votre voiture, leur voiture | Pour préciser : el auto de ella, el auto de ustedes.
+a1-demostrativos | Este, ese, aquel | [este] mate, [ese] mate, [aquel] mate | ce maté-ci, ce maté-là, ce maté là-bas | Près de moi, près de toi, loin de nous deux.
+a1-demostrativos | Eso : ça | ¿Qué es [eso]? | C'est quoi, ça ? | Pour une chose qu'on ne sait pas nommer.
+a1-demostrativos | Acá et allá | Vení para [acá]. | Viens par ici. | En Argentine, acá remplace presque toujours aquí.
+a1-gustar | Gustar marche à l'envers | Me [gusta] el folclore. | J'aime le folklore. | Mot à mot : le folklore me plaît.
+a1-gustar | Au pluriel si la chose est au pluriel | Me [gustan] las empanadas. | J'aime les empanadas. | C'est la chose qui commande le verbe.
+a1-gustar | A mí, a vos, a él | [A vos] te gusta el mate. | Toi, tu aimes le maté. | Me, te, le, nos, les : à qui ça plaît.
+a2-od | Lo, la, los, las | —¿Y el mate? —[Lo] traigo yo. | —Et le maté ? —Je l'apporte. | Ils remplacent la chose déjà nommée.
+a2-od | Pour une personne aussi | A Juan [lo] vi ayer. | Juan, je l'ai vu hier. | En Argentine, lo pour un homme. Pas de le ici.
+a2-od | Devant le verbe | [La] quiero mucho. | Je l'aime beaucoup. | Le pronom passe avant le verbe conjugué.
+a2-oi | Le et les : à lui, à elle, à eux | [Le] doy un regalo a mi mamá. | J'offre un cadeau à ma mère. | On garde le même si la personne est nommée après.
+a2-oi | Le + lo devient se lo | [Se lo] di ayer. | Je le lui ai donné hier. | Deux pronoms en l ne se suivent jamais.
+a2-oi | L'ordre : la personne, puis la chose | ¿[Me lo] prestás? | Tu me le prêtes ? | Me lo, te lo, se lo, nos lo.
+a2-posicion | Collé à l'infinitif | Quiero comprar[lo]. | Je veux l'acheter. | Ou devant tout : Lo quiero comprar.
+a2-posicion | Collé à l'ordre | Decí[me] la verdad. | Dis-moi la vérité. | Avec vos : decime, contame, esperame, sans accent écrit.
+a2-posicion | Devant l'interdiction | No [me] digas. | Ne me dis pas. | Avec no, le pronom repasse devant.
+a2-reflexivos | Me, te, se, nos | [Me] levanto a las siete. | Je me lève à sept heures. | Comme en français : le pronom suit la personne.
+a2-reflexivos | Avec vos : te | ¿A qué hora [te] acostás? | À quelle heure tu te couches ? | Le verbe prend la forme vos, le pronom reste te.
+a2-reflexivos | Parfois, le sens change | Me [voy]. | Je m'en vais. | Ir : aller. Irse : partir.
+a2-a-personal | Un petit a devant une personne | Busco [a] mi hermano. | Je cherche mon frère. | Pour une chose, rien : busco mi celular.
+a2-a-personal | A + el devient al | Conozco [al] profesor. | Je connais le professeur. | La seule contraction, avec del.
+a2-a-personal | Aussi pour l'animal aimé | Paseo [a] mi perro. | Je promène mon chien. | On le traite comme quelqu'un.
+a2-comparativos | Más que, menos que | Salta es [más] linda [que] Buenos Aires. | Salta est plus belle que Buenos Aires. | Et mejor, peor : meilleur, pire.
+a2-comparativos | Tan como | Es [tan] alto [como] vos. | Il est aussi grand que toi. | Aussi... que.
+a2-comparativos | Re : très, à l'argentine | Está [re] rico. | C'est super bon. | À l'oral, partout et tout le temps.
+a2-perifrasis | Ir a : le futur de tous les jours | [Voy a] viajar a Cachi. | Je vais aller à Cachi. | N'oublie pas le a.
+a2-perifrasis | Tener que : il faut | [Tenés que] probar el locro. | Tu dois goûter le locro. | Avec que, toujours.
+a2-perifrasis | Estar + -ando, -iendo | Estoy cocin[ando]. | Je suis en train de cuisiner. | L'action se passe maintenant.
+a2-indefinidos | Algo et nada | ¿Querés [algo]? | Tu veux quelque chose ? | La réponse : No, nada, gracias.
+a2-indefinidos | Alguien et nadie | No vino [nadie]. | Personne n'est venu. | Nadie après le verbe demande no devant.
+a2-indefinidos | Algún et ningún | No tengo [ningún] problema. | Je n'ai aucun problème. | Plus courts devant un nom masculin.
+a2-por-para | Para : le but, la destination | Esto es [para] vos. | C'est pour toi. | Pense à une flèche qui arrive.
+a2-por-para | Por : la cause, le chemin | Gracias [por] todo. | Merci pour tout. | Pense à ce qui explique ou à ce qu'on traverse.
+a2-por-para | La durée et le moment | [por] la mañana, [a la] mañana | le matin | À Salta comme à Buenos Aires, on dit souvent a la mañana.
+a2-preposiciones | En : dans, à, sur | Estoy [en] Salta. | Je suis à Salta. | Pas de mouvement : en.
+a2-preposiciones | A : vers | Voy [a] Salta. | Je vais à Salta. | Mouvement : a.
+a2-preposiciones | Hace : il y a | Llegué [hace] dos días. | Je suis arrivé il y a deux jours. | Hace + une durée.
+b1-subj-forma | On échange les voyelles | hablar, que habl[e] | parler, qu'il parle | -ar prend e ; -er et -ir prennent a.
+b1-subj-forma | On part de yo | tengo, que [tenga] | j'ai, qu'il ait | Tengo, hago, digo donnent tenga, haga, diga.
+b1-subj-forma | Avec vos, deux formes | que vos [vengas] | que tu viennes | À l'écrit surtout vengas ; à l'oral, tu entendras aussi vengás.
+b1-subj-deseo | Vouloir que | Quiero que [vengas]. | Je veux que tu viennes. | Deux personnes différentes : que + subjonctif.
+b1-subj-deseo | Une seule personne : infinitif | Quiero [venir]. | Je veux venir. | Le même sujet, pas de subjonctif.
+b1-subj-deseo | Ojalá : pourvu que | ¡Ojalá no [llueva]! | Pourvu qu'il ne pleuve pas ! | Toujours suivi du subjonctif.
+b1-subj-emocion | Une émotion : subjonctif | Me alegra que [estés] acá. | Je suis content que tu sois là. | Joie, peur, surprise, regret.
+b1-subj-emocion | Es bueno que | Es bueno que [practiques]. | C'est bien que tu pratiques. | Un avis sur un fait : subjonctif aussi.
+b1-subj-emocion | Qué lástima que | Qué lástima que no [puedas] venir. | Quel dommage que tu ne puisses pas venir. | Pareil qu'en français.
+b1-subj-duda | Croire : indicatif | Creo que [viene]. | Je crois qu'il vient. | Creo, pienso, me parece : c'est affirmé.
+b1-subj-duda | Ne pas croire : subjonctif | No creo que [venga]. | Je ne crois pas qu'il vienne. | Le non fait tout basculer.
+b1-subj-duda | Quizás, tal vez | Quizás [llueva]. | Il va peut-être pleuvoir. | Les deux modes existent ; le subjonctif doute plus.
+b1-subj-tiempo | Cuando + futur : subjonctif | Cuando [llegues], llamame. | Quand tu arriveras, appelle-moi. | Le français met un futur, l'espagnol jamais.
+b1-subj-tiempo | Cuando + habitude : indicatif | Cuando [llego], tomo mate. | Quand j'arrive, je bois un maté. | C'est réel, ça arrive toujours.
+b1-subj-tiempo | Para que | Te lo digo para que [sepas]. | Je te le dis pour que tu saches. | Toujours le subjonctif.
+b1-relativos | Que, pour presque tout | La chica [que] canta es de Salta. | La fille qui chante est de Salta. | Qui et que se disent tous les deux que.
+b1-relativos | Ce qui, ce que : lo que | [Lo que] decís es verdad. | Ce que tu dis est vrai. | Deux mots, sans accent.
+b1-relativos | Donde : où | El pueblo [donde] nací es chico. | Le village où je suis né est petit. | Pour un lieu.
+b1-ser-estar-2 | Ser rico, estar rico | El locro [está] rico. | Le locro est délicieux. | Es rico, d'une personne : il est riche.
+b1-ser-estar-2 | Ser listo, estar listo | ¿[Estás] listo? | Tu es prêt ? | Es listo : il est malin.
+b1-ser-estar-2 | Ser aburrido, estar aburrido | [Estoy] aburrido. | Je m'ennuie. | Soy aburrido : je suis ennuyeux !
+b1-perfecto | Haber + participe | Nunca [he visto] la nieve. | Je n'ai jamais vu la neige. | He, has, ha, hemos, han.
+b1-perfecto | À Salta, on l'entend plus | ¿Ya [has comido]? | Tu as déjà mangé ? | À Buenos Aires, on dit surtout ¿Ya comiste?
+b1-perfecto | Avant un autre passé : había | Cuando llegué, ya [había] empezado. | Quand je suis arrivé, ça avait déjà commencé. | Había + participe : le plus-que-parfait.
+b1-estilo-indirecto | Rapporter au présent | Dice que [viene]. | Il dit qu'il vient. | Rien ne change.
+b1-estilo-indirecto | Rapporter au passé | Dijo que [venía]. | Il a dit qu'il venait. | Le présent devient imparfait.
+b1-estilo-indirecto | Rapporter un ordre | Me dijo que lo [esperara]. | Il m'a dit de l'attendre. | Que + subjonctif, là où le français dit « de ».
+b1-se-impersonal | Se : on | Acá [se] come bien. | Ici, on mange bien. | La façon la plus simple de dire « on ».
+b1-se-impersonal | Le verbe suit la chose | [Se venden] empanadas. | On vend des empanadas. | Empanadas est au pluriel, venden aussi.
+b1-se-impersonal | Pour une règle | No [se] puede fumar. | On ne peut pas fumer. | Se puede, se debe, se dice.
+b2-subj-imperfecto | On part de ellos au passé | hablaron, que habla[ra] | ils parlèrent, qu'il parlât | Enlève -ron, ajoute -ra.
+b2-subj-imperfecto | Après un verbe au passé | Quería que [vinieras]. | Je voulais que tu viennes. | Principal au passé, subjonctif imparfait.
+b2-subj-imperfecto | Pour être poli | [Quisiera] un café. | Je voudrais un café. | La formule la plus courtoise.
+b2-condicionales | Possible : si + présent | Si [querés], vamos a la peña. | Si tu veux, on va à la peña. | Comme en français.
+b2-condicionales | Imaginaire : si + -ra | Si [tuviera] plata, viajaría. | Si j'avais de l'argent, je voyagerais. | Le français met l'imparfait, l'espagnol le subjonctif.
+b2-condicionales | Trop tard : si hubiera | Si [hubiera sabido], no habría ido. | Si j'avais su, je n'y serais pas allé. | Pour refaire le passé.
+b2-subj-relativo | Je le connais : indicatif | Busco al chico que [habla] francés. | Je cherche le garçon qui parle français. | Il existe, je sais qui c'est.
+b2-subj-relativo | Je le cherche encore : subjonctif | Busco a alguien que [hable] francés. | Je cherche quelqu'un qui parle français. | Je ne sais pas s'il existe.
+b2-subj-relativo | Personne : subjonctif | No conozco a nadie que [cocine] mejor. | Je ne connais personne qui cuisine mieux. | Nadie, nada, ninguno.
+b2-concesivas | Aunque + indicatif | Aunque [llueve], salgo. | Il pleut, mais je sors quand même. | Un fait : il pleut vraiment.
+b2-concesivas | Aunque + subjonctif | Aunque [llueva], salgo. | Même s'il pleut, je sors. | Une hypothèse : on verra bien.
+b2-concesivas | A pesar de | [A pesar de] la lluvia, salimos. | Malgré la pluie, nous sommes sortis. | Suivi d'un nom ou d'un infinitif.
+b2-perifrasis | Seguir + -ando : encore | [Sigo] viviendo en Salta. | J'habite toujours à Salta. | Continuer à.
+b2-perifrasis | Volver a : refaire | [Volvé a] llamar mañana. | Rappelle demain. | Le « re- » du français.
+b2-perifrasis | Estar por : être sur le point de | [Estoy por] salir. | Je suis sur le point de sortir. | Très argentin. Ailleurs, le sens peut changer.
+b2-cambio | Ponerse : une émotion | Se [puso] contento. | Il est devenu tout content. | Passager.
+b2-cambio | Hacerse : un choix, un métier | Se [hizo] médico. | Il est devenu médecin. | Avec le temps et l'effort.
+b2-cambio | Quedarse : un résultat | Se [quedó] dormido. | Il s'est endormi. | L'état qui reste après.
+b2-pasiva | Ser + participe | La iglesia [fue construida] en 1700. | L'église a été construite en 1700. | Surtout à l'écrit.
+b2-pasiva | À l'oral, plutôt se | La casa [se construyó] rápido. | La maison a été construite vite. | Plus naturel.
+b2-pasiva | Estar + participe : le résultat | La puerta [está cerrada]. | La porte est fermée. | L'action est finie, on voit l'état.
+b2-se-involuntario | Ce n'est pas ma faute | [Se me] cayó el mate. | J'ai fait tomber le maté. | Mot à mot : le maté m'est tombé.
+b2-se-involuntario | J'ai oublié | [Se me] olvidó. | J'ai oublié. | Ça s'est oublié à moi.
+b2-se-involuntario | Le verbe suit la chose | Se me [perdieron] las llaves. | J'ai perdu mes clés. | Las llaves : pluriel, donc perdieron.
+b2-regimen | Pensar en | Pienso [en] vos. | Je pense à toi. | Pas a, mais en.
+b2-regimen | Soñar con | Soñé [con] el mar. | J'ai rêvé de la mer. | Pas de, mais con.
+b2-regimen | Depender de | Depende [del] clima. | Ça dépend du temps. | Celui-là est comme en français.
+b2-por-para-2 | Por las dudas : au cas où | Llevá un abrigo, [por las dudas]. | Prends un manteau, au cas où. | Très argentin. Ailleurs : por si acaso.
+b2-por-para-2 | Para mí : à mon avis | [Para mí], está bien. | Pour moi, c'est bien. | Pour donner ton avis.
+b2-por-para-2 | L'échange et le prix | Lo compré [por] mil pesos. | Je l'ai acheté mille pesos. | Une chose contre une autre : por.
+c1-concordancia | Présent, puis présent | Quiero que [vengas]. | Je veux que tu viennes. | Présent ou futur : subjonctif présent.
+c1-concordancia | Passé, puis imparfait | Quería que [vinieras]. | Je voulais que tu viennes. | Passé ou conditionnel : subjonctif imparfait.
+c1-concordancia | L'action déjà finie | No creo que [haya llegado]. | Je ne crois pas qu'il soit arrivé. | Haya + participe.
+c1-subj-avanzado | Quoi qu'il arrive | [Pase lo que pase], voy. | Quoi qu'il arrive, j'y vais. | Le verbe se répète autour de lo que.
+c1-subj-avanzado | Como + subjonctif : une menace | Como [llegues] tarde, me voy. | Si tu arrives en retard, je pars. | Plus ferme que si.
+c1-subj-avanzado | Por más que | Por más que [insistas], no. | Tu as beau insister, c'est non. | Même si, en plus fort.
+c1-lo | Lo + adjectif | [Lo bueno] es que hay sol. | Ce qui est bien, c'est qu'il y a du soleil. | Le côté bon, difficile, important.
+c1-lo | Lo + adjectif + que | No sabés [lo linda que] es. | Tu ne sais pas comme elle est belle. | L'adjectif s'accorde, lo ne bouge pas.
+c1-lo | En lo de : chez | Cenamos [en lo de] mi tía. | Nous dînons chez ma tante. | Argentine. Ailleurs : en casa de.
+c1-duplicacion | On répète la personne | [A mi mamá] [le] encanta. | Ma mère adore ça. | Le double est obligatoire ici.
+c1-duplicacion | Devant le verbe : on reprend | [El asado lo] hago yo. | Le barbecue, c'est moi qui le fais. | Pour mettre la chose en avant.
+c1-duplicacion | En Argentine, même après | [Lo] vi [a Juan]. | J'ai vu Juan. | Courant ici, rare ailleurs.
+c1-gerundio | La manière | Aprendí [escuchando] la radio. | J'ai appris en écoutant la radio. | Sans préposition : pas de en.
+c1-gerundio | La durée | Llevo dos años [estudiando]. | J'étudie depuis deux ans. | Llevar + durée + gérondif.
+c1-gerundio | Le piège français | una caja [que contiene] libros | une boîte contenant des livres | Le gérondif ne décrit pas un nom.
+c1-conectores | Opposer | [Sin embargo], me quedé. | Pourtant, je suis resté. | Plus soutenu : no obstante.
+c1-conectores | Conclure | [Así que] nos fuimos. | Du coup, on est partis. | À l'écrit : por lo tanto.
+c1-conectores | Ajouter | [Además], es barato. | En plus, c'est pas cher. | À l'écrit : asimismo.
+c2-modo-matices | Decir que : informer | Dice que [viene]. | Il dit qu'il vient. | Indicatif : une information.
+c2-modo-matices | Decir que : ordonner | Dice que [vengas]. | Il te dit de venir. | Subjonctif : un ordre.
+c2-modo-matices | Sentir que | Siento que [te vayas]. | Je regrette que tu partes. | Avec l'indicatif, sentir veut dire avoir l'impression.
+c2-conjetura | Le futur pour deviner | [Serán] las tres. | Il doit être trois heures. | Une supposition sur le présent.
+c2-conjetura | Le conditionnel pour deviner au passé | [Serían] las tres. | Il devait être trois heures. | La même chose, au passé.
+c2-conjetura | Dans les lois et les formules | sea lo que [fuere] | quoi qu'il en soit | Le futur du subjonctif : à reconnaître seulement.
+c2-sufijos | -ito, partout dans le Nord | un cafe[cito], un rat[ito] | un petit café, un petit moment | De l'affection plus que de la petitesse.
+c2-sufijos | -azo : très grand ou un coup | un golp[azo] | un sacré coup | Aussi : un portazo, une porte claquée.
+c2-sufijos | -ote, -ón : gros | un perr[ote] | un gros chien | Souvent affectueux ou moqueur.
+c2-variacion | En Argentine : vos et ustedes | [Vos] tenés, [ustedes] tienen | tu as, vous avez | En Espagne : tú tienes, vosotros tenéis.
+c2-variacion | Le passé change au Nord | ¿[Has visto]? ¿[Viste]? | Tu as vu ? | Le premier à Salta, le second à Buenos Aires.
+c2-variacion | Un mot à éviter | [Tomar] el colectivo | prendre le bus | Jamais coger : c'est vulgaire en Argentine.
+c2-errores | Hubo, había : toujours singulier | [Había] muchas personas. | Il y avait beaucoup de monde. | Habían est une faute fréquente.
+c2-errores | Pienso que, sans de | Pienso [que] sí. | Je pense que oui. | Pienso de que : c'est le dequeísmo.
+c2-errores | Mais : estoy seguro de que | Estoy seguro [de que] viene. | Je suis sûr qu'il vient. | Ici, le de est nécessaire.

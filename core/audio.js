@@ -84,6 +84,14 @@ export function speak(text, { rate } = {}) {
   sayOne(text, rate);
 }
 
+/** Lit un texte et attend la fin de la lecture (renvoie false si une autre lecture l'a remplacée). */
+export async function speakWait(text) {
+  stop();
+  const token = queueToken;
+  await sayOne(text);
+  return token === queueToken;
+}
+
 /** Lit plusieurs textes à la suite (un tableau de conjugaison, par exemple). */
 export async function speakSequence(texts, pauseMs = 250) {
   stop();

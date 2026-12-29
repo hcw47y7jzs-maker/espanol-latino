@@ -105,6 +105,14 @@ if xpath.exists():
         for ln in t["lines"]:
             add(("[b] " if ln["sp"] == "B" else "") + ln["es"], "práctica")
 
+# ---- Petites cartes de leçon ----
+cpath = PACK / "cards.json"
+if cpath.exists():
+    for group in json.loads(cpath.read_text(encoding="utf-8")).values():
+        for cards in group.values():
+            for card in cards:
+                add(card["say"], "carte")
+
 # ---- Phrases fixes de l'interface ----
 for phrase in pack.get("speechExtras", []):
     add(phrase, "interface")

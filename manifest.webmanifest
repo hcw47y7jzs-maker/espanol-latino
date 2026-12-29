@@ -1,12 +1,12 @@
 {
-  "name": "Aprender, espagnol latino",
+  "name": "Aprender, espagnol de Salta",
   "short_name": "Aprender",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#EAF0FA",
-  "theme_color": "#EAF0FA",
+  "background_color": "#7CCBEA",
+  "theme_color": "#7CCBEA",
   "icons": [
     { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },

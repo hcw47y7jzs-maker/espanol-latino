@@ -31,11 +31,10 @@ export function createVerbEngine({ pack, data, lang }) {
     const out = [];
     f.forEach((form, i) => {
       if (form == null) return;
-      if (i === 1 && !prefs.tu && !(same && prefs.vos)) return;
+      if (i === 1 && !prefs.tu) return; // la forme commune tú / vos passe alors par vos
       if (i === 2 && (!prefs.vos || (same && prefs.tu))) return;
       const collapsed = i === 1 && same && prefs.vos && prefs.tu;
-      const lab = i === 1 && same && !prefs.tu ? "vos" : label(tense, i, collapsed);
-      out.push({ i, key: P[i], label: lab, form });
+      out.push({ i, key: P[i], label: label(tense, i, collapsed), form });
     });
     return out;
   }

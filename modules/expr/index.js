@@ -77,7 +77,7 @@ function tabs(tab, q = {}) {
   if (!TABS.some((t) => t.id === tab)) tab = "liste";
   C.store.set(K.tab(), tab);
   remember(`Expresiones, ${TABS.find((t) => t.id === tab).label.toLowerCase()}`);
-  const hd = bar({ title: M.title, subtitle: M.subtitle });
+  const hd = bar({ title: M.title, back: "#/chemin/expressions", subtitle: M.subtitle });
   hd.append(segmented(TABS, tab, (id) => go(`/expressions/${id}`), { label: "Sections du module Expressions" }));
   const body = { liste: listTab, entrainement: practiceTab, test: testTab }[tab](q);
   return screen(hd, h("section", { class: "sheet" }, body));

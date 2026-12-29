@@ -1,0 +1,109 @@
+# Priorité à l'argentin dans les 3 000 mots.
+# sens | id | réponses : corrige le sens affiché en premier (celui d'Argentine)
+sens | w690 | pomme de terre / pape
+sens | w859 | avocat
+sens | w884 | fraise
+sens | w808 | gâteau
+sens | w905 | conduire / gérer / manier
+sens | w928 | appartement / département
+sens | w1036 | yerba maté / herbe
+sens | w1273 | chambre / pièce
+sens | w1289 | maillot / t-shirt
+sens | w1356 | basket / chaussure de sport
+sens | w1417 | camion
+sens | w1593 | voiture
+sens | w1766 | ticket / billet
+sens | w1789 | jus
+sens | w1895 | fâché
+sens | w1943 | argent
+sens | w2097 | ordinateur
+sens | w2484 | bus / autobus
+sens | w2590 | délicieux / riche
+sens | w638 | conduire
+sens | w669 | votre
+sens | w2064 | fâché
+sens | w2133 | portable / mobile
+sens | w2476 | mairie
+sens | w2493 | ordinateur
+sens | w2679 | serveur
+sens | w417 | prendre / attraper
+sens | w17 | tu / toi
+sens | w1453 | tu / toi
+# note | id | texte ajouté
+note | w1943 | En Argentine, *la plata* est le mot de tous les jours pour l'argent.
+note | w2590 | D'un plat : *¡Qué rico!* D'une personne : riche.
+note | w1453 | *Vos sos, vos tenés, vos querés* : le tutoiement de Salta et de toute l'Argentine.
+note | w1097 | En Argentine, on dit *acá* bien plus souvent que *aquí*.
+note | w2484 | Le mot argentin pour le bus de ville. À Salta comme ailleurs : *tomar el colectivo*.
+note | w1104 | En Argentine, dis *agarrar* ou *tomar*, jamais *coger* (vulgaire).
+note | w1289 | En Argentine, le maillot de foot. Le t-shirt se dit *la remera*.
+note | w1273 | À Salta, *la pieza* est souvent la chambre.
+note | w2360 | En Argentine, un billet de banque ; pour le voyage, *el pasaje* ou *el boleto*.
+note | w487 | En Argentine, aussi un magasin : *el negocio de la esquina*.
+# ailleurs | id | mot argentin : reste dans l'app, mais en C2, « à reconnaître »
+ailleurs | w385 | auto
+ailleurs | w417 | agarrar, tomar
+ailleurs | w638 | manejar
+ailleurs | w669 | su
+ailleurs | w741 | poroto
+ailleurs | w17 | vos
+ailleurs | w260 | con vos
+ailleurs | w847 | ustedes
+ailleurs | w867 | palta
+ailleurs | w893 | frutilla
+ailleurs | w909 | banana
+ailleurs | w952 | ananá
+ailleurs | w783 | manteca
+ailleurs | w1112 | heladera
+ailleurs | w1120 | heladera
+ailleurs | w1331 | medias
+ailleurs | w1432 | anteojos
+ailleurs | w1435 | departamento
+ailleurs | w1717 | colectivo
+ailleurs | w2064 | enojado
+ailleurs | w2133 | celular
+ailleurs | w2218 | auto
+ailleurs | w1959 | pollera
+ailleurs | w1974 | torta
+ailleurs | w1936 | pelota
+ailleurs | w2281 | valija
+ailleurs | w2476 | municipalidad
+ailleurs | w2493 | computadora
+ailleurs | w2601 | campera
+ailleurs | w2679 | mozo
+ailleurs | w2742 | pileta
+ailleurs | w2806 | enojar
+# avant | id | place prise (l'id libéré ou échangé)
+avant | w1593 | w385
+avant | w1104 | w417
+avant | w905 | w638
+avant | w1943 | w669
+avant | w2484 | w741
+avant | w1453 | w17
+avant | ar-dale | A1
+avant | w2097 | A2
+avant | w1789 | A2
+avant | ar-celular | A2
+avant | ar-anteojos | A2
+avant | ar-mozo | A2
+avant | ar-birome | A2
+avant | ar-vereda | A2
+avant | ar-pelota | A2
+avant | ar-almacen | A2
+avant | ar-estacionar | A2
+avant | ar-un-monton | A2
+avant | ar-canilla | A2
+avant | ar-malla | A2
+avant | ar-living | A2
+avant | ar-chango | A2
+avant | ar-pibe | B1
+avant | ar-birra | B1
+avant | ar-laburar | B1
+avant | ar-subte | B1
+avant | ar-placard | B1
+avant | ar-licencia-de-conducir | B1
+avant | ar-copado | B1
+avant | ar-vianda | B2
+# echange | id | id
+echange | w40 | w1097
+echange | w1476 | w2209

@@ -20,12 +20,12 @@ const K = {
 const reviewed = () => C.store.get(K.reviewed(), {});
 const TYPE_LABELS = { qes: "QCM espagnol → français", qfr: "QCM français → espagnol", vf: "Vrai ou faux", wes: "Écrire en espagnol", wfr: "Écrire en français" };
 const LEVEL_TEXT = {
-  A1: "Mots 1 à 750 : le cœur de la langue.",
-  A2: "Mots 751 à 1 500 : la vie quotidienne.",
-  B1: "Mots 1 501 à 2 250 : parler de tout, simplement.",
-  B2: "Mots 2 251 à 3 000 : la précision.",
+  A1: "Le cœur de la langue.",
+  A2: "La vie quotidienne.",
+  B1: "Parler de tout, simplement, avec les mots du Nord.",
+  B2: "La précision.",
   C1: "Les faux amis : les mots qui trompent les francophones.",
-  C2: "Les mots d'Argentine qui remplacent ceux d'Espagne.",
+  C2: "Révision des mots argentins, et mots d'Espagne ou du Mexique à reconnaître.",
 };
 
 async function data() {
@@ -68,7 +68,7 @@ function tabs(tab, q = {}) {
   if (!TABS.some((t) => t.id === tab)) tab = "mots";
   C.store.set(K.tab(), tab);
   remember(`Vocabulario, ${TABS.find((t) => t.id === tab).label.toLowerCase()}`);
-  const hd = topbar({ title: M.title, subtitle: M.subtitle, color: M.color, ink: M.ink });
+  const hd = topbar({ title: M.title, back: "#/chemin/vocab", subtitle: M.subtitle, color: M.color, ink: M.ink });
   hd.append(segmented(TABS, tab, (id) => go(`/vocab/${id}`), { label: "Sections du module Vocabulaire" }));
   const body = { mots: wordsTab, entrainement: practiceTab, test: testTab }[tab](q);
   return h("main", { class: "screen", style: { "--band": M.color } }, hd, h("section", { class: "sheet" }, body));
@@ -108,7 +108,7 @@ function wordsTab() {
   });
   fill(lotsWrap, levels);
   return [
-    h("p", { class: "lead" }, "Les 3 000 mots les plus utiles, par ordre de fréquence, en lots de 50. Ouvre un lot pour l'étudier, puis marque-le comme révisé : ses mots entreront dans tes tests."),
+    h("p", { class: "lead" }, "Les 3 000 mots les plus utiles et le vocabulaire de Salta, les mots argentins d'abord, en lots de 50. Ouvre un lot pour l'étudier, puis marque-le comme révisé : ses mots entreront dans tes tests."),
     h("label", { class: "search-wrap" }, icon("search"), search),
     results,
     lotsWrap,

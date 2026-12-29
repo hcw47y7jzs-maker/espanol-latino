@@ -1,6 +1,6 @@
-# Aprender — espagnol d'Amérique latine
+# Aprender — espagnol d'Argentine, comme à Salta
 
-Application personnelle (web app installée sur l'écran d'accueil de l'iPhone) pour apprendre l'espagnol latino-américain, avec un accent sur l'Argentine du Nord (Salta).
+Application personnelle (web app installée sur l'écran d'accueil de l'iPhone) pour apprendre l'espagnol d'Argentine, avec le parler de Salta et du Nord-Ouest comme objectif.
 
 **Adresse de l'app :** https://hcw47y7jzs-maker.github.io/espanol-latino/
 
@@ -35,6 +35,33 @@ packs/es-419/                              le « pack de langue » espagnol
 tools/                                     scripts de génération
 tests/                                     tests automatiques (node --test tests/*.test.mjs)
 ```
+
+## Le parcours (écran d'accueil)
+
+Le contenu se parcourt par étapes d'environ 5 minutes. Chaque module a son chemin de A1 à C2 ; tous les points font avancer le même voyage, de Buenos Aires à Salta.
+
+```
+core/journey/
+  index.js   écrans : accueil, chemin d'un module, fin d'étape, voyage, progrès
+  stage.js   déroulé d'une étape (cartes, mots, dialogues, questions ; une erreur revient à la fin)
+  game.js    points, niveau, série de jours, longueur des routes (réglages en haut du fichier)
+  scene.js, icons.js, sounds.js, sheet.js, util.js
+core/journey.css             apparence du parcours
+modules/<module>/path.js     découpe le contenu du module en étapes et fabrique leurs écrans
+packs/es-419/journey.json    les 24 villes, la carte (Natural Earth, domaine public), un mot du coin par ville
+packs/es-419/cards_src/*.txt petites cartes de leçon -> python3 tools/build_cards.py
+pack.json > journey          ordre des temps, des sons et des groupes d'expressions
+```
+
+Les anciens écrans (leçons complètes, entraînements libres, tests) restent accessibles par « Tout voir » dans chaque module.
+
+## Priorité à l'argentin
+
+- `vocab_src/argentina-nouveaux.txt` : mots argentins et du Nord-Ouest ajoutés, avec leur niveau.
+- `vocab_src/argentina-ordre.txt` : sens corrigés, mots avancés, mots d'Espagne ou du Mexique renvoyés en C2 « à reconnaître ».
+- Le vos est la forme de base ; le tú se réactive dans les Réglages.
+
+Après une modification : `python3 tools/build_vocab.py`, `python3 tools/build_pron.py`, `python3 tools/build_cards.py`, puis `python3 tools/build_audio_texts.py`.
 
 ## Ajouter une langue
 

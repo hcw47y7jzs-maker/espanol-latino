@@ -1,0 +1,34 @@
+# temps | titre | exemple | traduction | note
+personas | Vos, le « tu » de Salta | [Vos] sos de Francia. | Tu viens de France. | Dans toute l'Argentine, on tutoie avec vos.
+personas | Usted, le « vous » poli | ¿[Usted] es de acá? | Vous êtes d'ici ? | Avec une personne âgée, on l'emploie beaucoup à Salta.
+personas | Ustedes, le « vous » à plusieurs | ¿[Ustedes] son amigos? | Vous êtes amis ? | Pour tout le monde. Vosotros n'existe pas ici.
+presente | Vos : l'infinitif, sans le r | hablar, vos habl[ás] | parler, tu parles | On ajoute un s, et la fin porte l'accent.
+presente | Yo finit en -o | yo habl[o], yo com[o] | je parle, je mange | Presque toujours, sauf soy, estoy, voy, doy.
+presente | Nosotros, ustedes | viv[imos], viv[en] | nous vivons, vous vivez | Ellos et ustedes ont la même forme.
+presente | La voyelle change... | querer, yo qu[ie]ro | vouloir, je veux | Aussi : puedo, duermo, pido, juego.
+presente | ... mais jamais avec vos | vos [querés], vos [podés] | tu veux, tu peux | C'est plus simple que tú quieres, tú puedes.
+presente | Les yo en -go | ten[go], ven[go], ha[go] | j'ai, je viens, je fais | Et digo, pongo, salgo, traigo.
+presente | Sos, vas, estás | vos [sos], vos [vas], vos [estás] | tu es, tu vas, tu es | Les trois verbes à savoir par cœur.
+preterito | Un fait terminé | Ayer habl[é] con mi mamá. | Hier, j'ai parlé avec ma mère. | Le passé de tous les jours en Argentine.
+preterito | Vos : -aste, -iste | vos habl[aste], vos com[iste] | tu as parlé, tu as mangé | Sans s à la fin.
+preterito | Él porte l'accent | él habl[ó], él com[ió] | il a parlé, il a mangé | Hablo : je parle. Habló : il a parlé.
+preterito | Des radicaux nouveaux | [tuv]e, [hic]e, [pud]e | j'ai eu, j'ai fait, j'ai pu | Jamais d'accent écrit sur ceux-là.
+preterito | Fui : être et aller | [Fui] a la peña. | Je suis allé à la peña. | Ser et ir ont le même passé simple.
+imperfecto | Le décor, l'habitude | Antes viv[ía] en Lima. | Avant, je vivais à Lima. | Comme l'imparfait français.
+imperfecto | -aba ou -ía | habl[aba], com[ía] | je parlais, je mangeais | -ar donne -aba, le reste donne -ía.
+imperfecto | Trois irréguliers seulement | [era], [iba], [veía] | j'étais, j'allais, je voyais | Ser, ir, ver. C'est tout.
+futuro | L'infinitif + une fin | hablar[é], hablar[ás] | je parlerai, tu parleras | Les mêmes fins pour tous les verbes.
+futuro | Quelques radicaux courts | [tendr]é, [har]é, [dir]é | j'aurai, je ferai, je dirai | Aussi : podré, vendré, saldré, sabré.
+futuro | À l'oral, plutôt ir a | [Voy a] llamar mañana. | Je vais appeler demain. | Le futur simple sert surtout à supposer ou promettre.
+condicional | L'infinitif + -ía | hablar[ía], comer[ía] | je parlerais, je mangerais | Les fins de l'imparfait en -ía.
+condicional | Les radicaux du futur | [tendr]ía, [har]ía, [podr]ía | j'aurais, je ferais, je pourrais | Si tu sais le futur, tu sais le conditionnel.
+condicional | Demander poliment | ¿Me [podrías] ayudar? | Tu pourrais m'aider ? | Plus doux que ¿Me ayudás?
+imperativo | Vos : l'infinitif, sans le r | hablar: ¡habl[á]! | parler : parle ! | Comé, viví, vení, salí, hacé, poné.
+imperativo | L'exception : andá | ir: ¡[andá]! | aller : va ! | On prend andar à la place de ir.
+imperativo | Avec un pronom, l'accent part | ¡[Contame]! ¡[Esperame]! | Raconte-moi ! Attends-moi ! | Contá devient contame.
+imperativo | Interdire | ¡No [hables]! | Ne parle pas ! | No + subjonctif.
+imperativo | Usted et ustedes | ¡[Pase]! ¡[Pasen]! | Entrez ! | Le premier à une personne, le second à plusieurs.
+subj_presente | Le subjonctif présent | que yo habl[e], que yo com[a] | que je parle, que je mange | Après quiero que, ojalá, cuando...
+subj_presente | On part de yo | tengo, que [tenga] | j'ai, qu'il ait | Digo, diga. Hago, haga. Vengo, venga.
+subj_imperfecto | Le subjonctif imparfait | que yo habla[ra] | que je parlasse | Très courant à l'oral en espagnol.
+subj_imperfecto | On part de ellos au passé | tuvieron, tuvie[ra] | ils eurent, que j'eusse | Enlève -ron, ajoute -ra.

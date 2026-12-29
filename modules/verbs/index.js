@@ -57,7 +57,7 @@ const TABS = [
 ];
 
 function header(tab) {
-  const hd = topbar({ title: M.title, subtitle: M.subtitle, color: M.color, ink: M.ink });
+  const hd = topbar({ title: M.title, back: "#/chemin/verbs", subtitle: M.subtitle, color: M.color, ink: M.ink });
   hd.append(segmented(TABS, tab, (id) => go(`/verbs/${id}`), { label: "Sections du module Verbes" }));
   return hd;
 }

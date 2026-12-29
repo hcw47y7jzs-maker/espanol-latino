@@ -55,7 +55,7 @@ function tabs(tab, q = {}) {
   if (!TABS.some((t) => t.id === tab)) tab = "lecons";
   C.store.set(K.tab(), tab);
   remember(`Gramática, ${TABS.find((t) => t.id === tab).label.toLowerCase()}`);
-  const hd = topbar({ title: M.title, subtitle: M.subtitle, color: M.color, ink: M.ink });
+  const hd = topbar({ title: M.title, back: "#/chemin/grammar", subtitle: M.subtitle, color: M.color, ink: M.ink });
   hd.append(segmented(TABS, tab, (id) => go(`/grammar/${id}`), { label: "Sections du module Grammaire" }));
   const body = { lecons: lessonsTab, entrainement: practiceTab, test: testTab }[tab](q);
   return h("main", { class: "screen", style: { "--band": M.color } }, hd, h("section", { class: "sheet" }, body));

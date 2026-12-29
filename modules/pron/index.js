@@ -80,7 +80,7 @@ function tabs(tab, q = {}) {
   if (!TABS.some((t) => t.id === tab)) tab = "lecons";
   C.store.set(K.tab(), tab);
   remember(`Pronunciación, ${TABS.find((t) => t.id === tab).label.toLowerCase()}`);
-  const hd = bar({ title: M.title, subtitle: M.subtitle });
+  const hd = bar({ title: M.title, back: "#/chemin/pronunciation", subtitle: M.subtitle });
   hd.append(segmented(TABS, tab, (id) => go(`/pronunciation/${id}`), { label: "Sections du module Prononciation" }));
   const body = { lecons: lessonsTab, entrainement: practiceTab, parler: speakTab, test: testTab }[tab](q);
   return screen(hd, h("section", { class: "sheet" }, body));

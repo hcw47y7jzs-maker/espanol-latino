@@ -1,0 +1,45 @@
+# leçon | titre | exemple | traduction | note
+vocales | Cinq voyelles, cinq sons | p[a]so, p[e]so, p[i]so | pas, poids, étage | Chaque voyelle garde toujours le même son, court et net.
+vocales | Le u se dit « ou » | m[u]cho | beaucoup | Jamais comme le u français.
+vocales | Pas de son par le nez | c[am]po, c[an]to | champ, chant | On entend la voyelle, puis le m ou le n.
+alfabeto | Le h est muet | [h]ola, [h]ermano | salut, frère | On ne le prononce jamais.
+alfabeto | Qu et gu | [qu]eso, [gu]itarra | fromage, guitare | Le u ne se dit pas devant e et i.
+alfabeto | Le ñ, comme « gn » | ma[ñ]ana | demain, matin | Comme dans montagne.
+ll-y | Ll et y à l'argentine | ca[ll]e, [y]o | rue, je | À Salta, vise le j de « jour » : « cajé », « jo ».
+ll-y | Buenos Aires souffle plus | [ll]uvia, pla[y]a | pluie, plage | Là-bas, tu entendras souvent « ch ». La voix de l'app aussi.
+ll-y | Le y tout seul | ho[y], mu[y] | aujourd'hui, très | À la fin d'un mot, il se lit i.
+acento | Une syllabe plus forte | ca[sa], ca[mi]no | maison, chemin | Voyelle, n ou s à la fin : on appuie sur l'avant-dernière.
+acento | Une autre consonne à la fin | ciu[dad], ha[blar] | ville, parler | On appuie sur la dernière.
+acento | L'accent écrit décide | es[tá], ca[fé] | il est, café | Il montre la syllabe forte quand la règle ne suffit pas.
+vos | Le vos s'entend à la fin | vos te[nés], vos po[dés] | tu as, tu peux | L'accent tombe toujours sur la dernière syllabe.
+vos | Les ordres aussi | ¡ve[ní]!, ¡mi[rá]! | viens !, regarde ! | C'est la musique de l'argentin.
+vos | L'accent change le sens | [ha]blo, ha[bló] | je parle, il a parlé | Écoute bien où ça appuie.
+r-rr | Un petit coup de langue | pe[r]o, ca[r]a | mais, visage | La langue touche une seule fois, derrière les dents.
+r-rr | Le rr vibre | pe[rr]o, [R]osa | chien, Rosa | Plusieurs coups. Aussi pour un r en début de mot.
+r-rr | Le rr de Salta | ca[rr]o, tie[rr]a | chariot, terre | Dans le Nord, tu entendras aussi un rr frotté, qui siffle un peu.
+s-z-c | S, z, ce, ci : un seul son | [c]ena, [z]apato, ca[s]a | dîner, chaussure, maison | Toujours un s, comme dans « sel ».
+s-z-c | Le s qui s'envole | lo[s] amigo[s] | les amis | En fin de syllabe, il devient souvent un souffle, à Salta aussi.
+s-z-c | Jamais de z sonore | ro[s]a | rose | Pas « roza » : garde un s bien sifflé.
+j-g | La jota vient de la gorge | [j]ugo, hi[j]o | jus, fils | Un souffle doux en Argentine, plus rude en Espagne.
+j-g | Ge et gi : pareil | [g]ente | gens | Devant a, o, u, le g redevient dur : gato.
+j-g | Güe, güi | ver[gü]enza | honte | Les deux points font entendre le u.
+b-v-d | B et v : le même son | [v]aca, [b]arco | vache, bateau | Aucune différence à l'oreille.
+b-v-d | Entre deux voyelles, plus doux | ha[b]lar, na[d]a | parler, rien | Les lèvres et la langue se touchent à peine.
+b-v-d | Le d final disparaît presque | ciuda[d] | ville | On l'entend à peine.
+ch-n | Le ch, comme « tch » | mu[ch]o, [ch]ango | beaucoup, garçon | Jamais comme le ch de « chat ».
+ch-n | Ñ n'est pas n | a[ñ]o | année | Attention, sans la vague le mot change complètement.
+ch-n | Le x | ta[x]i, e[x]amen | taxi, examen | « ks », ou « gz » plus doux.
+diptongos | Deux voyelles, une syllabe | b[ue]no, t[ie]ne | bon, il a | On glisse vite de l'une à l'autre.
+diptongos | L'accent les sépare | d[í]a, r[í]o | jour, rivière | Deux syllabes : dí-a, rí-o.
+diptongos | Ai, ei, oi | [ai]re, s[ei]s | air, six | On entend les deux voyelles, jamais « è ».
+enlace | Tout s'attache | mi[s a]migos | mes amis | Les mots se suivent sans pause.
+enlace | Deux voyelles se fondent | [la a]miga | l'amie | On n'en entend qu'une, un peu plus longue.
+enlace | La phrase entière coule | ¿Dónd[e e]stás? | Où es-tu ? | C'est pour ça que les gens semblent parler vite.
+entonacion | La question monte à la fin | ¿Venís mañana? | Tu viens demain ? | Pas de est-ce que : seule la voix fait la question.
+entonacion | Avec un mot de question, elle descend | ¿Dónde vivís? | Où habites-tu ? | La voix part haut et redescend.
+entonacion | La musique de Salta | ¿Cómo andás, che? | Comment ça va ? | Le Nord a sa propre mélodie, différente de Buenos Aires. Imite les gens de là-bas.
+argentina | Buenos Aires ou Salta ? | Yo me [ll]amo Mariela. | Je m'appelle Mariela. | Le même y : plus « ch » à Buenos Aires, plus « j » à Salta.
+argentina | Le s au souffle | Esto[s] chico[s] | ces garçons | Des deux côtés, le s final s'allège.
+argentina | Le rr frotté du Nord | el pe[rr]o | le chien | À reconnaître. Pour parler, le rr roulé marche partout.
+trabalenguas | Doucement d'abord | Tres tristes tigres | trois tristes tigres | Chaque son compte. La vitesse vient après.
+trabalenguas | Pour le rr | ¡[R]ápido [r]uedan los ca[rr]os! | Les chariots roulent vite ! | La langue molle, le souffle fort.

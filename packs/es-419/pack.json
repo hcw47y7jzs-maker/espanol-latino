@@ -1,298 +1,588 @@
 {
-  "id": "es-419",
-  "name": "Español latinoamericano",
-  "variant": "Amérique latine, accent mis sur l'Argentine du Nord (Salta)",
-  "uiLang": "fr",
-  "speechLangs": [
-    "es-AR",
-    "es-US",
-    "es-MX",
-    "es-419",
-    "es"
-  ],
-  "accentKeys": [
-    "á",
-    "é",
-    "í",
-    "ó",
-    "ú",
-    "ñ",
-    "ü"
-  ],
-  "levels": [
-    "A1",
-    "A2",
-    "B1",
-    "B2",
-    "C1",
-    "C2"
-  ],
-  "greetings": {
-    "morning": "Buen día",
-    "afternoon": "Buenas tardes",
-    "night": "Buenas noches"
+ "id": "es-419",
+ "name": "Español de Argentina",
+ "variant": "Argentine, avec le parler de Salta et du Nord-Ouest en objectif",
+ "uiLang": "fr",
+ "speechLangs": [
+  "es-AR",
+  "es-US",
+  "es-MX",
+  "es-419",
+  "es"
+ ],
+ "accentKeys": [
+  "á",
+  "é",
+  "í",
+  "ó",
+  "ú",
+  "ñ",
+  "ü"
+ ],
+ "levels": [
+  "A1",
+  "A2",
+  "B1",
+  "B2",
+  "C1",
+  "C2"
+ ],
+ "greetings": {
+  "morning": "Buen día",
+  "afternoon": "Buenas tardes",
+  "night": "Buenas noches"
+ },
+ "modules": [
+  {
+   "id": "verbs",
+   "title": "Verbos",
+   "subtitle": "Les verbes et leurs temps",
+   "color": "#B42833",
+   "ink": "#FFFFFF",
+   "ready": true,
+   "dark": "#8A1B25"
   },
-  "modules": [
-    {
-      "id": "verbs",
-      "title": "Verbos",
-      "subtitle": "Les verbes et leurs temps",
-      "color": "#B42833",
-      "ink": "#FFFFFF",
-      "ready": true
-    },
-    {
-      "id": "grammar",
-      "title": "Gramática",
-      "subtitle": "Les règles qui comptent",
-      "color": "#6A4C9C",
-      "ink": "#FFFFFF",
-      "ready": true
-    },
-    {
-      "id": "vocab",
-      "title": "Vocabulario",
-      "subtitle": "Les 3 000 mots essentiels",
-      "color": "#237A59",
-      "ink": "#FFFFFF",
-      "ready": true
-    },
-    {
-      "id": "expressions",
-      "title": "Expresiones",
-      "subtitle": "Amérique latine et Salta",
-      "color": "#D99A1E",
-      "ink": "#1F2347",
-      "ready": true
-    },
-    {
-      "id": "pronunciation",
-      "title": "Pronunciación",
-      "subtitle": "Écouter, répéter, corriger",
-      "color": "#B83A6C",
-      "ink": "#FFFFFF",
-      "ready": true
-    },
-    {
-      "id": "practice",
-      "title": "Práctica",
-      "subtitle": "Traduire, comprendre, écrire",
-      "color": "#23709D",
-      "ink": "#FFFFFF",
-      "ready": true
-    }
-  ],
-  "persons": {
-    "order": [
-      "yo",
-      "tu",
-      "vos",
-      "el",
-      "nos",
-      "uds"
-    ],
-    "labels": {
-      "yo": "yo",
-      "tu": "tú",
-      "vos": "vos",
-      "el": "él / ella / usted",
-      "nos": "nosotros/as",
-      "uds": "ustedes / ellos"
-    },
-    "imperativeLabels": {
-      "tu": "tú",
-      "vos": "vos",
-      "el": "usted",
-      "nos": "nosotros/as",
-      "uds": "ustedes"
-    },
-    "subjects": {
-      "yo": [
-        "yo"
-      ],
-      "tu": [
-        "tú"
-      ],
-      "vos": [
-        "vos"
-      ],
-      "el": [
-        "él",
-        "ella",
-        "usted"
-      ],
-      "nos": [
-        "nosotros",
-        "nosotras"
-      ],
-      "uds": [
-        "ustedes",
-        "ellos",
-        "ellas"
-      ]
-    },
-    "imperativeAddressees": {
-      "tu": "à un ami, en le tutoyant avec « tú »",
-      "vos": "à un ami argentin, avec « vos »",
-      "el": "à une dame que tu vouvoies (usted)",
-      "nos": "pour proposer quelque chose à ton groupe (nosotros)",
-      "uds": "à un groupe de personnes (ustedes)"
-    },
-    "ignoredWords": [
-      "yo",
-      "tú",
-      "tu",
-      "vos",
-      "él",
-      "el",
-      "ella",
-      "usted",
-      "ud",
-      "nosotros",
-      "nosotras",
-      "ustedes",
-      "uds",
-      "ellos",
-      "ellas",
-      "que"
-    ],
-    "speech": {
-      "yo": "yo",
-      "tu": "tú",
-      "vos": "vos",
-      "el": "él",
-      "nos": "nosotros",
-      "uds": "ustedes"
-    }
+  {
+   "id": "grammar",
+   "title": "Gramática",
+   "subtitle": "Les règles qui comptent",
+   "color": "#6A4C9C",
+   "ink": "#FFFFFF",
+   "ready": true,
+   "dark": "#4D3476"
   },
+  {
+   "id": "vocab",
+   "title": "Vocabulario",
+   "subtitle": "Les mots qu'on dit en Argentine",
+   "color": "#237A59",
+   "ink": "#FFFFFF",
+   "ready": true,
+   "dark": "#165A40"
+  },
+  {
+   "id": "expressions",
+   "title": "Expresiones",
+   "subtitle": "Argentine et Salta d'abord",
+   "color": "#E9A820",
+   "ink": "#1F2347",
+   "ready": true,
+   "dark": "#8A5A0B"
+  },
+  {
+   "id": "pronunciation",
+   "title": "Pronunciación",
+   "subtitle": "Écouter, répéter, corriger",
+   "color": "#C23C72",
+   "ink": "#FFFFFF",
+   "ready": true,
+   "dark": "#932852"
+  },
+  {
+   "id": "practice",
+   "title": "Práctica",
+   "subtitle": "Traduire, comprendre, écrire",
+   "color": "#23709D",
+   "ink": "#FFFFFF",
+   "ready": true,
+   "dark": "#155275"
+  }
+ ],
+ "persons": {
+  "order": [
+   "yo",
+   "tu",
+   "vos",
+   "el",
+   "nos",
+   "uds"
+  ],
+  "labels": {
+   "yo": "yo",
+   "tu": "tú",
+   "vos": "vos",
+   "el": "él / ella / usted",
+   "nos": "nosotros/as",
+   "uds": "ustedes / ellos"
+  },
+  "imperativeLabels": {
+   "tu": "tú",
+   "vos": "vos",
+   "el": "usted",
+   "nos": "nosotros/as",
+   "uds": "ustedes"
+  },
+  "subjects": {
+   "yo": [
+    "yo"
+   ],
+   "tu": [
+    "tú"
+   ],
+   "vos": [
+    "vos"
+   ],
+   "el": [
+    "él",
+    "ella",
+    "usted"
+   ],
+   "nos": [
+    "nosotros",
+    "nosotras"
+   ],
+   "uds": [
+    "ustedes",
+    "ellos",
+    "ellas"
+   ]
+  },
+  "imperativeAddressees": {
+   "tu": "à un ami, en le tutoyant avec « tú »",
+   "vos": "à un ami argentin, avec « vos »",
+   "el": "à une dame que tu vouvoies (usted)",
+   "nos": "pour proposer quelque chose à ton groupe (nosotros)",
+   "uds": "à un groupe de personnes (ustedes)"
+  },
+  "ignoredWords": [
+   "yo",
+   "tú",
+   "tu",
+   "vos",
+   "él",
+   "el",
+   "ella",
+   "usted",
+   "ud",
+   "nosotros",
+   "nosotras",
+   "ustedes",
+   "uds",
+   "ellos",
+   "ellas",
+   "que"
+  ],
+  "speech": {
+   "yo": "yo",
+   "tu": "tú",
+   "vos": "vos",
+   "el": "él",
+   "nos": "nosotros",
+   "uds": "ustedes"
+  }
+ },
+ "verbs": {
+  "data": "verbs.json",
+  "tenses": [
+   {
+    "id": "presente",
+    "es": "Presente",
+    "fr": "Présent",
+    "level": "A1",
+    "lesson": "lessons/verbs/presente.md",
+    "markers": [
+     "Todos los días,",
+     "Normalmente,",
+     "Ahora",
+     "Siempre",
+     "Los domingos,",
+     "En general,"
+    ]
+   },
+   {
+    "id": "preterito",
+    "es": "Pretérito indefinido",
+    "fr": "Passé simple",
+    "level": "A2",
+    "lesson": "lessons/verbs/preterito.md",
+    "markers": [
+     "Ayer",
+     "Anoche",
+     "El año pasado",
+     "La semana pasada",
+     "En 2019",
+     "Hace dos años",
+     "El otro día"
+    ]
+   },
+   {
+    "id": "imperfecto",
+    "es": "Pretérito imperfecto",
+    "fr": "Imparfait",
+    "level": "A2",
+    "lesson": "lessons/verbs/imperfecto.md",
+    "markers": [
+     "Antes",
+     "En aquella época",
+     "Todos los veranos, antes,",
+     "Mientras llovía,",
+     "En esos años",
+     "De vez en cuando, en aquel tiempo,"
+    ]
+   },
+   {
+    "id": "futuro",
+    "es": "Futuro simple",
+    "fr": "Futur simple",
+    "level": "A2",
+    "lesson": "lessons/verbs/futuro.md",
+    "markers": [
+     "Mañana",
+     "El año que viene",
+     "Dentro de diez años",
+     "Algún día",
+     "La próxima semana",
+     "Seguramente"
+    ]
+   },
+   {
+    "id": "condicional",
+    "es": "Condicional simple",
+    "fr": "Conditionnel",
+    "level": "B1",
+    "lesson": "lessons/verbs/condicional.md",
+    "markers": [
+     "Con más tiempo,",
+     "En ese caso,",
+     "Con más plata,",
+     "En otra vida,",
+     "Sin este trabajo,",
+     "En tu lugar,"
+    ]
+   },
+   {
+    "id": "imperativo",
+    "es": "Imperativo",
+    "fr": "Impératif",
+    "level": "A2",
+    "lesson": "lessons/verbs/imperativo.md",
+    "markers": []
+   }
+  ],
+  "auxTenses": [
+   {
+    "id": "subj_presente",
+    "es": "Presente de subjuntivo",
+    "fr": "Subjonctif présent"
+   },
+   {
+    "id": "subj_imperfecto",
+    "es": "Imperfecto de subjuntivo",
+    "fr": "Subjonctif imparfait"
+   }
+  ],
+  "introLesson": {
+   "id": "personas",
+   "es": "Las personas",
+   "fr": "Les personnes, le vos et l'usted",
+   "lesson": "lessons/verbs/personas.md"
+  }
+ },
+ "speechExtras": [
+  "Hola, ¿cómo andás?"
+ ],
+ "voice": {
+  "name": "Daniela",
+  "origin": "Argentine",
+  "credit": "Voix Daniela (Piper, données OpenSLR 61, licence CC BY-SA 4.0)"
+ },
+ "grammar": {
+  "data": "grammar/grammar.json"
+ },
+ "vocab": {
+  "data": "vocab.json"
+ },
+ "expressions": {
+  "data": "expressions.json"
+ },
+ "pronunciation": {
+  "data": "pron.json"
+ },
+ "practica": {
+  "data": "practica.json"
+ },
+ "cards": {
+  "data": "cards.json"
+ },
+ "journey": {
+  "data": "journey.json",
   "verbs": {
-    "data": "verbs.json",
-    "tenses": [
-      {
-        "id": "presente",
-        "es": "Presente",
-        "fr": "Présent",
-        "level": "A1",
-        "lesson": "lessons/verbs/presente.md",
-        "markers": [
-          "Todos los días,",
-          "Normalmente,",
-          "Ahora",
-          "Siempre",
-          "Los domingos,",
-          "En general,"
-        ]
-      },
-      {
-        "id": "preterito",
-        "es": "Pretérito indefinido",
-        "fr": "Passé simple",
-        "level": "A2",
-        "lesson": "lessons/verbs/preterito.md",
-        "markers": [
-          "Ayer",
-          "Anoche",
-          "El año pasado",
-          "La semana pasada",
-          "En 2019",
-          "Hace dos años",
-          "El otro día"
-        ]
-      },
-      {
-        "id": "imperfecto",
-        "es": "Pretérito imperfecto",
-        "fr": "Imparfait",
-        "level": "A2",
-        "lesson": "lessons/verbs/imperfecto.md",
-        "markers": [
-          "Antes",
-          "En aquella época",
-          "Todos los veranos, antes,",
-          "Mientras llovía,",
-          "En esos años",
-          "De vez en cuando, en aquel tiempo,"
-        ]
-      },
-      {
-        "id": "futuro",
-        "es": "Futuro simple",
-        "fr": "Futur simple",
-        "level": "A2",
-        "lesson": "lessons/verbs/futuro.md",
-        "markers": [
-          "Mañana",
-          "El año que viene",
-          "Dentro de diez años",
-          "Algún día",
-          "La próxima semana",
-          "Seguramente"
-        ]
-      },
-      {
-        "id": "condicional",
-        "es": "Condicional simple",
-        "fr": "Conditionnel",
-        "level": "B1",
-        "lesson": "lessons/verbs/condicional.md",
-        "markers": [
-          "Con más tiempo,",
-          "En ese caso,",
-          "Con más plata,",
-          "En otra vida,",
-          "Sin este trabajo,",
-          "En tu lugar,"
-        ]
-      },
-      {
-        "id": "imperativo",
-        "es": "Imperativo",
-        "fr": "Impératif",
-        "level": "A2",
-        "lesson": "lessons/verbs/imperativo.md",
-        "markers": []
-      }
+   "skip": [
+    "coger"
+   ],
+   "plan": {
+    "A1": [
+     [
+      "presente",
+      [
+       "A1"
+      ]
+     ]
     ],
-    "auxTenses": [
-      {
-        "id": "subj_presente",
-        "es": "Presente de subjuntivo",
-        "fr": "Subjonctif présent"
-      },
-      {
-        "id": "subj_imperfecto",
-        "es": "Imperfecto de subjuntivo",
-        "fr": "Subjonctif imparfait"
-      }
+    "A2": [
+     [
+      "preterito",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "imperativo",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "presente",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "imperfecto",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "futuro",
+      [
+       "A1"
+      ]
+     ]
     ],
-    "introLesson": {
-      "id": "personas",
-      "es": "Las personas",
-      "fr": "Les personnes, le vos et l'usted",
-      "lesson": "lessons/verbs/personas.md"
-    }
-  },
-  "speechExtras": [
-    "Hola, ¿cómo andás?"
-  ],
-  "voice": {
-    "name": "Daniela",
-    "origin": "Argentine",
-    "credit": "Voix Daniela (Piper, données OpenSLR 61, licence CC BY-SA 4.0)"
-  },
-  "grammar": {
-    "data": "grammar/grammar.json"
-  },
-  "vocab": {
-    "data": "vocab.json"
-  },
-  "expressions": {
-    "data": "expressions.json"
+    "B1": [
+     [
+      "condicional",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "preterito",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "imperativo",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "imperfecto",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "futuro",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "presente",
+      [
+       "B1"
+      ]
+     ]
+    ],
+    "B2": [
+     [
+      "subj_presente",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "condicional",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "preterito",
+      [
+       "B1"
+      ]
+     ],
+     [
+      "imperativo",
+      [
+       "B1"
+      ]
+     ],
+     [
+      "imperfecto",
+      [
+       "B1"
+      ]
+     ],
+     [
+      "futuro",
+      [
+       "B1"
+      ]
+     ],
+     [
+      "condicional",
+      [
+       "B1"
+      ]
+     ]
+    ],
+    "C1": [
+     [
+      "subj_imperfecto",
+      [
+       "A1"
+      ]
+     ],
+     [
+      "subj_presente",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "presente",
+      [
+       "B2"
+      ]
+     ],
+     [
+      "preterito",
+      [
+       "B2"
+      ]
+     ],
+     [
+      "imperativo",
+      [
+       "B2"
+      ]
+     ],
+     [
+      "imperfecto",
+      [
+       "B2"
+      ]
+     ],
+     [
+      "futuro",
+      [
+       "B2"
+      ]
+     ],
+     [
+      "condicional",
+      [
+       "B2"
+      ]
+     ]
+    ],
+    "C2": [
+     [
+      "subj_imperfecto",
+      [
+       "A2"
+      ]
+     ],
+     [
+      "presente",
+      [
+       "C1",
+       "C2"
+      ]
+     ],
+     [
+      "preterito",
+      [
+       "C1",
+       "C2"
+      ]
+     ],
+     [
+      "imperativo",
+      [
+       "C1",
+       "C2"
+      ]
+     ],
+     [
+      "imperfecto",
+      [
+       "C1",
+       "C2"
+      ]
+     ],
+     [
+      "futuro",
+      [
+       "C1",
+       "C2"
+      ]
+     ],
+     [
+      "condicional",
+      [
+       "C1",
+       "C2"
+      ]
+     ]
+    ]
+   },
+   "auxFrames": {
+    "subj_presente": [
+     "Quiero que",
+     "Ojalá que",
+     "Es mejor que",
+     "Espero que"
+    ],
+    "subj_imperfecto": [
+     "Quería que",
+     "Ojalá que",
+     "Era mejor que",
+     "Esperaba que"
+    ]
+   }
   },
   "pronunciation": {
-    "data": "pron.json"
+   "A1": [
+    "vocales",
+    "ll-y",
+    "alfabeto",
+    "acento",
+    "vos"
+   ],
+   "A2": [
+    "r-rr",
+    "s-z-c",
+    "j-g"
+   ],
+   "B1": [
+    "b-v-d",
+    "ch-n",
+    "diptongos"
+   ],
+   "B2": [
+    "enlace",
+    "entonacion"
+   ],
+   "C1": [
+    "argentina"
+   ],
+   "C2": [
+    "trabalenguas"
+   ]
   },
-  "practica": {
-    "data": "practica.json"
+  "expressions": {
+   "first": "ar",
+   "last": [
+    "paises"
+   ]
   }
+ }
 }

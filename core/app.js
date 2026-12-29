@@ -3,9 +3,10 @@
 import * as store from "./store.js";
 import * as audio from "./audio.js";
 import * as timer from "./timer.js";
+import * as journey from "./journey/index.js";
 import * as ai from "./ai.js";
-import { route, start, go } from "./router.js";
-import { h, es, icon, topbar, toast, segmented } from "./ui.js";
+import { route, start } from "./router.js";
+import { h, topbar, toast, segmented } from "./ui.js";
 
 const PACK_ID = "es-419";
 const base = `./packs/${PACK_ID}/`;
@@ -23,7 +24,7 @@ async function loadText(path) {
   return cache[path];
 }
 
-// Modules disponibles (les autres apparaissent « en préparation »).
+// La bibliothèque : tous les contenus en accès libre, module par module. Le parcours guidé est dans core/journey/.
 const MODULES = {
   verbs: () => import("../modules/verbs/index.js"),
   grammar: () => import("../modules/grammar/index.js"),
@@ -44,105 +45,16 @@ async function main() {
   const ctx = {
     pack, lang, store, audio, ai, loadJSON, loadText,
     key: (k) => `${pack.id}/${k}`,
-    prefs: () => ({ tu: store.get("settings/tu", true), vos: store.get("settings/vos", true) }),
+    prefs: () => ({ tu: store.get("settings/tu", false), vos: store.get("settings/vos", true) }),
   };
 
-  const loaded = {};
-  for (const [id, imp] of Object.entries(MODULES)) {
-    loaded[id] = await imp();
-    loaded[id].register({ ctx, route });
-  }
-
-  route("/", () => home(ctx, loaded));
+  for (const imp of Object.values(MODULES)) (await imp()).register({ ctx, route });
+  await journey.init({ ctx, route });
   route("/reglages", () => settings(ctx));
-  route("/bientot/:id", ({ id }) => comingSoon(ctx, id));
 
   await start(document.getElementById("app"));
   document.body.classList.add("ready");
   registerSW();
-}
-
-// ---------- Accueil : les modules en strates, comme le Cerro de los Siete Colores ----------
-
-const RIDGE = "M0 70 L0 52 L38 30 L64 44 L112 6 L150 36 L178 24 L226 54 L262 40 L300 58 L300 70 Z";
-const WAVES = [
-  "M0 28 L0 14 C60 2 110 26 170 16 C220 8 260 4 300 12 L300 28 Z",
-  "M0 28 L0 8 C50 18 120 22 180 10 C230 2 270 16 300 20 L300 28 Z",
-  "M0 28 L0 18 C70 6 130 4 190 14 C240 22 270 12 300 6 L300 28 Z",
-  "M0 28 L0 10 C40 4 100 20 160 18 C220 16 260 2 300 10 L300 28 Z",
-  "M0 28 L0 16 C80 24 140 2 200 8 C250 13 280 20 300 16 L300 28 Z",
-];
-
-function greeting(pack) {
-  const hr = new Date().getHours();
-  return hr < 12 ? pack.greetings.morning : hr < 20 ? pack.greetings.afternoon : pack.greetings.night;
-}
-
-function home(ctx, loaded) {
-  const { pack } = ctx;
-  const mins = timer.minutesToday();
-  const last = store.get("nav/last", null);
-  const strata = h("nav", { class: "strata", "aria-label": "Modules" });
-  pack.modules.forEach((m, i) => {
-    const mod = loaded[m.id];
-    const ready = m.ready && mod;
-    const status = ready ? mod.summary?.(ctx) : "En préparation";
-    const edge = h("span", {
-      class: "stratum-edge",
-      "aria-hidden": "true",
-      html: `<svg class="${i === 0 ? "stratum-ridge" : "stratum-wave"}" viewBox="${i === 0 ? "0 0 300 70" : "0 0 300 28"}" preserveAspectRatio="none"><path d="${i === 0 ? RIDGE : WAVES[(i - 1) % WAVES.length]}" fill="${m.color}"/></svg>`,
-    });
-    strata.append(
-      h(
-        "a",
-        {
-          class: `stratum${ready ? "" : " is-soon"}`,
-          href: ready ? `#/${m.id}` : `#/bientot/${m.id}`,
-          style: { "--band": m.color, "--band-ink": m.ink, zIndex: String(10 + i) },
-        },
-        edge,
-        h(
-          "span",
-          { class: "stratum-body" },
-          h("span", { class: "stratum-text" }, es(m.title, "stratum-title"), h("span", { class: "stratum-sub" }, m.subtitle)),
-          status ? h("span", { class: "stratum-status" }, status) : null
-        )
-      )
-    );
-  });
-
-  return h(
-    "main",
-    { class: "home" },
-    h(
-      "header",
-      { class: "home-head" },
-      h("div", { class: "home-row" }, h("span"), h("a", { class: "icon-btn ghost", href: "#/reglages", "aria-label": "Réglages" }, icon("settings"))),
-      h("h1", { class: "home-greet", lang: "es" }, greeting(pack)),
-      h(
-        "p",
-        { class: "home-meta" },
-        mins > 0 ? `${mins} min dans l'app aujourd'hui` : "Choisis un module pour commencer."
-      ),
-      last && last.path && last.path !== "/" ? h("a", { class: "resume", href: "#" + last.path }, `Reprendre : ${last.label}`) : null
-    ),
-    strata
-  );
-}
-
-function comingSoon(ctx, id) {
-  const m = ctx.pack.modules.find((x) => x.id === id) || ctx.pack.modules[0];
-  return h(
-    "main",
-    { class: "screen" },
-    topbar({ title: m.title, subtitle: m.subtitle, color: m.color, ink: m.ink }),
-    h(
-      "section",
-      { class: "sheet" },
-      h("p", { class: "lead" }, "Ce module est en préparation. En attendant, les autres modules sont prêts."),
-      h("a", { class: "btn", href: "#/verbs" }, "Aller aux verbes")
-    )
-  );
 }
 
 // ---------- Réglages ----------
@@ -150,10 +62,10 @@ function comingSoon(ctx, id) {
 function settings(ctx) {
   const { store: s } = ctx;
   const toggle = (key, label, hint) => {
-    const input = h("input", { type: "checkbox", checked: s.get(key, true) });
+    const input = h("input", { type: "checkbox", checked: s.get(key, key !== "settings/tu") });
     input.addEventListener("change", () => {
-      const other = key === "settings/tu" ? "settings/vos" : "settings/tu";
-      if (!input.checked && !s.get(other, true)) {
+      const other = { "settings/tu": "settings/vos", "settings/vos": "settings/tu" }[key] || "none";
+      if (!input.checked && other !== "none" && !s.get(other, other !== "settings/tu")) {
         input.checked = true;
         toast("Garde au moins tú ou vos.");
         return;
@@ -213,11 +125,12 @@ function settings(ctx) {
       { class: "sheet" },
       h("h2", { class: "section-title" }, "Tutoiement"),
       h("div", { class: "rows" },
-        toggle("settings/vos", "Travailler le vos", "La forme argentine : vos tenés, vos sos."),
-        toggle("settings/tu", "Travailler le tú", "La forme du Mexique, du Pérou, de la Colombie : tú tienes.")
+        toggle("settings/vos", "Travailler le vos", "La forme de Salta et de toute l'Argentine : vos tenés, vos sos."),
+        toggle("settings/tu", "Travailler aussi le tú", "La forme du Mexique, du Pérou, de la Colombie : tú tienes. Coupée au départ.")
       ),
-      h("h2", { class: "section-title" }, "Voix"),
+      h("h2", { class: "section-title" }, "Voix et sons"),
       h("div", { class: "rows" },
+        toggle("settings/sounds", "Sons de réussite et d'erreur", "Les petites notes pendant les étapes."),
         audio.recordedCount()
           ? h("div", { class: "row" }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, `${ctx.pack.voice.name}, voix ${ctx.pack.voice.origin === "Argentine" ? "argentine" : ctx.pack.voice.origin}`), h("span", { class: "row-sub" }, `${audio.recordedCount().toLocaleString("fr-FR")} enregistrements. Ils se téléchargent quand tu les écoutes, puis restent disponibles hors connexion.`)))
           : h("div", { class: "row" }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, "Enregistrements en préparation"), h("span", { class: "row-sub" }, "En attendant, l'app lit avec une voix de ton iPhone."))),

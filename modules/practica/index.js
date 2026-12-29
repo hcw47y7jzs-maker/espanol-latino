@@ -77,7 +77,7 @@ function hub() {
   const nDone = (prefix) => Object.keys(done).filter((k) => k.startsWith(prefix)).length;
   const sub = { frases: null, textos: `${nDone("textos:")} / ${D.lecturas.length} textes`, escucha: `${nDone("escucha:")} / ${D.escuchas.length} écoutes`, lectura: `${nDone("lectura:")} / ${D.lecturas.length} lectures`, escritura: `${C.store.get(K.writings(), []).length} textes écrits` };
   return screen(
-    bar({ title: M.title, subtitle: M.subtitle }),
+    bar({ title: M.title, back: "#/chemin/practice", subtitle: M.subtitle }),
     h("section", { class: "sheet" },
       h("p", { class: "lead" }, "Mettre en pratique tout ce que tu as appris : traduire, écouter, lire et écrire, du niveau A1 au C2."),
       aiNote(),
