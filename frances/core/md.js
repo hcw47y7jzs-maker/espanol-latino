@@ -5,7 +5,7 @@
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
-const NOTE_TITLES = { argentine: "En Francia", salta: "Para un argentino", astuce: "Consejo", piege: "Ojo" };
+const NOTE_TITLES = { argentine: "En la calle", salta: "Desde Salta", astuce: "Consejo", piege: "Ojo" };
 
 export function inline(text, lang) {
   let s = esc(text);

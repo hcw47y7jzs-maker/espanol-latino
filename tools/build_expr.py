@@ -7,12 +7,13 @@ Un groupe commence par « ## id | titre | description ». Les fichiers dont le n
 « latam » forment la moitié « Amérique latine », les autres la moitié « Argentine et Salta ».
 Usage : python3 tools/build_expr.py
 """
-import json, pathlib, re, sys, unicodedata
+import json, os, pathlib, re, sys, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PACK = ROOT / "packs" / "es-419"
+PACK = ROOT / os.environ.get("PACK_DIR", "packs/es-419")  # frances/packs/fr-FR pour l'app de français
 SRC = PACK / "expr_src"
-PROPER = {"Salta", "Chato", "Güemes"}
+FR = "fr-FR" in str(PACK)
+PROPER = {"Salta", "Chato", "Güemes", "Paris", "France"}
 LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
 REGIONS = {
     "latam": "Toute l'Amérique latine",
@@ -30,6 +31,18 @@ HALVES = [
     {"id": "latam", "title": "Toute l'Amérique latine", "text": "Les expressions comprises de Mexico à Buenos Aires, et quelques spécialités d'autres pays."},
     {"id": "ar", "title": "Argentine et Salta", "text": "L'espagnol d'Argentine, puis le parler de Salta et du Nord-Ouest : mots du quotidien, fêtes, cuisine et héritage quechua."},
 ]
+
+if FR:
+    REGIONS = {
+        "latam": "Francés de todos",
+        "ar": "Se escucha todos los días en Francia",
+        "noa": "Francés familiar, entre amigos",
+        "be": "Bélgica", "ch": "Suiza", "qc": "Quebec", "af": "África",
+    }
+    HALVES = [
+        {"id": "latam", "title": "El francés de todos", "text": "Saludos, pedidos y fórmulas que sirven con cualquier persona."},
+        {"id": "ar", "title": "Como se habla en la calle", "text": "Lo que dicen los franceses entre amigos, en el trabajo y en la mesa, y algunas palabras de otros países."},
+    ]
 
 errors = []
 
@@ -56,7 +69,7 @@ def plain_key(s):
 
 groups, items, seen_ids, seen_es = [], [], set(), {}
 for path in sorted(SRC.glob("*.txt")):
-    half = "latam" if "latam" in path.name else "ar"
+    half = "latam" if "latam" in path.name or "comun" in path.name else "ar"
     group = None
     for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
         line = raw.strip()
@@ -112,7 +125,7 @@ for path in sorted(SRC.glob("*.txt")):
                     es_ok.append(b)
         # Trou : la ponctuation d'ouverture/fermeture reste dans la phrase, et la majuscule de début
         # de phrase ne doit pas trahir la réponse (sauf nom propre).
-        m = re.match(r"^([¡¿]?)(.*?)([!?]?)$", spans[0])
+        m = re.match(r"^([¡¿]?)(.*?)( ?[!?]?)$", spans[0])
         lead, core, tail = m.groups()
         blank = core if core.split()[0] in PROPER else core[:1].lower() + core[1:]
         ex_q = re.sub(r"\[[^\]]+\]", lambda _: f"{lead}___{tail}", ex)

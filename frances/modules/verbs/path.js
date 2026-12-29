@@ -47,9 +47,14 @@ export async function createPath(C) {
   const withPerson = (slot) => (slot.label.includes("/") && slot.key !== "vos" ? pick(subject[slot.key]) : slot.label.split(" / ")[0]);
   const gap = (who, slot) => E.join(who, "___", form(slot.form));
   /** Phrase à compléter pour un verbe, un temps, une personne. */
+  const polish = C.lang.polish || ((s) => s); // élisions entre mots (« qu'il »)
   function frame(v, tense, slot) {
+    const f = rawFrame(v, tense, slot);
+    return { ...f, q: polish(f.q) };
+  }
+  function rawFrame(v, tense, slot) {
     const who = withPerson(slot);
-    if (tense === "imperativo") return { q: `___ (${v.inf}), s'il te plaît !`, ctx: `Le hablás ${C.pack.persons.imperativeAddressees[slot.key]}.` };
+    if (tense === "imperativo") return { q: `___ (${v.inf}) tout de suite !`, ctx: `Le hablás ${C.pack.persons.imperativeAddressees[slot.key]}.` };
     if (cfg.auxFrames[tense]) return { q: `${pick(cfg.auxFrames[tense])} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
     return { q: `${cap(pick(E.tenseById[tense].markers))} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
   }

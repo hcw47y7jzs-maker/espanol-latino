@@ -108,7 +108,7 @@ export function createVerbEngine({ pack, data, lang }) {
   function phrasePrompt(verb, tense, slot, rnd) {
     if (tense === "imperativo") {
       const who = pack.persons.imperativeAddressees[slot.key];
-      return { before: "", after: ` (${verb.inf}), s'il te plaît !`, context: `Le hablás ${who}.` };
+      return { before: "", after: ` (${verb.inf}) tout de suite !`, context: `Le hablás ${who}.` };
     }
     const t = tenseById[tense];
     const subj = slot.label === "tú / vos" ? pick(["tú", "vos"], rnd) : pick(pack.persons.subjects[slot.key], rnd);

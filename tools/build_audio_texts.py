@@ -9,7 +9,8 @@ import json, pathlib, re, sys, unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PACK_ID = sys.argv[1] if len(sys.argv) > 1 else "es-419"
-PACK = ROOT / "packs" / PACK_ID
+PACK = ROOT / PACK_ID if "/" in PACK_ID else ROOT / "packs" / PACK_ID
+FR = PACK.name.startswith("fr")
 
 
 def speech_key(text: str) -> str:
@@ -22,7 +23,7 @@ texts: dict[str, str] = {}
 
 def add(text: str, source: str) -> None:
     text = text.strip()
-    if not text or text.startswith("-") or not re.search(r"[a-záéíóúñü]", text, re.I):
+    if not text or text.startswith("-") or not re.search(r"[a-zà-ÿœ]", text, re.I):
         return  # les terminaisons seules (« -ar ») restent lues par la voix de l'appareil
     texts.setdefault(speech_key(text), text)
 
@@ -42,9 +43,11 @@ for v in verbs:
             if not form:
                 continue
             first = form.split("|")[0]
-            add(first, "forme")
+            for x in form.split("|") if FR else [first]:
+                add(x, "forme")
             if t != "imperativo":
-                add(f"{speech[order[i]]} {first}", "tableau")
+                who = speech[order[i]]
+                add(f"j'{first}" if FR and who == "je" and re.match(r"[aeiouyéèêàâîïôûœh]", first) and not re.match(r"ha[iï]", first) else f"{who} {first}", "tableau")
 
 # ---- Leçons : tous les passages en espagnol (*…*) ----
 for md in sorted((PACK / "lessons").rglob("*.md")):

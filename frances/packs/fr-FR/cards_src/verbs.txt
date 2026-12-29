@@ -1,0 +1,41 @@
+# tiempo | título | ejemplo con [palabras] | traducción | nota
+personas | El pronombre va siempre | [Je] parle, [tu] parles | hablo, hablás | Las dos formas suenan igual: sin pronombre no se entiende.
+personas | Tu es vos, vous es usted | [Vous] êtes d'ici ? | ¿Usted es de acá? | Con desconocidos, siempre vous. También es « ustedes ».
+personas | On: el « nosotros » de la calle | [On] va au cinéma ? | ¿Vamos al cine? | Al hablar se usa mucho más que nous. El verbo va como il.
+presente | Verbos en -er | je parl[e], tu parl[es] | hablo, hablás | Nueve de cada diez verbos franceses son así.
+presente | El -ent no suena | ils parl[ent] | ellos hablan | Se dice « parl », igual que je parle.
+presente | Nous y vous | nous parl[ons], vous parl[ez] | hablamos, usted habla | Son las dos que sí suenan distinto.
+presente | Être es ser y estar | Je [suis] argentin. Je [suis] fatigué. | Soy argentino. Estoy cansado. | Un solo verbo para los dos.
+presente | Con hambre y edad, avoir | J'[ai] vingt ans et j'[ai] faim. | Tengo veinte años y tengo hambre. | Igual que en español: tener.
+presente | Verbos como finir | je fin[is], nous fin[issons] | termino, terminamos | El plural agrega -iss-.
+presente | Tres vous raros | vous [êtes], vous [faites], vous [dites] | usted es, hace, dice | Todos los demás terminan en -ez.
+preterito | Dos palabras para un pasado | Hier, j'[ai mangé] une crêpe. | Ayer comí un panqueque. | Avoir en presente más el participio.
+preterito | El participio | parl[é], fin[i], vend[u] | hablado, terminado, vendido | -er da é, -ir da i, -re da u.
+preterito | Quince verbos van con être | Je [suis allé] à Paris. | Fui a París. | Ir, venir, llegar, salir, nacer, morir, quedarse, caerse...
+preterito | Con être, concuerda | elle est all[ée], ils sont all[és] | ella fue, ellos fueron | Como un adjetivo. Con avoir, no cambia.
+preterito | Los irregulares de siempre | j'ai [fait], j'ai [vu], j'ai [pris] | hice, vi, tomé | También: dit, mis, eu, été, pu, voulu.
+preterito | No, en pasado | Je [n']ai [pas] compris. | No entendí. | Ne y pas rodean al auxiliar.
+imperfecto | El mismo que en español | Avant, j'habit[ais] à Salta. | Antes vivía en Salta. | Si en español decís « vivía », va el imparfait.
+imperfecto | Sale de nous | nous [av]ons, j'[av]ais | tenemos, tenía | Sacás -ons y agregás -ais, -ait, -ions, -iez, -aient.
+imperfecto | Un solo irregular | j'[étais], nous [étions] | era, éramos | Être. Nada más.
+imperfecto | Para proponer | Et si on [allait] au marché ? | ¿Y si vamos al mercado? | Et si más imparfait: una invitación.
+futuro | El infinitivo más una terminación | je parler[ai], tu parler[as] | hablaré, hablarás | Son las formas de avoir: ai, as, a, ons, ez, ont.
+futuro | Raíces para aprender | je [ser]ai, j'[aur]ai, j'[ir]ai | seré, tendré, iré | Y ferai, pourrai, viendrai, verrai.
+futuro | Quand pide futuro | Quand tu [viendras], on mangera. | Cuando vengas, comemos. | En español va subjuntivo; en francés, futuro.
+futuro | Aller más infinitivo | Je [vais partir]. | Voy a salir. | Lo más común al hablar, como en Argentina.
+condicional | Para pedir bien | Je [voudrais] un café. | Quisiera un café. | Je veux suena brusco.
+condicional | Futuro más imperfecto | je parler[ais], il parler[ait] | hablaría, él hablaría | Raíz del futuro, final del imparfait.
+condicional | Nunca después de si | Si j'[avais] le temps, je viendrais. | Si tuviera tiempo, vendría. | Con si va el imparfait.
+condicional | Para aconsejar | Tu [devrais] dormir. | Deberías dormir. | Devoir en condicional.
+imperativo | El presente sin pronombre | [Viens] ! [Venez] ! | ¡Vení! ¡Venga! | Tu, nous y vous.
+imperativo | En -er, sin la s | [Mange] ! [Va] ! | ¡Comé! ¡Andá! | La s vuelve en vas-y.
+imperativo | En negativo no cambia | Ne [viens] pas ! | ¡No vengas! | Más fácil que en español.
+imperativo | El pronombre va atrás | Donne[-moi] le sel. | Dame la sal. | Me se vuelve moi. En negativo: ne me donne pas.
+subj_presente | Después de il faut que | Il faut que je [parte]. | Tengo que irme. | La frase más útil con subjuntivo.
+subj_presente | Sale de ils | ils [prenn]ent, que je [prenn]e | ellos toman, que yo tome | Sacás -ent y agregás -e, -es, -e, -ions, -iez, -ent.
+subj_presente | Los irregulares | que je [sois], que j'[aie], que j'[aille] | que yo sea, tenga, vaya | Y fasse, puisse, sache.
+subj_presente | J'espère que, sin subjuntivo | J'espère que tu [vas] bien. | Espero que estés bien. | Con espérer va el indicativo.
+passe_simple | El pasado de los libros | Il [entra] et [ferma] la porte. | Entró y cerró la puerta. | Se lee, casi nunca se dice.
+passe_simple | Se reconoce por il e ils | il parl[a], ils parl[èrent] | habló, hablaron | En los cuentos casi todo está en tercera persona.
+passe_simple | Los más comunes | il [fut], il [eut], il [fit] | fue, tuvo, hizo | Y vint, prit, dit, vit.
+passe_simple | Con i y con u | il fin[it], il voul[ut] | terminó, quiso | -ir da -it; muchos en -oir dan -ut.

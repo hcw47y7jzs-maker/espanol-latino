@@ -1,0 +1,620 @@
+{
+  "id": "fr-FR",
+  "name": "Francés de Francia",
+  "variant": "Francés de todos los días en Francia, con París como meta",
+  "uiLang": "es",
+  "speechLangs": [
+    "fr-FR",
+    "fr-CA",
+    "fr-BE",
+    "fr-CH",
+    "fr"
+  ],
+  "accentKeys": [
+    "é",
+    "è",
+    "ê",
+    "à",
+    "ç",
+    "ù",
+    "î",
+    "ô",
+    "û",
+    "œ",
+    "ë"
+  ],
+  "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1",
+    "C2"
+  ],
+  "greetings": {
+    "morning": "Bonjour",
+    "afternoon": "Bon après-midi",
+    "night": "Bonsoir"
+  },
+  "modules": [
+    {
+      "id": "verbs",
+      "title": "Verbes",
+      "subtitle": "Los verbos y sus tiempos",
+      "color": "#B42833",
+      "ink": "#FFFFFF",
+      "ready": true,
+      "dark": "#8A1B25"
+    },
+    {
+      "id": "grammar",
+      "title": "Grammaire",
+      "subtitle": "Las reglas que importan",
+      "color": "#6A4C9C",
+      "ink": "#FFFFFF",
+      "ready": true,
+      "dark": "#4D3476"
+    },
+    {
+      "id": "vocab",
+      "title": "Vocabulaire",
+      "subtitle": "Las palabras que se usan en Francia",
+      "color": "#237A59",
+      "ink": "#FFFFFF",
+      "ready": true,
+      "dark": "#165A40"
+    },
+    {
+      "id": "expressions",
+      "title": "Expressions",
+      "subtitle": "Lo que se dice en la calle",
+      "color": "#E9A820",
+      "ink": "#1F2347",
+      "ready": true,
+      "dark": "#8A5A0B"
+    },
+    {
+      "id": "pronunciation",
+      "title": "Prononciation",
+      "subtitle": "Escuchar, repetir, corregir",
+      "color": "#C23C72",
+      "ink": "#FFFFFF",
+      "ready": true,
+      "dark": "#932852"
+    },
+    {
+      "id": "practice",
+      "title": "Pratique",
+      "subtitle": "Traducir, comprender, escribir",
+      "color": "#23709D",
+      "ink": "#FFFFFF",
+      "ready": true,
+      "dark": "#155275"
+    }
+  ],
+  "persons": {
+    "order": [
+      "je",
+      "tu",
+      "il",
+      "nous",
+      "vous",
+      "ils"
+    ],
+    "labels": {
+      "je": "je",
+      "tu": "tu",
+      "il": "il / elle / on",
+      "nous": "nous",
+      "vous": "vous",
+      "ils": "ils / elles"
+    },
+    "imperativeLabels": {
+      "tu": "tu",
+      "nous": "nous",
+      "vous": "vous"
+    },
+    "subjects": {
+      "je": [
+        "je"
+      ],
+      "tu": [
+        "tu"
+      ],
+      "il": [
+        "il",
+        "elle",
+        "on"
+      ],
+      "nous": [
+        "nous"
+      ],
+      "vous": [
+        "vous"
+      ],
+      "ils": [
+        "ils",
+        "elles"
+      ]
+    },
+    "imperativeAddressees": {
+      "tu": "a un amigo (tu)",
+      "nous": "para proponerle algo a tu grupo (nous)",
+      "vous": "a una persona que tratás de usted, o a varias (vous)"
+    },
+    "ignoredWords": [
+      "je",
+      "j'",
+      "tu",
+      "il",
+      "elle",
+      "on",
+      "nous",
+      "vous",
+      "ils",
+      "elles",
+      "que",
+      "qu'"
+    ],
+    "speech": {
+      "je": "je",
+      "tu": "tu",
+      "il": "il",
+      "nous": "nous",
+      "vous": "vous",
+      "ils": "ils"
+    }
+  },
+  "verbs": {
+    "data": "verbs.json",
+    "tenses": [
+      {
+        "id": "presente",
+        "es": "Présent",
+        "fr": "Presente",
+        "level": "A1",
+        "lesson": "lessons/verbs/presente.md",
+        "markers": [
+          "Tous les jours,",
+          "Normalement,",
+          "En ce moment,",
+          "Le dimanche,",
+          "En général,",
+          "Ici,"
+        ]
+      },
+      {
+        "id": "preterito",
+        "es": "Passé composé",
+        "fr": "Pasado (passé composé)",
+        "level": "A2",
+        "lesson": "lessons/verbs/preterito.md",
+        "markers": [
+          "Hier,",
+          "Hier soir,",
+          "L'année dernière,",
+          "La semaine dernière,",
+          "En 2019,",
+          "Il y a deux ans,",
+          "L'autre jour,"
+        ]
+      },
+      {
+        "id": "imperfecto",
+        "es": "Imparfait",
+        "fr": "Imperfecto",
+        "level": "A2",
+        "lesson": "lessons/verbs/imperfecto.md",
+        "markers": [
+          "Avant,",
+          "À cette époque,",
+          "Chaque été, avant,",
+          "Pendant ces années-là,",
+          "De temps en temps, à l'époque,"
+        ]
+      },
+      {
+        "id": "futuro",
+        "es": "Futur simple",
+        "fr": "Futuro simple",
+        "level": "A2",
+        "lesson": "lessons/verbs/futuro.md",
+        "markers": [
+          "Demain,",
+          "L'année prochaine,",
+          "Dans dix ans,",
+          "Un jour,",
+          "La semaine prochaine,"
+        ]
+      },
+      {
+        "id": "condicional",
+        "es": "Conditionnel",
+        "fr": "Condicional",
+        "level": "B1",
+        "lesson": "lessons/verbs/condicional.md",
+        "markers": [
+          "Avec plus de temps,",
+          "Dans ce cas,",
+          "Avec plus d'argent,",
+          "Dans une autre vie,",
+          "Sans ce travail,"
+        ]
+      },
+      {
+        "id": "imperativo",
+        "es": "Impératif",
+        "fr": "Imperativo",
+        "level": "A2",
+        "lesson": "lessons/verbs/imperativo.md",
+        "markers": []
+      }
+    ],
+    "auxTenses": [
+      {
+        "id": "subj_presente",
+        "es": "Subjonctif présent",
+        "fr": "Subjuntivo presente"
+      },
+      {
+        "id": "passe_simple",
+        "es": "Passé simple",
+        "fr": "Pasado de los libros (passé simple)"
+      }
+    ],
+    "introLesson": {
+      "id": "personas",
+      "es": "Les personnes",
+      "fr": "Las personas: tu, vous y on",
+      "lesson": "lessons/verbs/personas.md"
+    }
+  },
+  "speechExtras": [
+    "Salut, comment ça va ?"
+  ],
+  "voice": {
+    "name": "Siwis",
+    "origin": "Francia",
+    "credit": "Voz Siwis (Piper, datos SIWIS de la Universidad de Edimburgo, licencia CC BY 4.0)"
+  },
+  "grammar": {
+    "data": "grammar/grammar.json"
+  },
+  "vocab": {
+    "data": "vocab.json"
+  },
+  "expressions": {
+    "data": "expressions.json"
+  },
+  "pronunciation": {
+    "data": "pron.json"
+  },
+  "practica": {
+    "data": "practica.json"
+  },
+  "cards": {
+    "data": "cards.json"
+  },
+  "journey": {
+    "data": "journey.json",
+    "verbs": {
+      "skip": [],
+      "intro": [
+        "être",
+        "avoir",
+        "parler",
+        "aller",
+        "habiter",
+        "vouloir"
+      ],
+      "show": [
+        "je",
+        "tu"
+      ],
+      "plan": {
+        "A1": [
+          [
+            "presente",
+            [
+              "A1"
+            ]
+          ]
+        ],
+        "A2": [
+          [
+            "preterito",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "imperativo",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "presente",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "imperfecto",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "futuro",
+            [
+              "A1"
+            ]
+          ]
+        ],
+        "B1": [
+          [
+            "condicional",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "preterito",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "imperativo",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "imperfecto",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "futuro",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "presente",
+            [
+              "B1"
+            ]
+          ]
+        ],
+        "B2": [
+          [
+            "subj_presente",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "condicional",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "preterito",
+            [
+              "B1"
+            ]
+          ],
+          [
+            "imperativo",
+            [
+              "B1"
+            ]
+          ],
+          [
+            "imperfecto",
+            [
+              "B1"
+            ]
+          ],
+          [
+            "futuro",
+            [
+              "B1"
+            ]
+          ],
+          [
+            "condicional",
+            [
+              "B1"
+            ]
+          ]
+        ],
+        "C1": [
+          [
+            "passe_simple",
+            [
+              "A1"
+            ]
+          ],
+          [
+            "subj_presente",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "presente",
+            [
+              "B2"
+            ]
+          ],
+          [
+            "preterito",
+            [
+              "B2"
+            ]
+          ],
+          [
+            "imperativo",
+            [
+              "B2"
+            ]
+          ],
+          [
+            "imperfecto",
+            [
+              "B2"
+            ]
+          ],
+          [
+            "futuro",
+            [
+              "B2"
+            ]
+          ],
+          [
+            "condicional",
+            [
+              "B2"
+            ]
+          ]
+        ],
+        "C2": [
+          [
+            "passe_simple",
+            [
+              "A2"
+            ]
+          ],
+          [
+            "presente",
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          [
+            "preterito",
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          [
+            "imperativo",
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          [
+            "imperfecto",
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          [
+            "futuro",
+            [
+              "C1",
+              "C2"
+            ]
+          ],
+          [
+            "condicional",
+            [
+              "C1",
+              "C2"
+            ]
+          ]
+        ]
+      },
+      "auxFrames": {
+        "subj_presente": [
+          "Il faut que",
+          "Je veux que",
+          "C'est mieux que",
+          "Je suis content que"
+        ],
+        "passe_simple": [
+          "Ce jour-là,",
+          "Cette nuit-là,",
+          "Alors,",
+          "Au village,"
+        ]
+      }
+    },
+    "pronunciation": {
+      "A1": [
+        "alfabeto",
+        "u-ou",
+        "finales",
+        "e-muda"
+      ],
+      "A2": [
+        "nasales",
+        "r",
+        "eu"
+      ],
+      "B1": [
+        "s-z",
+        "j-ch",
+        "v-b"
+      ],
+      "B2": [
+        "liaison",
+        "semivocales"
+      ],
+      "C1": [
+        "entonacion",
+        "oral"
+      ],
+      "C2": [
+        "trabalenguas"
+      ]
+    },
+    "expressions": {
+      "first": "ar",
+      "last": [
+        "mundo"
+      ]
+    }
+  },
+  "articles": {
+    "target": [
+      "le",
+      "la",
+      "l'",
+      "les",
+      "un",
+      "une",
+      "des"
+    ],
+    "native": [
+      "el",
+      "la",
+      "los",
+      "las",
+      "un",
+      "una",
+      "unos",
+      "unas"
+    ],
+    "gender": {
+      "le": "m",
+      "un": "m",
+      "la": "f",
+      "une": "f",
+      "l'": "any",
+      "les": "any",
+      "des": "any",
+      "el": "m"
+    }
+  }
+}

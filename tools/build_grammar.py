@@ -18,15 +18,18 @@ G | Quiero que {S} ___ ({inf}) temprano. | llegar, volver | tu, vos, el, nos, ud
 Les lignes G produisent un exercice T par verbe et par personne, avec les formes de verbs.json.
 Usage : python3 tools/build_grammar.py
 """
-import json, pathlib, re, sys
+import json, os, pathlib, re, sys
 from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PACK = ROOT / "packs" / "es-419"
+PACK = ROOT / os.environ.get("PACK_DIR", "packs/es-419")  # frances/packs/fr-FR pour l'app de français
 SRC = PACK / "grammar" / "src"
 LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
-P = ["yo", "tu", "vos", "el", "nos", "uds"]
-SUBJECTS = {"yo": ["yo"], "tu": ["tú"], "vos": ["vos"], "el": ["él", "ella", "usted"], "nos": ["nosotros", "nosotras"], "uds": ["ustedes", "ellos", "ellas"]}
+CONF = json.loads((PACK / "pack.json").read_text(encoding="utf-8"))
+P = CONF["persons"]["order"]
+SUBJECTS = CONF["persons"]["subjects"]
+FR = CONF["id"].startswith("fr")
+LANG = "fr" if FR else "es"
 
 verbs = {v["inf"]: v for v in json.loads((PACK / "verbs.json").read_text(encoding="utf-8"))["verbs"]}
 errors: list[str] = []
@@ -34,7 +37,12 @@ errors: list[str] = []
 
 def inline(s: str) -> str:
     s = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", s)
-    return re.sub(r"\*([^*]+)\*", r'<i lang="es">\1</i>', s)
+    return re.sub(r"\*([^*]+)\*", rf'<i lang="{LANG}">\1</i>', s)
+
+
+def elide(s: str) -> str:
+    s = re.sub(r"\b([Qq])ue (?=(il|ils|elle|elles|on)\b)", r"\1u'", s)
+    return re.sub(r"\b([Ss])i (?=ils?\b)", r"\1'", s)
 
 
 def full_sentence(q: str, answer: str) -> str:
@@ -42,7 +50,10 @@ def full_sentence(q: str, answer: str) -> str:
         answer = ""
     s = re.sub(r"___\s*\([^)]*\)", answer, q, count=1)
     s = s.replace("___", answer, 1)
-    s = re.sub(r"\s+([,.?!])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()
+    if FR:  # l'espace devant ? ! : ; se garde ; les apostrophes collent
+        s = elide(re.sub(r"\s+([,.])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()).replace("' ", "'")
+    else:
+        s = re.sub(r"\s+([,.?!])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()
     return s[0].upper() + s[1:] if s and s[0].islower() and q.startswith("___") else s
 
 
@@ -83,7 +94,14 @@ def expand_g(pid: str, ln: int, fields: list[str]) -> list[dict]:
             subj = SUBJECTS[p][k % len(SUBJECTS[p])]
             k += 1
             q = tpl.replace("{S}", subj).replace("{inf}", inf)
-            q = q[0].upper() + q[1:] if q.startswith(subj) else q
+            if FR and len(answers) > 1 and re.match(r"(est|sont) ", answers[0]):
+                a, b = answers[:2]
+                answers = {"il": [a], "ils": [a], "elle": [b], "elles": [b]}.get(subj, [a, a + "s", b, b + "s"])
+            if FR:
+                if subj == "je" and re.match(r"[aeiouyéèêàâîïôûœh]", answers[0], re.I) and not re.match(r"ha[iï]", answers[0]):
+                    q = re.sub(r"\bje ___", "j'___", q)
+                q = elide(q)
+            q = q[0].upper() + q[1:] if q.startswith(subj) or FR else q
             out.append({
                 "id": f"{pid}:g{ln}:{inf}:{p}", "t": "T", "q": q, "a": answers, "why": inline(why),
                 "full": full_sentence(q, answers[0]),

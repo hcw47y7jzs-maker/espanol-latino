@@ -1,0 +1,151 @@
+# punto | título | ejemplo con [palabras] | traducción | nota
+a1-genre | Casi siempre coincide, pero no siempre | [la] voiture, [le] lait | el auto, la leche | Aprendé cada palabra con su artículo.
+a1-genre | -tion y -té son femeninas | [la] question, [la] liberté | la pregunta, la libertad | Como -ción y -dad en español.
+a1-genre | -age y -ment son masculinas | [le] voyage, [le] moment | el viaje, el momento | Ojo: la plage, la page y l'image son femeninas.
+a1-articles | L' delante de vocal | [l']ami, [l']eau, [l']homme | el amigo, el agua, el hombre | La h casi siempre es muda y también cuenta.
+a1-articles | Des no se puede olvidar | J'ai acheté [des] livres. | Compré libros. | El sustantivo casi nunca va solo.
+a1-articles | Le lundi, lundi | [Le lundi], je travaille. | Los lunes trabajo. | Sin artículo, lundi es « este lunes ».
+a1-etre-avoir | Être: ser y estar | Je [suis] de Salta et je [suis] à Paris. | Soy de Salta y estoy en París. | Un solo verbo para los dos.
+a1-etre-avoir | Avoir para lo que se siente | J'[ai] froid, j'[ai] faim. | Tengo frío, tengo hambre. | Igual que en español.
+a1-etre-avoir | Avoir envie de, avoir besoin de | J'[ai envie de] dormir. | Tengo ganas de dormir. | Besoin de: necesitar.
+a1-adjectifs | El femenino agrega una e | peti[t], peti[te] | chico, chica | En femenino la t se escucha.
+a1-adjectifs | Los cortos van adelante | une [petite] maison, un [bon] vin | una casa chica, un buen vino | Petit, grand, bon, beau, jeune, vieux, nouveau.
+a1-adjectifs | Los colores van atrás | une voiture [rouge] | un auto rojo | Como en español.
+a1-negation | Dos palabras para decir no | Je [ne] parle [pas] anglais. | No hablo inglés. | Ne antes del verbo, pas después.
+a1-negation | En la calle, el ne se cae | J'aime [pas], je sais [pas] | no me gusta, no sé | Para hablar, no para escribir.
+a1-negation | Un se vuelve de | Je n'ai pas [de] chat. | No tengo gato. | También des, du y de la.
+a1-questions | Lo más fácil: la voz sube | Tu viens [?] | ¿Venís? | Un solo signo, al final.
+a1-questions | Est-ce que sirve siempre | [Est-ce que] tu parles français ? | ¿Hablás francés? | Se dice « esk ».
+a1-questions | Qué, con verbo | [Qu'est-ce que] tu fais ? | ¿Qué hacés? | Con un sustantivo: quel jour, quelle heure.
+a1-possessifs | Mon, ma, mes | [mon] père, [ma] mère, [mes] parents | mi papá, mi mamá, mis padres | Cambia con la cosa.
+a1-possessifs | Mon amie, aunque sea mujer | [mon] amie, [ton] école | mi amiga, tu escuela | Delante de vocal no va ma ni ta.
+a1-possessifs | Su: son o leur | [son] frère, [leur] frère | su hermano (de él), su hermano (de ellos) | Leur es de varias personas.
+a1-demonstratifs | Un solo « este, ese » | [ce] livre, [cette] rue, [ces] gens | este libro, esa calle, esa gente | Cet delante de vocal: cet homme.
+a1-demonstratifs | Ça: eso | C'est quoi, [ça] ? | ¿Qué es eso? | También en ça va, ça marche, ça dépend.
+a1-demonstratifs | El de, la de | ma voiture et [celle] de Paul | mi auto y el de Paul | Celui, celle, ceux, celles.
+a1-partitifs | Pan no va solo | Je mange [du] pain. | Como pan. | Du, de la, de l', des.
+a1-partitifs | Gustos con le, cantidades con du | J'aime [le] café. Je bois [du] café. | Me gusta el café. Tomo café. | Mirá el verbo.
+a1-partitifs | Pas de, beaucoup de | Pas [de] sucre, merci. | Sin azúcar, gracias. | Después de una cantidad también va de.
+a1-cest-ilya | Il y a no cambia | [Il y a] un bus, [il y a] deux bus | hay un colectivo, hay dos | Al hablar suena « ya ».
+a1-cest-ilya | C'est presenta | [C'est] un ami. [C'est] Paul. | Es un amigo. Es Paul. | Con un, le, mon o un nombre.
+a1-cest-ilya | Il est describe | [Il est] sympa, [il est] médecin. | Es simpático, es médico. | Con un adjetivo o un oficio sin artículo.
+a2-contractes | À + le = au | Je vais [au] marché. | Voy al mercado. | En plural, aux: aux toilettes.
+a2-contractes | De + le = du | Je viens [du] marché. | Vengo del mercado. | En plural, des.
+a2-contractes | Jugar y tocar | jouer [au] foot, jouer [de la] guitare | jugar al fútbol, tocar la guitarra | À para juegos, de para instrumentos.
+a2-lieux | Ciudad con à, país con en | [à] Paris, [en] France | en París, en Francia | País masculino: au Brésil.
+a2-lieux | Chez: en lo de | [chez] Paul, [chez] le médecin | en lo de Paul, en el médico | Siempre con una persona.
+a2-lieux | Cómo viajás | [en] train, [à] pied | en tren, a pie | À para pie y bicicleta.
+a2-cod | Delante del verbo | Je [le] vois, je [la] connais. | Lo veo, la conozco. | Delante de vocal: je l'aime.
+a2-cod | Con dos verbos, pegado al segundo | Je vais [t']aider. | Te voy a ayudar. | Nunca « je te vais aider ».
+a2-cod | Sin « a » para las personas | Je vois Paul. Je [le] vois. | Veo a Paul. Lo veo. | Voir, connaître, aider, écouter van directo.
+a2-coi | Lui: a él o a ella | Je [lui] téléphone. | Le hablo por teléfono. | Un solo pronombre para los dos.
+a2-coi | Leur: a ellos | Je [leur] écris. | Les escribo. | Sin s cuando es pronombre.
+a2-coi | Te extraño, al revés | Tu [me manques]. | Te extraño. | El que falta es el sujeto.
+a2-reflechis | Me, te, se | je [me] lève, tu [te] lèves | me levanto, te levantás | Con vocal: je m'appelle.
+a2-reflechis | En pasado, con être | Je me [suis] levé tôt. | Me levanté temprano. | Todos los verbos con se.
+a2-reflechis | Sin se en francés | rester, tomber, partir | quedarse, caerse, irse | Al revés: se promener es pasear.
+a2-futur-proche | Voy a, sin à | Je [vais manger]. | Voy a comer. | Aller más el infinitivo, nada en el medio.
+a2-futur-proche | Recién: venir de | Je [viens d']arriver. | Recién llegué. | La mejor traducción de « recién ».
+a2-futur-proche | Estoy haciendo | Je suis [en train de] lire. | Estoy leyendo. | Solo para insistir: je lis alcanza.
+a2-comparatifs | Más, menos, tan | [plus] grand [que], [aussi] grand [que] | más grande que, tan grande como | Siempre con que.
+a2-comparatifs | Mejor: meilleur o mieux | un [meilleur] café, tu parles [mieux] | un café mejor, hablás mejor | Meilleur con cosas, mieux con verbos.
+a2-comparatifs | El más | la ville [la plus] belle | la ciudad más linda | El artículo se repite si va atrás.
+a2-quantite | Beaucoup de no cambia | [beaucoup de] gens, [beaucoup de] temps | mucha gente, mucho tiempo | Ni género ni plural.
+a2-quantite | Très con adjetivo, beaucoup con verbo | [très] bien, je travaille [beaucoup] | muy bien, trabajo mucho | Merci beaucoup.
+a2-quantite | Demasiado y bastante | [trop de] bruit, [assez d']argent | demasiado ruido, bastante plata | Siempre con de.
+a2-temps | Terminó: il y a | Je suis arrivé [il y a] deux ans. | Llegué hace dos años. | Con el pasado.
+a2-temps | Sigue: depuis | J'habite ici [depuis] deux ans. | Hace dos años que vivo acá. | Con el presente.
+a2-temps | Dentro de: dans | Je reviens [dans] cinq minutes. | Vuelvo dentro de cinco minutos. | En cinq minutes es lo que tardás.
+a2-adverbes | Femenino más -ment | heureuse[ment], lente[ment] | felizmente, lentamente | Como -mente en español.
+a2-adverbes | Bon no es bien | un [bon] film, il chante [bien] | una buena película, canta bien | C'est bon: está rico.
+a2-adverbes | Los cortos, en el medio | J'ai [bien] dormi. | Dormí bien. | Bien, mal, trop, déjà, beaucoup.
+a2-auxiliaire | Ir y venir, con être | Je [suis] parti, elle [est] venue. | Me fui, ella vino. | Quince verbos y todos los que llevan se.
+a2-auxiliaire | Caminar, con avoir | J'[ai] marché, j'[ai] couru. | Caminé, corrí. | Es movimiento, pero va con avoir.
+a2-auxiliaire | Con un objeto, avoir | J'[ai] sorti le chien. | Saqué al perro. | Je suis sorti: salí.
+b1-pc-imparfait | El decorado y el hecho | Je [dormais] quand il [est arrivé]. | Dormía cuando llegó. | La misma elección que en español.
+b1-pc-imparfait | La costumbre | Avant, on [allait] à la mer. | Antes íbamos al mar. | Avant, souvent, chaque été.
+b1-pc-imparfait | J'ai eu peur | J'[ai eu] peur, j'[avais] froid. | Me asusté, tenía frío. | Un golpe o un estado.
+b1-y-en | Y: ahí | Tu vas à Paris ? J'[y] vais. | ¿Vas a París? Sí, voy. | En francés no se puede dejar afuera.
+b1-y-en | En: de eso | J'[en] ai deux. | Tengo dos. | Con cantidades y con de.
+b1-y-en | Frases con y, en | On [y] va ! J'[en] ai marre. | ¡Vamos! Estoy harto. | Se aprenden enteras.
+b1-relatifs | Qui más verbo | le train [qui] arrive | el tren que llega | Sujeto: qui, también para cosas.
+b1-relatifs | Que más persona | le film [que] je regarde | la película que miro | Objeto: que, qu' delante de vocal.
+b1-relatifs | Dont: del que, cuyo | le livre [dont] je parle | el libro del que hablo | Con todos los verbos con de.
+b1-toniques | Después de una preposición | avec [moi], chez [eux] | conmigo, en lo de ellos | Moi, toi, lui, elle, nous, vous, eux, elles.
+b1-toniques | Yo también, yo tampoco | [Moi aussi]. [Moi non plus]. | Yo también. Yo tampoco. | Nunca je aussi.
+b1-toniques | Para insistir | [Moi], je préfère le thé. | Yo prefiero el té. | Muy común al hablar.
+b1-double-pronoms | Te lo: te le | Je [te le] donne. | Te lo doy. | Como en español.
+b1-double-pronoms | Se lo: le lui | Je [le lui] donne. | Se lo doy. | Con lui y leur se da vuelta.
+b1-double-pronoms | Dámelo | Donne-[le-moi] ! | ¡Dámelo! | En la orden, le va primero.
+b1-indefinis | Nadie: personne ne | [Personne n']est venu. | No vino nadie. | Con ne, sin pas.
+b1-indefinis | Algo de bueno | [quelque chose de] bon | algo rico | Rien de grave: nada grave.
+b1-indefinis | Cualquiera | [N'importe quoi] ! | ¡Cualquiera! | También n'importe qui, n'importe où.
+b1-subj-obligation | Hay que: il faut que | [Il faut que] tu [viennes]. | Tenés que venir. | La frase más útil con subjuntivo.
+b1-subj-obligation | Querer que | Je veux que tu [sois] là. | Quiero que estés acá. | Como en español.
+b1-subj-obligation | Mismo sujeto, infinitivo | Je veux [partir]. | Quiero irme. | Sin que.
+b1-subj-doute | Estoy contento de que | Je suis content que tu [sois] là. | Me alegra que estés acá. | Emoción: subjuntivo.
+b1-subj-doute | J'espère que, sin subjuntivo | J'espère que tu [viendras]. | Espero que vengas. | La gran trampa para nosotros.
+b1-subj-doute | No creo que | Je ne crois pas qu'il [soit] malade. | No creo que esté enfermo. | Negativo: subjuntivo.
+b1-si | Posible | [S'il fait] beau, on [ira] à la plage. | Si hace lindo, vamos a la playa. | Si más presente, y futuro.
+b1-si | Imaginado | [Si j'avais] le temps, je [viendrais]. | Si tuviera tiempo, vendría. | Si más imparfait, y condicional.
+b1-si | Propuesta | [Si on sortait] ? | ¿Y si salimos? | Una invitación suave.
+b1-discours | Me dice que venga | Il me dit [de venir]. | Me dice que venga. | Una orden: de más infinitivo.
+b1-discours | Pregunta si | Il demande [si] tu viens. | Pregunta si venís. | Ce que para « qué ».
+b1-discours | Los tiempos se corren | Il a dit qu'il [viendrait]. | Dijo que vendría. | Futuro pasa a condicional.
+b1-pqp | Había comido | j'[avais mangé], j'[étais parti] | había comido, me había ido | Avoir o être en imparfait.
+b1-pqp | Antes de otro pasado | Le train [était parti] quand je suis arrivé. | El tren ya se había ido cuando llegué. | En francés no se puede evitar.
+b1-pqp | Lamentar | Si j'[avais su] ! | ¡Si hubiera sabido! | Con si, para lo que ya no fue.
+b1-connecteurs | Así que: du coup, donc | Il pleut, [du coup] on reste. | Llueve, así que nos quedamos. | Du coup al hablar, donc al escribir.
+b1-connecteurs | Sin embargo: pourtant | Il est riche, [pourtant] il est triste. | Es rico, y sin embargo está triste. | Par contre: en cambio.
+b1-connecteurs | Gracias a, por culpa de | [grâce à] toi, [à cause de] la pluie | gracias a vos, por la lluvia | Lo bueno y lo malo.
+b2-cond-passe | Habría venido | je [serais venu], j'[aurais mangé] | habría venido, habría comido | Avoir o être en condicional.
+b2-cond-passe | Si hubiera sabido | Si j'[avais su], je [serais venu]. | Si hubiera sabido, habría venido. | Los dos tiempos son distintos.
+b2-cond-passe | Tendría que haber | J'[aurais dû] t'appeler. | Tendría que haberte llamado. | Tu aurais pu: podrías haber.
+b2-passif | On: la pasiva de la charla | [On] parle espagnol ici. | Acá se habla español. | La más natural.
+b2-passif | Être más participio | La maison [a été vendue]. | La casa fue vendida. | El participio concuerda.
+b2-passif | Me robaron | Je [me suis fait voler] mon sac. | Me robaron la cartera. | Se faire más infinitivo.
+b2-gerondif | Cantando: en chantant | Il cuisine [en chantant]. | Cocina cantando. | En más la raíz de nous más -ant.
+b2-gerondif | La manera | J'ai appris [en écoutant]. | Aprendí escuchando. | Siempre el mismo sujeto.
+b2-gerondif | Estoy comiendo, no | Je [suis en train de] manger. | Estoy comiendo. | Nunca je suis mangeant.
+b2-accord-cod | El objeto va antes | les fleurs que j'ai achet[ées] | las flores que compré | Entonces el participio concuerda.
+b2-accord-cod | El objeto va después | J'ai achet[é] des fleurs. | Compré flores. | No cambia.
+b2-accord-cod | A veces se escucha | la lettre que j'ai écri[te] | la carta que escribí | Écrite, mise, prise, faite, ouverte.
+b2-relatifs-composes | Con el que: avec lequel | le stylo avec [lequel] j'écris | la lapicera con la que escribo | Para cosas. Para personas, avec qui.
+b2-relatifs-composes | Auquel, duquel | le projet [auquel] je pense | el proyecto en el que pienso | À y de se pegan.
+b2-relatifs-composes | ¿Cuál? | [Lequel] tu préfères ? | ¿Cuál preferís? | Laquelle, lesquels, lesquelles.
+b2-subj-conjonctions | Para que: pour que | Je parle lentement [pour que] tu [comprennes]. | Hablo despacio para que entiendas. | Subjuntivo, como en español.
+b2-subj-conjonctions | Aunque: bien que | [Bien qu']il [soit] tard, je sors. | Aunque es tarde, salgo. | Siempre subjuntivo. Même si: indicativo.
+b2-subj-conjonctions | Ojalá: pourvu que | [Pourvu qu']il fasse beau ! | ¡Ojalá haga lindo! | Un deseo en una sola palabra.
+b2-mise-en-relief | Yo pagué | [C'est moi qui] ai payé. | Yo pagué. | El verbo concuerda con moi: j'ai.
+b2-mise-en-relief | Mañana nos vamos | [C'est] demain [qu']on part. | Nos vamos mañana. | Para lo que no es sujeto, que.
+b2-mise-en-relief | Lo que me gusta es | [Ce que] j'aime, [c'est] le silence. | Lo que me gusta es el silencio. | Ce qui, si es sujeto.
+b2-negation | Solo: ne … que | Je [n']ai [que] dix euros. | Solo tengo diez euros. | No niega, limita.
+b2-negation | Ni … ni | Je [ne] bois [ni] café [ni] thé. | No tomo ni café ni té. | Con ne, sin pas.
+b2-negation | No venir: juntos | Je préfère [ne pas] venir. | Prefiero no venir. | Con infinitivo, los dos adelante.
+b2-verbes-prepositions | Empezar a, lograr | commencer [à] lire, réussir [à] lire | empezar a leer, lograr leer | También apprendre à, aider à, arriver à.
+b2-verbes-prepositions | Decidir irse: de | J'ai décidé [de] partir. | Decidí irme. | También essayer, oublier, promettre, arrêter.
+b2-verbes-prepositions | Espero venir: nada | J'espère venir. Je sais nager. | Espero venir. Sé nadar. | Vouloir, pouvoir, aimer, préférer.
+c1-concession | Por más que: avoir beau | J'[ai beau chercher], je ne trouve pas. | Por más que busco, no encuentro. | Sin mais después.
+c1-concession | Digas lo que digas | [quoi que] tu [dises] | digas lo que digas | Separado y con subjuntivo.
+c1-concession | Igual, de todos modos | Il pleut, mais je sors [quand même]. | Llueve, pero salgo igual. | También es un reproche suave.
+c1-futur-anterieur | Cuando hayas terminado | Quand tu [auras fini], appelle-moi. | Cuando hayas terminado, llamame. | Futuro de avoir o être más participio.
+c1-futur-anterieur | Dentro de un año | Dans un an, j'[aurai appris] le français. | En un año habré aprendido francés. | Algo ya cumplido en el futuro.
+c1-futur-anterieur | Habrá perdido el tren | Il [a dû rater] son train. | Habrá perdido el tren. | Al hablar, devoir en pasado.
+c1-inversion | Quizás venga | [Peut-être viendra-t-il]. | Quizás venga. | Al hablar: il viendra peut-être.
+c1-inversion | Sans doute no es sin duda | [Sans doute] a-t-elle raison. | Probablemente tenga razón. | Sin duda: sans aucun doute.
+c1-inversion | Una t entre dos vocales | A[-t-]il faim ? | ¿Tiene hambre? | Parle-t-elle, viendra-t-il.
+c1-ne-expletif | Un ne que no niega | avant qu'il [ne] parte | antes de que se vaya | Tono cuidado; se puede sacar.
+c1-ne-expletif | La mejor que vi | le plus beau film que j'[aie vu] | la mejor película que vi | Subjuntivo después de un superlativo.
+c1-ne-expletif | Que hayas venido | Je suis content que tu [sois venu]. | Me alegra que hayas venido. | Subjuntivo de être o avoir más participio.
+c1-nominalisation | Subieron los precios | [l'augmentation] des prix | la suba de los precios | Un verbo se vuelve sustantivo.
+c1-nominalisation | Se fue: son départ | arriver, [l'arrivée] ; partir, [le départ] | llegar, la llegada; irse, la partida | Así escriben los diarios.
+c1-nominalisation | Debido a | [en raison de] la grève | debido a la huelga | Faute de: por falta de.
+c2-passe-simple | Solo para leer | Il [entra] et [s'assit]. | Entró y se sentó. | Novelas, cuentos, historia.
+c2-passe-simple | Fut, eut, fit, vint | il [fut], il [eut], il [fit], il [vint] | fue, tuvo, hizo, vino | Los cuatro que vas a ver siempre.
+c2-passe-simple | Il vit: vive o vio | Il [vit] une lumière. | Vio una luz. | El contexto decide.
+c2-registres | Tres maneras de decir trabajo | le [boulot], le travail, l'[emploi] | el laburo, el trabajo, el empleo | Familiar, corriente, cuidado.
+c2-registres | T'as, t'es, j'sais pas | [T'as] faim ? [T'es] où ? | ¿Tenés hambre? ¿Dónde estás? | Al hablar la u de tu se cae.
+c2-registres | Verlan: el vesre francés | [meuf], [ouf], [relou] | mina, loco, pesado | Femme, fou, lourd, al revés.
+c2-homophones | A o à | Il [a] faim, il va [à] Paris. | Tiene hambre, va a París. | Si podés decir avait, es a.
+c2-homophones | -er o -é | Je vais mang[er]. J'ai mang[é]. | Voy a comer. Comí. | Probá con vendre y vendu.
+c2-homophones | Ces, ses, c'est, s'est | [C'est] Paul et [ses] amis. | Es Paul y sus amigos. | Cuatro palabras, un sonido.

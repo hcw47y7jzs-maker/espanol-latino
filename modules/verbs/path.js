@@ -49,25 +49,27 @@ export async function createPath(C) {
   const polish = C.lang.polish || ((s) => s); // élisions entre mots (« qu'il »)
   function frame(v, tense, slot) {
     const f = rawFrame(v, tense, slot);
-    return { ...f, q: polish(f.q) };
+    return { ...f, slot: { ...slot, who: f.who, form: E.agree(f.who, slot.form) }, q: polish(f.q) };
   }
   function rawFrame(v, tense, slot) {
     const who = withPerson(slot);
     if (tense === "imperativo") return { q: `¡___ (${v.inf}), por favor!`, ctx: `Tu parles ${C.pack.persons.imperativeAddressees[slot.key]}.` };
-    if (cfg.auxFrames[tense]) return { q: `${pick(cfg.auxFrames[tense])} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
-    return { q: `${cap(pick(E.tenseById[tense].markers))} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    if (cfg.auxFrames[tense]) return { who, q: `${pick(cfg.auxFrames[tense])} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    return { who, q: `${cap(pick(E.tenseById[tense].markers))} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
   }
   const form = (f) => f.split("|")[0];
-  const say = (tense, slot) => (tense === "imperativo" ? form(slot.form) : E.join(slot.label === "vos" ? C.pack.persons.speech.vos : C.pack.persons.speech[slot.key], form(slot.form), form(slot.form)));
+  const say = (tense, slot) => (tense === "imperativo" ? form(slot.form) : E.join(slot.label === "vos" ? C.pack.persons.speech.vos : (C.lang.agree && slot.who) || C.pack.persons.speech[slot.key], form(slot.form), form(slot.form)));
   const common = (v, tense, slot) => ({ rec: [statsKey, `${v.inf}|${tense}`], full: say(tense, slot), sayText: form(slot.form) });
 
   function typed(v, tense, slot) {
     const f = frame(v, tense, slot);
-    const it = { verb: v, tense, i: slot.i };
+    slot = f.slot;
+    const it = { verb: v, tense, i: slot.i, who: f.who };
     return { t: "T", q: f.q, fr: f.ctx, a: answers(slot.form), grade: (ans) => E.check(it, ans), ...common(v, tense, slot) };
   }
   function choose(v, tense, slot) {
     const f = frame(v, tense, slot);
+    slot = f.slot;
     const good = answers(slot.form);
     const pool = [];
     const add = (x) => { const y = x && form(x); if (y && !good.includes(y) && !pool.includes(y)) pool.push(y); };
@@ -79,7 +81,7 @@ export async function createPath(C) {
     const o = shuffle([form(slot.form), ...new Set([...same, ...pool])].slice(0, 4));
     if (o.length < 3) return typed(v, tense, slot);
     const c = o.indexOf(form(slot.form));
-    return { t: "Q", q: f.q, fr: f.ctx, o, oLang: "es", c, why: "", explain: (ans) => E.check({ verb: v, tense, i: slot.i }, o[ans]).html, ...common(v, tense, slot) };
+    return { t: "Q", q: f.q, fr: f.ctx, o, oLang: "es", c, why: "", explain: (ans) => E.check({ verb: v, tense, i: slot.i, who: f.who }, o[ans]).html, ...common(v, tense, slot) };
   }
   /** « Qui parle ? » : reconnaître la personne à la terminaison. */
   function who(v, tense, slot) {

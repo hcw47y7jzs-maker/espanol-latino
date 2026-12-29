@@ -4,12 +4,13 @@ Une ligne = une carte : clé | titre | exemple avec [mots mis en valeur] | tradu
 La clé est l'identifiant du point de grammaire, du temps ou de la leçon de prononciation.
 Usage : python3 tools/build_cards.py
 """
-import json, pathlib, re, sys
+import json, os, pathlib, re, sys
 
-PACK = pathlib.Path(__file__).resolve().parent.parent / "packs" / "es-419"
+PACK = pathlib.Path(__file__).resolve().parent.parent / os.environ.get("PACK_DIR", "packs/es-419")
+CONF = json.loads((PACK / "pack.json").read_text(encoding="utf-8"))["verbs"]
 known = {
     "grammar": {p["id"] for p in json.loads((PACK / "grammar/grammar.json").read_text(encoding="utf-8"))["points"]},
-    "verbs": {"personas", "presente", "preterito", "imperfecto", "futuro", "condicional", "imperativo", "subj_presente", "subj_imperfecto"},
+    "verbs": {"personas", *(t["id"] for t in CONF["tenses"] + CONF["auxTenses"])},
     "pron": {l["id"] for l in json.loads((PACK / "pron.json").read_text(encoding="utf-8"))["lessons"]},
 }
 out, errors = {}, []

@@ -9,6 +9,15 @@ export function join(who, shown, form = shown) {
   if (who === "je" && vowel(form)) return `j'${shown}`;
   return `${who} ${shown}`;
 }
+/** Con « être », el participio concuerda con el sujeto que se ve: « elle est allée », « ils sont allés ». */
+export function agree(who, form) {
+  const all = form.split("|");
+  if (all.length < 2 || !/^(est|sont) /.test(all[0])) return form;
+  if (who === "il" || who === "ils") return all[0];
+  if (who === "elle" || who === "elles") return all[1];
+  if (who === "on") return [all[0], `${all[0]}s`, all[1], `${all[1]}s`].join("|").replace(/ss\b/g, "s");
+  return form;
+}
 /** « que il » se escribe « qu'il ». */
 export const polish = (s) => s.replace(/\b([Qq])ue (?=(il|ils|elle|elles|on)\b)/g, "$1u'").replace(/\b([Ss])i (?=ils?\b)/g, "$1'");
 

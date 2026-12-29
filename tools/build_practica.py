@@ -6,10 +6,12 @@
 - escritura.txt    : sujets d'expression écrite et défis
 Usage : python3 tools/build_practica.py
 """
-import json, pathlib, re, sys
+import json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PACK = ROOT / "packs" / "es-419"
+PACK = ROOT / os.environ.get("PACK_DIR", "packs/es-419")  # frances/packs/fr-FR pour l'app de français
+FR = "fr-FR" in str(PACK)
+WORD = r"[a-zàâäçéèêëîïôöùûüœ]+" if FR else r"[a-záéíóúñü]+"
 SRC = PACK / "practica_src"
 LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"]
 errors = []
@@ -91,7 +93,7 @@ def parse_texts(pattern, dialog):
                 stmt, _, ans = line[3:].rpartition(" | ")
                 if ans not in ("V", "F"):
                     fail(where, "vrai/faux sans V ou F"); continue
-                cur["q"].append({"q": stmt.strip(), "o": ["Vrai", "Faux"] if cur["lvl"] in ("A1", "A2") else ["Verdadero", "Falso"], "c": 0 if ans == "V" else 1, "vf": True})
+                cur["q"].append({"q": stmt.strip(), "o": (["Verdadero", "Falso"] if FR else ["Vrai", "Faux"]) if cur["lvl"] in ("A1", "A2") else (["Vrai", "Faux"] if FR else ["Verdadero", "Falso"]), "c": 0 if ans == "V" else 1, "vf": True})
             elif line.startswith("? "):
                 f = [x.strip() for x in line[2:].split(" | ")]
                 if len(f) < 3:
@@ -123,12 +125,12 @@ for t in escuchas:
 vocab = json.loads((PACK / "vocab.json").read_text(encoding="utf-8"))["words"]
 vmap = {}
 for w in vocab:
-    if re.fullmatch(r"[a-záéíóúñü]+", w["es"]) and (w.get("rank") or 9999) > 120:  # on évite les mots-outils
+    if re.fullmatch(WORD, w["es"]) and (w.get("rank") or 9999) > 120:  # on évite les mots-outils
         vmap.setdefault(w["es"], w)
 for t in lecturas:
     seen, picks = set(), []
     for i, ln in enumerate(t["lines"]):
-        for tok in re.findall(r"[a-záéíóúñü]+", ln["es"].lower()):
+        for tok in re.findall(WORD, ln["es"].lower()):
             w = vmap.get(tok)
             if w and tok not in seen and len(tok) > 3:
                 seen.add(tok)
