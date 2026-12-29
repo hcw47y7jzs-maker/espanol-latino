@@ -1,0 +1,103 @@
+# Frases de los ejercicios de orden de la gramática
+a1-genre | El dolor es fuerte. | La douleur est forte.
+a1-articles | Los chicos comen manzanas. | Les enfants mangent des pommes.
+a1-articles | Tengo amigos en Francia. | J'ai des amis en France.
+a1-etre-avoir | Tenés razón, es tarde. | Tu as raison, il est tard.
+a1-etre-avoir | Tenemos ganas de salir esta noche. | On a envie de sortir ce soir.
+a1-adjectifs | Tiene un auto nuevo blanco. | Elle a une nouvelle voiture blanche.
+a1-adjectifs | Es un viejo amigo de Salta. | C'est un vieil ami de Salta.
+a1-negation | No trabajo los domingos. | Je ne travaille pas le dimanche.
+a1-negation | No hay más pan. | Il n'y a plus de pain.
+a1-negation | No conozco a nadie en París. | Je ne connais personne à Paris.
+a1-questions | ¿Usted habla español? | Est-ce que vous parlez espagnol ?
+a1-questions | ¿Qué querés tomar? | Qu'est-ce que tu veux boire ?
+a1-possessifs | Mi hermana vive con su novio. | Ma sœur habite avec son ami.
+a1-possessifs | ¿Dónde están mis anteojos? | Où sont mes lunettes ?
+a1-demonstratifs | Esta calle es muy tranquila. | Cette rue est très calme.
+a1-demonstratifs | Esa gente es muy amable. | Ces gens sont très gentils.
+a1-partitifs | Quisiera leche y huevos. | Je voudrais du lait et des œufs.
+a1-partitifs | No hay azúcar en mi té. | Il n'y a pas de sucre dans mon thé.
+a1-cest-ilya | Hay un mercado en la plaza. | Il y a un marché sur la place.
+a1-cest-ilya | Es una ciudad muy linda. | C'est une très belle ville.
+a2-contractes | Los chicos juegan a la pelota. | Les enfants jouent au ballon.
+a2-contractes | Salgo del trabajo a las seis. | Je sors du travail à six heures.
+a2-lieux | La estación está enfrente del hotel. | La gare est en face de l'hôtel.
+a2-lieux | Mañana voy al médico. | Demain, je vais chez le médecin.
+a2-cod | No la conozco. | Je ne la connais pas.
+a2-cod | Los vamos a invitar el sábado. | On va les inviter samedi.
+a2-cod | Te llamo esta noche. | Je t'appelle ce soir.
+a2-coi | Le voy a regalar un libro. | Je vais lui offrir un livre.
+a2-coi | Extraño mucho a mi familia. | Ma famille me manque beaucoup.
+a2-coi | No les contesta nunca. | Il ne leur répond jamais.
+a2-reflechis | No me siento bien. | Je ne me sens pas bien.
+a2-reflechis | Se conocieron en París. | Ils se sont rencontrés à Paris.
+a2-futur-proche | Te voy a llamar mañana. | Je vais t'appeler demain.
+a2-futur-proche | Ella recién salió. | Elle vient de sortir.
+a2-comparatifs | Mi valija es menos pesada que la tuya. | Ma valise est moins lourde que la tienne.
+a2-comparatifs | Es el pueblo más lindo de Francia. | C'est le plus beau village de France.
+a2-quantite | Hay demasiado ruido acá. | Il y a trop de bruit ici.
+a2-quantite | La mayoría de los negocios están cerrados. | La plupart des magasins sont fermés.
+a2-temps | ¡Hace una hora que te espero! | Je t'attends depuis une heure !
+a2-temps | Nos vamos de vacaciones dentro de dos semanas. | On part en vacances dans deux semaines.
+a2-adverbes | Voy seguido al mercado. | Je vais souvent au marché.
+a2-adverbes | Ella ya comió. | Elle a déjà mangé.
+a2-auxiliaire | Se hizo médica. | Elle est devenue médecin.
+a2-auxiliaire | Volvimos a casa a medianoche. | On est rentrés à minuit.
+b1-pc-imparfait | Llovía cuando llegamos. | Il pleuvait quand nous sommes arrivés.
+b1-pc-imparfait | Quería llamarte pero me olvidé. | Je voulais t'appeler mais j'ai oublié.
+b1-y-en | Todavía hay dos. | Il y en a encore deux.
+b1-y-en | Nunca fui. | Je n'y suis jamais allé.
+b1-relatifs | Es la casa que compramos. | C'est la maison que nous avons achetée.
+b1-relatifs | Acá está el restaurante del que te hablé. | Voilà le restaurant dont je t'ai parlé.
+b1-toniques | Yo no tomo nunca café. | Moi, je ne bois jamais de café.
+b1-toniques | Prefieren quedarse en su casa. | Ils préfèrent rester chez eux.
+b1-double-pronoms | Ya te lo dije. | Je te l'ai déjà dit.
+b1-double-pronoms | No me los devolvió. | Il ne me les a pas rendus.
+b1-double-pronoms | Les vamos a hablar de eso mañana. | On va vous en parler demain.
+b1-indefinis | Nada funciona en esta casa. | Rien ne marche dans cette maison.
+b1-indefinis | ¿Buscás algo especial? | Tu cherches quelque chose de spécial ?
+b1-subj-obligation | Tengo que hacer las compras. | Il faut que je fasse les courses.
+b1-subj-obligation | Quiere que sepamos la verdad. | Elle veut que nous sachions la vérité.
+b1-subj-doute | Me da tristeza que te vayas. | Je suis triste que tu partes.
+b1-subj-doute | Espero que haga lindo mañana. | J'espère qu'il fera beau demain.
+b1-si | Si yo fuera vos, diría la verdad. | Si j'étais toi, je dirais la vérité.
+b1-si | Si hace frío, llevate el abrigo. | S'il fait froid, prends ton manteau.
+b1-discours | Me preguntó si tenía hambre. | Elle m'a demandé si j'avais faim.
+b1-discours | Decime qué querés. | Dis-moi ce que tu veux.
+b1-pqp | Nunca había visto la nieve. | Je n'avais jamais vu la neige.
+b1-pqp | Ella ya había terminado su trabajo. | Elle avait déjà fini son travail.
+b1-connecteurs | Estoy cansado, así que voy a dormir. | Je suis fatigué, donc je vais dormir.
+b1-connecteurs | Primero comemos, después charlamos. | D'abord on mange, ensuite on discute.
+b2-cond-passe | Nunca tendría que haber dicho eso. | Je n'aurais jamais dû dire ça.
+b2-cond-passe | Sin vos, nos habríamos perdido. | Sans toi, on se serait perdus.
+b2-passif | Este barrio fue renovado hace poco. | Ce quartier a été rénové récemment.
+b2-passif | Me robaron el teléfono. | On m'a volé mon téléphone.
+b2-gerondif | No hables comiendo. | Ne parle pas en mangeant.
+b2-gerondif | Se fue sin saludar. | Il est parti sans dire au revoir.
+b2-accord-cod | Estos son los libros que leí este verano. | Voici les livres que j'ai lus cet été.
+b2-accord-cod | Esta canción ya la escuché. | Cette chanson, je l'ai déjà entendue.
+b2-relatifs-composes | Es la razón por la que vine. | C'est la raison pour laquelle je suis venu.
+b2-relatifs-composes | Acá está la herramienta que necesitás. | Voilà l'outil dont tu as besoin.
+b2-subj-conjonctions | Cerrá la puerta para que el gato no salga. | Ferme la porte pour que le chat ne sorte pas.
+b2-subj-conjonctions | Llamame antes de que sea tarde. | Appelle-moi avant qu'il soit trop tard.
+b2-mise-en-relief | Vos empezaste. | C'est toi qui as commencé.
+b2-mise-en-relief | Lo que prefiero es el otoño. | Ce que je préfère, c'est l'automne.
+b2-negation | No hace más que quejarse. | Il ne fait que se plaindre.
+b2-negation | Nunca más volví a ver a Paul. | Je n'ai plus jamais revu Paul.
+b2-verbes-prepositions | Se negó a responder. | Elle a refusé de répondre.
+b2-verbes-prepositions | Uno se acostumbra a todo. | On s'habitue à tout.
+c1-concession | La verdad, exagerás un poco. | Tu exagères quand même un peu.
+c1-concession | Pase lo que pase, voy a estar. | Quoi qu'il arrive, je serai là.
+c1-futur-anterieur | Te vuelvo a llamar apenas haya comido. | Je te rappelle dès que j'aurai mangé.
+c1-futur-anterieur | ¡Lo que faltaba! | On aura tout vu !
+c1-inversion | Probablemente tenga razón. | Sans doute avez-vous raison.
+c1-inversion | ¿Podría ayudarme, por favor? | Pourriez-vous m'aider, s'il vous plaît ?
+c1-ne-expletif | Dudo que haya entendido. | Je doute qu'elle ait compris.
+c1-ne-expletif | Es la ciudad más linda que conozco. | C'est la plus belle ville que je connaisse.
+c1-nominalisation | El cierre de la fábrica preocupa a los vecinos. | La fermeture de l'usine inquiète les habitants.
+c2-passe-simple | Había una vez una nena. | Il était une fois une petite fille.
+c2-passe-simple | El rey murió sin dejar hijos. | Le roi mourut sans laisser d'enfants.
+c2-registres | Me permito escribirle por su anuncio. | Je me permets de vous contacter au sujet de votre annonce.
+c2-registres | No te preocupes, va a salir bien. | T'inquiète pas, ça va aller.
+c2-homophones | No sé dónde está. | Je ne sais pas où il est.
+c2-homophones | Comimos algunas frutas. | On a mangé quelques fruits.

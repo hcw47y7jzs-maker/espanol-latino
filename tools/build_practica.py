@@ -36,10 +36,13 @@ for path in sorted(SRC.glob("frases-*.txt")):
         if len(f) != 3:
             fail(where, f"{len(f)} champs"); continue
         point, fr, es = f
+        if point.startswith("-:"):  # phrase sans point de grammaire : « -:B1 »
+            k = f"libre-{path.stem}-{n}"
+            frases.append({"id": k, "point": None, "lvl": point[2:], "fr": fr, "es": [x.strip() for x in es.split(" || ")]}); continue
         if point not in gids:
             fail(where, f"point inconnu {point}"); continue
         count[point] = count.get(point, 0) + 1
-        frases.append({"id": f"{point}:{count[point]}", "point": point, "lvl": gids[point]["level"], "fr": fr, "es": [x.strip() for x in es.split(" || ")]})
+        frases.append({"id": f"{point}:{path.stem[7:] + '-' if FR else ''}{count[point]}", "point": point, "lvl": gids[point]["level"], "fr": fr, "es": [x.strip() for x in es.split(" || ")]})
 
 # Phrases d'exemple des expressions : elles servent aussi à la traduction.
 expr = json.loads((PACK / "expressions.json").read_text(encoding="utf-8"))["items"]

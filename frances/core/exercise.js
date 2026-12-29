@@ -74,7 +74,7 @@ function checkWord(item, answer) {
     if (u0 === t || (!item.art && u === bare)) return { ok: true, correct, html: others };
     if (u === t) {
       if (art && item.art && !sameArticle(art, item.art))
-        return { ok: false, accentOnly: true, correct, html: `<p>Casi: la palabra está bien, pero el artículo es <b lang="fr">${item.art}</b>${item.g === "f" ? " (femenino)" : item.g === "m" ? " (masculin)" : ""}.</p>${why}` };
+        return { ok: false, accentOnly: true, correct, html: `<p>Casi: la palabra está bien, pero el artículo es <b lang="fr">${item.art}</b>${item.g === "f" ? " (femenino)" : item.g === "m" ? " (masculino)" : ""}.</p>${why}` };
       return { ok: true, correct, html: "" };
     }
   }

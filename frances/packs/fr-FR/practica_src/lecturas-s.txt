@@ -1,0 +1,372 @@
+# Lecturas retomadas de la app de español, dadas vuelta (hecho por /tools)
+
+## a1-s2 | Au marché | En el mercado | récit
+> C'est dimanche et il fait beau. | Es domingo y hace sol.
+> Martín va au marché San Miguel avec son père. | Martín va al mercado San Miguel con su papá.
+> Au marché, il y a des fruits, des légumes, du fromage et du pain. | En el mercado hay frutas, verduras, queso y pan.
+> Martín achète un kilo de tomates et deux avocats. | Martín compra un kilo de tomates y dos paltas.
+> Son père achète des empanadas pour le déjeuner. | Su papá compra empanadas para el almuerzo.
+> Tout coûte huit mille pesos. | Todo cuesta ocho mil pesos.
+? ¿Qué día están en el mercado? | El domingo | El sábado | El lunes | El viernes
+? ¿Qué compra Martín? | Tomates y paltas | Queso y pan | Empanadas | Frutas secas
+? ¿Para qué compra empanadas el padre? | Para el almuerzo | Para la cena | Para una fiesta | Para su mamá
+? ¿Cuánto sale todo? | 8 000 pesos | 800 pesos | 18 000 pesos | 80 000 pesos
+?v Está lloviendo. | F
+?v Martín va al mercado con su papá. | V
+
+## a1-s5 | Les horaires de la bibliothèque | El horario de la biblioteca | annonce
+> Bibliothèque provinciale de Salta. | Biblioteca Provincial de Salta.
+> Ouverte du lundi au vendredi de 8 h à 20 h. | Abierta de lunes a viernes de 8 a 20 horas.
+> Le samedi, nous ouvrons de 9 h à 13 h. | Los sábados abrimos de 9 a 13 horas.
+> Le dimanche et les jours fériés, elle est fermée. | Los domingos y feriados está cerrada.
+> Pour emprunter des livres, tu as besoin de ta pièce d'identité. | Para sacar libros, necesitás tu documento.
+> Il y a internet gratuit dans la salle de lecture. | Hay internet gratis en la sala de lectura.
+? ¿A qué hora cierra la biblioteca los martes? | A las 20 | A las 13 | A las 18 | A las 22
+? ¿Abre los domingos? | No | Sí, a la mañana | Sí, todo el día | Solo a la tarde
+? ¿Qué hace falta para llevarse libros? | Un documento | Plata | Una computadora | Una foto
+? ¿Qué hay en la sala de lectura? | Internet gratis | Un café | Juegos | Un comedor
+?v Los sábados abre a las 9. | V
+?v Internet se paga. | F
+
+## a1-s6 | Ma journée | Mi día | récit
+> Je me lève à sept heures et je bois un maté avec des tartines. | Me levanto a las siete y tomo mate con tostadas.
+> À huit heures, je vais à l'école à vélo. | A las ocho voy a la escuela en bicicleta.
+> Je suis institutrice en CP. | Soy maestra de primer grado.
+> À midi, je mange à la maison et je fais une petite sieste. | Al mediodía como en casa y duermo una siesta corta.
+> L'après-midi, je corrige des cahiers et je prépare les cours. | A la tarde corrijo cuadernos y preparo las clases.
+> Le soir, je dîne avec mon mari et nous regardons une série. | A la noche ceno con mi esposo y miramos una serie.
+? ¿Qué toma en el desayuno? | Mate y tostadas | Café y medialunas | Jugo de naranja | Nada
+? ¿Cómo va a la escuela? | En bicicleta | En colectivo | A pie | En auto
+? ¿De qué trabaja? | Es maestra | Es enfermera | Es estudiante | Es cocinera
+? ¿Qué hace a la noche? | Cena y mira una serie | Corrige cuadernos | Duerme la siesta | Va al cine
+?v Duerme la siesta al mediodía. | V
+?v Come en el comedor de la escuela. | F
+
+## a1-s7 | Le climat à Salta | El clima en Salta | information
+> À Salta, l'été va de décembre à mars. | En Salta el verano es de diciembre a marzo.
+> En été, il fait chaud et il pleut beaucoup l'après-midi. | En verano hace calor y llueve mucho por la tarde.
+> L'hiver est sec et ensoleillé. | El invierno es seco y soleado.
+> Le jour il fait chaud, mais la nuit il fait très froid. | De día hace calor, pero de noche hace mucho frío.
+> Sur la puna, à quatre mille mètres, il neige parfois. | En la puna, a cuatro mil metros, a veces nieva.
+> La meilleure période pour voyager est le printemps, en octobre. | La mejor época para viajar es la primavera, en octubre.
+? ¿Cuándo es verano en Salta? | De diciembre a marzo | De junio a septiembre | En octubre | Todo el año
+? ¿Cómo es el invierno? | Seco y con sol | Lluvioso | Muy caluroso | Con nieve en la ciudad
+? ¿Dónde nieva a veces? | En la puna | En la ciudad | A la orilla del mar | En el parque
+? ¿Cuál es la mejor época para viajar? | Octubre | Enero | Julio | Marzo
+?v En verano llueve a la tarde. | V
+?v Las noches de invierno son cálidas. | F
+
+## a2-s1 | Une recette : empanadas de Salta | Una receta: empanadas salteñas | recette
+> D'abord, coupe la viande en petits dés avec un couteau. | Primero, cortá la carne en cubitos con un cuchillo.
+> Ensuite, fais cuire l'oignon avec de la graisse et ajoute la viande. | Después, cociná la cebolla con grasa y agregá la carne.
+> Assaisonne avec du cumin, du paprika et du sel. | Condimentá con comino, pimentón y sal.
+> Quand la farce est froide, ajoute de la pomme de terre, de l'œuf dur et de la ciboule. | Cuando el relleno está frío, agregá papa, huevo duro y cebolla de verdeo.
+> Mets une cuillerée de farce sur chaque disque de pâte et ferme avec un repli torsadé. | Poné una cucharada de relleno en cada tapa y cerrá con un repulgue.
+> Fais-les cuire au four bien chaud pendant quinze minutes. | Cocinalas en el horno bien caliente durante quince minutos.
+> Mange-les chaudes, avec un verre de vin torrontés. | Comelas calientes, con un vaso de vino torrontés.
+? ¿Cómo se corta la carne? | A cuchillo, en cubitos | Con la picadora | En rebanadas grandes | No se corta
+? ¿Qué condimentos se usan? | Comino, pimentón y sal | Pimienta y tomillo | Canela | Solo orégano
+? ¿Cuándo se agregan la papa y el huevo? | Cuando el relleno está frío | Al principio | Después del horno | Nunca
+? ¿Cuánto tiempo van al horno? | 15 minutos | 5 minutos | 45 minutos | 1 hora
+?v Las empanadas se cocinan al horno. | V
+?v Se comen frías con cerveza. | F
+
+## a2-s2 | Le mail d'un ami | Correo de un amigo | mail
+> Cher Mateo, | Querido Mateo:
+> Comment ça va ? Ici tout va bien, même s'il fait très chaud. | ¿Cómo andás? Acá todo bien, aunque hace mucho calor.
+> Le week-end dernier, je suis allé à Cafayate avec ma copine. | El fin de semana pasado fui a Cafayate con mi novia.
+> Nous avons visité deux caves et goûté des vins délicieux. | Visitamos dos bodegas y probamos vinos riquísimos.
+> Dimanche, nous avons marché dans la Quebrada de las Conchas et vu des formations rouges incroyables. | El domingo caminamos por la Quebrada de las Conchas y vimos formaciones rojas increíbles.
+> Quand viens-tu à Salta ? Tu as un lit chez moi. | ¿Cuándo venís a Salta? Tenés una cama en mi casa.
+> Je t'embrasse, Nico. | Un abrazo, Nico.
+? ¿Con quién fue Nico a Cafayate? | Con su novia | Con Mateo | Con sus padres | Solo
+? ¿Qué visitaron? | Dos bodegas | Un museo | Una iglesia | Una escuela
+? ¿Qué vieron en la Quebrada de las Conchas? | Formaciones rojas | Lagos azules | Nieve | Animales salvajes
+? ¿Qué le ofrece Nico a Mateo? | Una cama en su casa | Un viaje a Europa | Un trabajo | Vino
+?v Hace frío en Salta. | F
+?v Nico invita a Mateo a ir a Salta. | V
+
+## a2-s3 | Le Train des nuages | El Tren a las Nubes | tourisme
+> Le Train des nuages est l'une des attractions les plus célèbres de Salta. | El Tren a las Nubes es una de las atracciones más famosas de Salta.
+> Il monte par la Quebrada del Toro jusqu'à plus de quatre mille mètres d'altitude. | Sube por la Quebrada del Toro hasta más de cuatro mil metros de altura.
+> Le point le plus impressionnant est le viaduc La Polvorilla, un énorme pont de métal. | El punto más impresionante es el viaducto La Polvorilla, un puente de metal enorme.
+> À cause de l'altitude, certains passagers ont le mal des montagnes. | Por la altura, algunos pasajeros sienten soroche.
+> Il est bon de boire beaucoup d'eau et de manger peu. | Es bueno tomar mucha agua y comer poco.
+> Pendant le voyage, on voit des lamas, des cactus géants et des villages en adobe. | En el viaje se ven llamas, cardones y pueblos de adobe.
+> Il faut réserver à l'avance, surtout pendant les vacances. | Hay que reservar con anticipación, sobre todo en vacaciones.
+? ¿Hasta qué altura sube el tren? | Más de 4 000 m | 1 000 m | 2 000 m | 8 000 m
+? ¿Qué es La Polvorilla? | Un viaducto | Un pueblo | Una montaña | Una estación
+? ¿Qué aconsejan contra el mal de altura? | Tomar mucha agua y comer poco | Correr | Dormir en el tren | Tomar vino
+? ¿Qué se ve durante el viaje? | Llamas y cardones | El mar | Bosques | Rascacielos
+?v En vacaciones se puede comprar el pasaje a último momento sin problema. | F
+?v Algunos pasajeros se sienten mal por la altura. | V
+
+## a2-s6 | Conseils pour boire le maté | Consejos para tomar mate | coutumes
+> Le maté est plus qu'une boisson : c'est une façon de partager. | El mate es más que una bebida: es una forma de compartir.
+> Dans une ronde, une seule personne prépare le maté pour tout le monde. | En una ronda, una sola persona ceba el mate para todos.
+> Quand on te donne le maté, bois-le en entier et rends-le à celui qui le sert. | Cuando te dan el mate, tomalo todo y devolvéselo al cebador.
+> Ne bouge pas la paille, parce que le maté se bouche. | No muevas la bombilla, porque el mate se tapa.
+> Ne dis pas « merci » si tu en veux un autre, parce que « merci » signifie que tu n'en veux plus. | No digas «gracias» si querés otro, porque «gracias» significa que no querés más.
+> Dans le nord, beaucoup le boivent sucré, avec du sucre ou des herbes. | En el norte, muchos lo toman dulce, con azúcar o con yuyos.
+? ¿Quién ceba el mate en una ronda? | Una sola persona | Cada uno para sí | El más joven | Nadie
+? ¿Qué hay que hacer cuando te dan el mate? | Tomarlo entero y devolverlo | Tomar la mitad | Pasarlo al de al lado | Dejarlo en la mesa
+? ¿Por qué no hay que mover la bombilla? | El mate se tapa | Quema | Es mala educación hablar | Se rompe
+? ¿Qué quiere decir « gracias » en una ronda? | Que no querés más | Que querés otro | Que está riquísimo | Que está muy caliente
+?v En el norte, algunos toman el mate con yuyos. | V
+?v El mate se toma solo, sin compartir. | F
+
+## b1-s2 | Télétravail depuis les montagnes | Teletrabajo desde las montañas | article
+> De plus en plus de personnes choisissent de quitter les grandes villes pour travailler à distance depuis de petits villages. | Cada vez más personas eligen dejar las grandes ciudades para trabajar a distancia desde pueblos pequeños.
+> C'est le cas de Lucía, une graphiste de Buenos Aires qui s'est installée à Cachi il y a deux ans. | Es el caso de Lucía, una diseñadora de Buenos Aires que se mudó a Cachi hace dos años.
+> « Ici, j'ai le silence, l'air pur et un paysage qui m'inspire tous les jours », raconte-t-elle. | «Acá tengo silencio, aire puro y un paisaje que me inspira todos los días», cuenta.
+> Cependant, tout n'est pas facile : parfois internet se coupe et elle doit aller travailler au bar du village. | Sin embargo, no todo es fácil: a veces internet se corta y tiene que ir a trabajar al bar del pueblo.
+> De plus, les loyers ont commencé à augmenter à cause de l'arrivée de nouveaux habitants. | Además, los alquileres empezaron a subir por la llegada de nuevos vecinos.
+> Certains habitants de toujours sont inquiets parce que les jeunes du village ne peuvent pas payer un logement. | Algunos habitantes de toda la vida están preocupados porque los jóvenes del pueblo no pueden pagar una casa.
+> Lucía participe à une association qui cherche des solutions avec la mairie. | Lucía participa en una asociación que busca soluciones con la municipalidad.
+> « Je veux faire partie du village, pas seulement y vivre », dit-elle. | «Quiero ser parte del pueblo, no solo vivir en él», dice.
+? Pourquoi Lucía s'est-elle installée à Cachi ? | Pour le silence, l'air et le paysage | Pour un nouveau travail dans un bureau | Pour sa famille | Parce que les loyers étaient élevés à Cachi
+? Quel problème a-t-elle parfois ? | Internet se coupe | Il n'y a pas d'eau | Le bar est fermé | Elle n'a pas d'ordinateur
+? Pourquoi certains habitants sont-ils inquiets ? | Les jeunes ne peuvent pas se payer une maison | Il y a trop de touristes au bar | La mairie a fermé l'école | Il ne pleut pas
+? Que fait Lucía pour aider ? | Elle participe à une association | Elle retourne à Buenos Aires | Elle achète des maisons | Elle ouvre un hôtel
+?v Lucía vit à Cachi depuis deux ans. | V
+?v Les loyers ont baissé dans le village. | F
+
+## b1-s4 | Opinion : sieste ou pas sieste ? | Opinión: ¿siesta sí o siesta no? | opinion
+> À Salta, entre une heure et cinq heures de l'après-midi, beaucoup de commerces ferment leurs portes. | En Salta, entre la una y las cinco de la tarde, muchos negocios cierran sus puertas.
+> Pour certains, la sieste est une coutume ancienne qui n'a pas sa place dans le monde moderne. | Para algunos, la siesta es una costumbre antigua que no tiene lugar en el mundo moderno.
+> Ils disent que les touristes ne comprennent pas pourquoi ils ne peuvent rien acheter à cette heure-là. | Dicen que los turistas no entienden por qué no pueden comprar nada a esa hora.
+> Je crois que la sieste a du sens dans une ville où, en été, il fait plus de trente-cinq degrés. | Yo creo que la siesta tiene sentido en una ciudad donde en verano hace más de treinta y cinco grados.
+> De plus, plusieurs études disent qu'un court repos améliore la concentration. | Además, varios estudios dicen que un descanso corto mejora la concentración.
+> Je ne pense pas que nous devions copier les horaires de Buenos Aires ou de l'Europe. | No pienso que tengamos que copiar los horarios de Buenos Aires o de Europa.
+> Cela dit, ce serait bien que quelques commerces du centre ouvrent à l'heure de la sieste pour les visiteurs. | Eso sí, sería bueno que algunos comercios del centro abrieran a la hora de la siesta para los visitantes.
+> Ainsi, nous pourrions conserver notre coutume sans nuire au tourisme. | Así podríamos conservar nuestra costumbre sin perjudicar al turismo.
+? Que se passe-t-il entre une heure et cinq heures ? | Beaucoup de magasins ferment | Les banques ouvrent | Les cours commencent | Il y a plus de circulation
+? Que pense l'auteur de la sieste ? | Elle a du sens à cause de la chaleur | Il faut la supprimer | Elle est réservée aux enfants | C'est une coutume européenne
+? Que disent plusieurs études ? | Une courte pause améliore la concentration | Dormir le jour est mauvais | La sieste fait grossir | Les touristes dorment plus
+? Que propose l'auteur ? | Que quelques commerces ouvrent à l'heure de la sieste | Que tout ferme toute la journée | De copier les horaires d'Europe | D'interdire le tourisme
+?v L'auteur veut copier les horaires de Buenos Aires. | F
+?v En été, il peut faire plus de trente-cinq degrés à Salta. | V
+
+## b1-s6 | Lettre à une grand-mère | Carta a una abuela | lettre
+> Chère mamie, | Querida abuela:
+> Je t'écris de Córdoba, où j'étudie la médecine depuis mars. | Te escribo desde Córdoba, donde estoy estudiando medicina desde marzo.
+> Au début, j'ai eu beaucoup de mal à m'habituer : tes plats et le silence de la ferme me manquaient. | Al principio me costó mucho acostumbrarme: extrañaba tus comidas y el silencio de la finca.
+> Maintenant j'ai des amis et je partage un appartement avec deux filles de Tucumán. | Ahora ya tengo amigos y comparto un departamento con dos chicas de Tucumán.
+> Les cours sont difficiles, mais j'adore ce que j'étudie. | Las clases son difíciles, pero me encanta lo que estudio.
+> Quand je reviendrai en juillet, je veux que tu m'apprennes à faire ton locro. | Cuando vuelva en julio, quiero que me enseñes a hacer tu locro.
+> J'espère que tu vas bien et que tu ne travailles pas trop dans le potager. | Espero que estés bien y que no trabajes tanto en la huerta.
+> Je t'aime beaucoup. Ta petite-fille, Sofía. | Te quiero mucho. Tu nieta, Sofía.
+? Qu'étudie Sofía ? | La médecine | Le droit | La cuisine | L'agronomie
+? Qu'est-ce qui lui manquait au début ? | Les plats de sa grand-mère et le silence | Les cours | Ses camarades | La ville de Córdoba
+? Avec qui vit-elle maintenant ? | Avec deux filles de Tucumán | Avec sa grand-mère | Seule | Avec son copain
+? Que veut-elle faire en juillet ? | Apprendre à faire le locro | Travailler dans un hôpital | Partir à Tucumán | Rester à Córdoba
+?v Elle trouve les cours faciles. | F
+?v Sofía demande à sa grand-mère de ne pas trop travailler. | V
+
+## b1-s7 | Info : l'eau revient dans les quartiers sud | Noticia: vuelve el agua a los barrios del sur | nouvelle
+> Après trois jours sans service, l'eau est revenue hier après-midi dans les quartiers sud de la ville. | Después de tres días sin servicio, el agua volvió ayer a la tarde a los barrios del sur de la ciudad.
+> La coupure a été causée par la rupture d'une canalisation principale pendant des travaux sur l'avenue. | El corte se produjo por la rotura de un caño principal durante una obra en la avenida.
+> Pendant ces jours, des camions-citernes ont distribué de l'eau dans les écoles et les centres de santé. | Durante esos días, camiones cisterna repartieron agua en escuelas y centros de salud.
+> Beaucoup d'habitants se sont plaints parce qu'ils n'ont pas reçu d'information claire. | Muchos vecinos se quejaron porque no recibieron información clara.
+> L'entreprise a présenté ses excuses et expliqué que la réparation était plus compliquée que prévu. | La empresa pidió disculpas y explicó que el arreglo era más complicado de lo previsto.
+> Elle a aussi recommandé de laisser couler l'eau quelques minutes avant de la boire. | También recomendó dejar correr el agua unos minutos antes de tomarla.
+> Les habitants espèrent qu'on vérifiera le reste du réseau pour éviter de nouvelles coupures. | Los vecinos esperan que se revise el resto de la red para evitar nuevos cortes.
+? Combien de temps la coupure a-t-elle duré ? | Trois jours | Trois heures | Une semaine | Un mois
+? Pourquoi l'eau a-t-elle été coupée ? | Un tuyau s'est cassé pendant des travaux | Il y a eu une sécheresse | L'entreprise n'a pas payé | Il y a eu un tremblement de terre
+? De quoi les habitants se sont-ils plaints ? | Du manque d'information claire | Du prix de l'eau | Des camions | Des écoles
+? Qu'a recommandé l'entreprise ? | De laisser couler l'eau avant de la boire | De faire bouillir l'eau une heure | De ne pas boire d'eau | D'acheter de l'eau minérale
+?v Les camions-citernes ont apporté de l'eau aux écoles et aux centres de santé. | V
+?v L'entreprise a dit que la réparation était très facile. | F
+
+## b2-s1 | Le vin d'altitude | El vino de altura | sciences
+> Les vallées Calchaquíes ont certains des vignobles les plus hauts du monde, à plus de deux mille mètres au-dessus du niveau de la mer. | Los Valles Calchaquíes tienen algunos de los viñedos más altos del mundo, a más de dos mil metros sobre el nivel del mar.
+> À cette altitude, le rayonnement solaire est intense et la différence de température entre le jour et la nuit peut dépasser vingt degrés. | A esa altura, la radiación solar es intensa y la diferencia de temperatura entre el día y la noche puede superar los veinte grados.
+> Ces conditions obligent le raisin à développer une peau plus épaisse, ce qui donne des vins à la couleur intense et aux arômes concentrés. | Estas condiciones obligan a la uva a desarrollar una piel más gruesa, lo que da vinos de color intenso y aromas concentrados.
+> Le cépage emblématique de la région est le torrontés, un blanc très aromatique qui évoque les fleurs et les fruits tropicaux. | La variedad emblemática de la región es el torrontés, un blanco muy aromático que recuerda a flores y frutas tropicales.
+> Cependant, au cours des dernières décennies, ses malbecs et ses tannats sont aussi devenus célèbres. | Sin embargo, en las últimas décadas también se han hecho famosos sus malbec y sus tannat.
+> Le climat sec réduit les maladies de la vigne, même si l'eau est une ressource rare qu'il faut préserver. | El clima seco reduce las enfermedades de la vid, aunque el agua es un recurso escaso que hay que cuidar.
+> Beaucoup de producteurs combinent des techniques modernes avec des pratiques traditionnelles d'irrigation héritées des peuples autochtones. | Muchos productores combinan técnicas modernas con prácticas tradicionales de riego heredadas de los pueblos originarios.
+> L'œnotourisme est ainsi devenu une source importante d'emplois pour la région. | El turismo enológico se ha convertido así en una fuente importante de trabajo para la región.
+? Quel effet l'altitude a-t-elle sur le raisin ? | Il développe une peau plus épaisse | Il mûrit plus vite sans couleur | Il perd son parfum | Il ne pousse pas
+? Comment est le torrontés ? | Un blanc très parfumé | Un rouge très doux | Un vin mousseux | Un vin de dessert
+? Quel est l'avantage du climat sec ? | Il réduit les maladies de la vigne | Il y a beaucoup d'eau | Les nuits sont chaudes | Le raisin est plus gros
+? D'où viennent certaines pratiques d'irrigation ? | Des peuples autochtones | De France | De l'université | De Buenos Aires
+?v L'écart de température entre le jour et la nuit peut dépasser vingt degrés. | V
+?v Dans les vallées Calchaquíes, l'eau est abondante. | F
+
+## b2-s2 | Entretien avec une tisserande | Entrevista a una tejedora | entretien
+> — Depuis quand tissez-vous, doña Rosa ? | —¿Desde cuándo teje, doña Rosa?
+> — Depuis l'âge de huit ans. Ma mère m'a appris sur le métier que j'utilise encore, qui était celui de ma grand-mère. | —Desde los ocho años. Mi madre me enseñó en el telar que todavía uso, que era de mi abuela.
+> — Combien de temps mettez-vous à faire un poncho ? | —¿Cuánto tarda en hacer un poncho?
+> — Si on ne m'interrompt pas, environ trois semaines, mais avant il faut filer et teindre la laine, et ça prend beaucoup plus de temps. | —Si no me interrumpen, unas tres semanas, pero antes hay que hilar y teñir la lana, y eso lleva mucho más.
+> — Utilisez-vous des teintures naturelles ? | —¿Usa tintes naturales?
+> — Oui, avec des plantes de la montagne : le noyer donne du marron, la cochenille donne du rouge. J'aimerais que les jeunes apprennent ces techniques avant qu'elles se perdent. | —Sí, con plantas del cerro: el nogal da marrón, la cochinilla da rojo. Me gustaría que los jóvenes aprendieran estas técnicas antes de que se pierdan.
+> — Est-ce rentable ? | —¿Es rentable?
+> — Pas tellement. Les touristes demandent parfois une réduction sans savoir combien de travail il y a derrière chaque pièce. | —No mucho. Los turistas a veces piden rebaja sin saber cuánto trabajo hay detrás de cada pieza.
+? Qui a appris à tisser à doña Rosa ? | Sa mère | Sa grand-mère | Une école | Un touriste
+? Qu'est-ce qui prend plus de temps que de tisser le poncho ? | Filer et teindre la laine | Le vendre | Acheter le métier à tisser | Le laver
+? Quelle couleur donne la cochenille ? | Le rouge | Le marron | Le bleu | Le jaune
+? Qu'est-ce qui la gêne chez certains touristes ? | Qu'ils demandent un rabais | Qu'ils prennent des photos | Qu'ils ne parlent pas espagnol | Qu'ils arrivent en retard
+?v Le métier à tisser de doña Rosa appartenait à sa grand-mère. | V
+?v Doña Rosa dit que tisser rapporte beaucoup. | F
+
+## b2-s5 | Les enfants du Llullaillaco | Los chicos del Llullaillaco | sciences
+> En 1999, une équipe d'archéologues a trouvé à près de sept mille mètres d'altitude, au sommet du volcan Llullaillaco, les corps de trois enfants incas. | En 1999, un equipo de arqueólogos encontró a casi siete mil metros de altura, en la cima del volcán Llullaillaco, los cuerpos de tres niños incas.
+> Ils avaient été offerts lors d'une cérémonie religieuse il y a environ cinq cents ans. | Habían sido ofrecidos en una ceremonia religiosa hace unos quinientos años.
+> Grâce au froid extrême et à la sécheresse de l'air, leurs corps se sont conservés de manière exceptionnelle. | Gracias al frío extremo y a la sequedad del aire, sus cuerpos se conservaron de manera excepcional.
+> Aujourd'hui, ils sont exposés, un à la fois, au Musée d'archéologie de haute montagne de Salta, dans des conditions spéciales de température. | Hoy se exhiben, uno por vez, en el Museo de Arqueología de Alta Montaña de Salta, en condiciones especiales de temperatura.
+> Les études scientifiques ont permis de connaître leur alimentation et leur santé dans les mois précédant la cérémonie. | Los estudios científicos han permitido conocer su alimentación y su salud en los meses previos a la ceremonia.
+> Cependant, l'exposition fait débat : certaines communautés autochtones estiment que les enfants devraient retourner à la montagne. | Sin embargo, la exhibición genera debate: algunas comunidades originarias consideran que los niños deberían volver a la montaña.
+> Le musée affirme travailler avec respect et que son objectif est de faire connaître la culture andine. | El museo afirma que trabaja con respeto y que su objetivo es dar a conocer la cultura andina.
+> Le cas pose une question difficile : à qui appartient le passé ? | El caso plantea una pregunta difícil: ¿a quién pertenece el pasado?
+? Où les corps ont-ils été trouvés ? | Au sommet d'un volcan | Dans une grotte de la ville | Dans le désert d'Atacama | Dans le lit d'une rivière
+? Pourquoi se sont-ils si bien conservés ? | Grâce au froid et à l'air sec | Grâce à un traitement chimique | Parce qu'ils étaient enterrés dans le sel | Parce qu'ils étaient récents
+? Comment sont-ils exposés aujourd'hui ? | Un à la fois, dans des conditions spéciales | Les trois ensemble en plein air | Dans un musée de Lima | Ils ne sont pas exposés
+? Que pensent certaines communautés autochtones ? | Que les enfants devraient retourner à la montagne | Que le musée devrait être plus grand | Qu'il faut faire plus de fouilles | Que la cérémonie n'a pas existé
+?v Les enfants ont vécu il y a environ cinq cents ans. | V
+?v Leur exposition ne fait l'objet d'aucune polémique. | F
+
+## b2-s7 | Une nouvelle : le dernier bus | Un cuento: el último colectivo | fiction
+> Il était presque onze heures quand Ramiro arriva en courant à l'arrêt, juste à temps pour voir s'éloigner le dernier bus. | Eran casi las once cuando Ramiro llegó corriendo a la parada, justo a tiempo para ver cómo se alejaba el último colectivo.
+> Il s'était mis en retard au bureau et, pour couronner le tout, son téléphone était déchargé. | Se le había hecho tarde en la oficina y, para colmo, se le había descargado el celular.
+> La rue était vide et il commençait à bruiner. | La calle estaba vacía y empezaba a lloviznar.
+> Soudain, une vieille camionnette s'arrêta devant lui et un homme âgé baissa la vitre. | De pronto, una camioneta vieja se detuvo frente a él y un hombre mayor bajó la ventanilla.
+> — Vous allez où, jeune homme ? Si vous voulez je vous rapproche, je vais vers le quartier Grand Bourg. | —¿Para dónde va, joven? Si quiere lo acerco, yo voy para el barrio Grand Bourg.
+> Ramiro hésita un instant, mais l'homme avait un sourire tranquille et un maté posé sur le tableau de bord. | Ramiro dudó un instante, pero el hombre tenía una sonrisa tranquila y un mate apoyado en el tablero.
+> Pendant le trajet, ils parlèrent de football, du prix de tout et de la pluie dont la campagne avait besoin. | Durante el viaje hablaron de fútbol, del precio de todo y de la lluvia que hacía falta para el campo.
+> Quand Ramiro descendit et voulut le remercier, l'homme avait déjà tourné au coin de la rue, comme s'il n'avait jamais été là. | Cuando Ramiro bajó y quiso darle las gracias, el hombre ya había doblado la esquina, como si nunca hubiera estado allí.
+? Pourquoi Ramiro est-il arrivé en retard ? | Il était resté tard au bureau | Il s'était endormi | Il était à une fête | Il s'était perdu
+? Quel autre problème avait-il ? | Son téléphone était déchargé | Il avait perdu son portefeuille | Il était malade | Il n'avait pas de parapluie
+? Que lui a proposé l'homme ? | De le conduire dans sa camionnette | De lui prêter son téléphone | Un parapluie | Un maté pour la route
+? De quoi ont-ils parlé pendant le trajet ? | De football, des prix et de la pluie | De politique internationale | De la famille de Ramiro | De rien
+?v Ramiro a attrapé le dernier bus. | F
+?v La fin de la nouvelle a quelque chose de mystérieux. | V
+
+## c1-s1 | La ville qui ne voulut pas bouger | La ciudad que no quiso moverse | histoire
+> Salta fut fondée en 1582 par Hernando de Lerma, dans une vallée fertile que les Espagnols appelèrent vallée de Lerma en son honneur. | Salta fue fundada en 1582 por Hernando de Lerma, en un valle fértil que los españoles llamaron de Lerma en su honor.
+> Son emplacement n'était pas dû au hasard : la ville devait servir d'étape sur la route qui reliait le Haut-Pérou au Río de la Plata. | Su ubicación no era casual: la ciudad debía servir de escala en el camino que unía el Alto Perú con el Río de la Plata.
+> À l'époque coloniale, les foires aux mules de Salta finirent par compter parmi les plus importantes du continent, car ces animaux étaient indispensables aux mines de Potosí. | Durante la época colonial, las ferias de mulas de Salta llegaron a ser de las más importantes del continente, ya que estos animales eran imprescindibles para las minas de Potosí.
+> Cette prospérité explique la richesse de certaines demeures du centre, avec leurs patios, leurs balcons en bois et leurs grilles ouvragées. | Esa prosperidad explica la riqueza de algunas casonas del centro, con sus patios, balcones de madera y rejas trabajadas.
+> Avec l'indépendance et le déplacement du commerce vers le port de Buenos Aires, la ville perdit de son poids économique. | Con la independencia y el desplazamiento del comercio hacia el puerto de Buenos Aires, la ciudad perdió peso económico.
+> Paradoxalement, cet isolement relatif contribua à ce qu'elle conserve une bonne partie de son architecture coloniale. | Paradójicamente, ese relativo aislamiento contribuyó a que conservara buena parte de su arquitectura colonial.
+> Aujourd'hui, ce patrimoine est l'un de ses principaux attraits, même s'il impose aussi des limites à l'expansion du centre historique. | Hoy, ese patrimonio es uno de sus principales atractivos, aunque también impone límites a la expansión del centro histórico.
+> Les urbanistes débattent de la manière de concilier la protection des bâtiments anciens avec les besoins d'une ville qui dépasse déjà le demi-million d'habitants. | Los urbanistas debaten cómo conciliar la protección de los edificios antiguos con las necesidades de una ciudad que ya supera el medio millón de habitantes.
+> Certains proposent de développer de nouveaux pôles urbains ; d'autres craignent que cela ne vide de sa vie le centre ancien. | Algunos proponen desarrollar nuevos polos urbanos; otros temen que eso vacíe de vida el casco antiguo.
+? Pourquoi Salta a-t-elle été fondée à cet endroit ? | Pour servir d'étape entre le Haut-Pérou et le Río de la Plata | Parce qu'il y avait de l'or dans la vallée | Pour protéger le port de Buenos Aires | Parce que Hernando de Lerma y vivait
+? Pourquoi les foires aux mules étaient-elles importantes ? | Les mules étaient indispensables aux mines de Potosí | Les mules étaient exportées en Europe | Elles servaient aux guerres d'indépendance | C'étaient des animaux sacrés
+? D'après le texte, qu'est-ce qui a favorisé la conservation de l'architecture coloniale ? | Un relatif isolement économique | Une loi de protection de 1582 | La richesse du port | L'arrivée d'urbanistes européens
+? Que craignent certains face aux nouveaux pôles urbains ? | Que le centre ancien se vide de sa vie | Que le prix des mules augmente | Qu'on détruise les balcons | Qu'il vienne trop de touristes
+?v L'indépendance a accru le poids économique de Salta. | F
+?v Le patrimoine colonial limite l'expansion du centre historique. | V
+
+## c1-s3 | L'art de la zamba | El arte de la zamba | culture
+> La zamba est probablement la danse qui exprime le mieux l'esprit du nord argentin. | La zamba es probablemente la danza que mejor expresa el espíritu del norte argentino.
+> Elle se danse en couple séparé, c'est-à-dire sans que les danseurs se touchent, et chacun tient un mouchoir dans la main droite. | Se baila en pareja suelta, es decir, sin que los bailarines se toquen, y cada uno lleva un pañuelo en la mano derecha.
+> La chorégraphie représente une parade amoureuse : l'homme poursuit la femme, qui l'esquive avec élégance jusqu'à ce que, à la fin, elle accepte de s'approcher. | La coreografía representa un cortejo amoroso: el hombre persigue a la mujer, que lo esquiva con elegancia hasta que, al final, acepta acercarse.
+> Son rythme lent et cadencé contraste avec la vivacité de la chacarera, avec laquelle elle alterne souvent dans les peñas. | Su ritmo lento y cadencioso contrasta con la vivacidad de la chacarera, con la que suele alternar en las peñas.
+> Beaucoup des zambas les plus célèbres sont nées à Salta, de la collaboration entre des compositeurs comme Gustavo « Cuchi » Leguizamón et des poètes comme Manuel J. Castilla. | Muchas de las zambas más célebres nacieron en Salta, de la colaboración entre compositores como Gustavo «Cuchi» Leguizamón y poetas como Manuel J. Castilla.
+> Leurs paroles parlent de paysages, d'amours perdues et de personnages populaires, dans une langue à la fois savante et profondément régionale. | Sus letras hablan de paisajes, de amores perdidos y de personajes populares, con un lenguaje a la vez culto y profundamente regional.
+> Apprendre à la danser n'est pas aussi simple qu'il y paraît : le difficile, ce ne sont pas les pas, mais transmettre l'émotion sans exagérer. | Aprender a bailarla no es tan sencillo como parece: lo difícil no son los pasos, sino transmitir la emoción sin exagerar.
+> Quiconque a vu une zamba dansée par un couple de grands-parents dans une fête de village sait que la technique est le moindre des soucis. | Quien haya visto una zamba bailada por una pareja de abuelos en una fiesta de pueblo sabe que la técnica es lo de menos.
+? Que signifie « danser en couple séparé » ? | Les danseurs ne se touchent pas | On danse sans partenaire | Chacun choisit sa musique | On change de partenaire
+? Que représente la chorégraphie ? | Une cour amoureuse | Une bataille | Le travail des champs | Une procession religieuse
+? Qui étaient Leguizamón et Castilla ? | Un compositeur et un poète | Deux danseurs | Deux hommes politiques | Deux gauchos de Güemes
+? D'après le texte, qu'est-ce qui est le plus difficile dans la zamba ? | Transmettre l'émotion sans en faire trop | Apprendre les pas | Trouver un mouchoir | Danser vite
+?v La zamba a un rythme plus rapide que la chacarera. | F
+?v Selon l'auteur, la technique n'est pas le plus important. | V
+
+## c1-s4 | Éloge de la sobremesa | Elogio de la sobremesa | essai
+> Les étrangers qui arrivent en Argentine s'étonnent souvent que, le repas terminé, personne ne se lève de table. | Los extranjeros que llegan a la Argentina suelen sorprenderse de que, terminada la comida, nadie se levante de la mesa.
+> La sobremesa, ce temps indéfini où l'on converse entre les assiettes vides, ne figure sur aucun menu et pourtant, c'est souvent le meilleur moment de la réunion. | La sobremesa, ese tiempo indefinido en que se conversa entre platos vacíos, no figura en ningún menú y, sin embargo, es a menudo lo mejor de la reunión.
+> On y discute de politique et de football, on raconte des anecdotes mille fois répétées et on résout, du moins en théorie, tous les problèmes du pays. | En ella se discute de política y de fútbol, se cuentan anécdotas mil veces repetidas y se resuelven, al menos en teoría, todos los problemas del país.
+> On pourrait penser qu'il s'agit d'une perte de temps à une époque obsédée par la productivité. | Podría pensarse que se trata de una pérdida de tiempo en una época obsesionada con la productividad.
+> Je soutiens le contraire : la sobremesa est l'une des rares institutions qui nous obligent encore à nous écouter sans écrans interposés. | Yo sostengo lo contrario: la sobremesa es una de las pocas instituciones que todavía nos obligan a escucharnos sin pantallas de por medio.
+> C'est là que les enfants apprennent à argumenter, à attendre leur tour et, surtout, à perdre une discussion sans perdre l'affection. | Es allí donde los chicos aprenden a argumentar, a esperar su turno y, sobre todo, a perder una discusión sin perder el cariño.
+> Ce n'est pas un hasard si, dans tant de familles, les décisions importantes se prennent après le dessert et non avant. | No es casual que en tantas familias las decisiones importantes se tomen después del postre y no antes.
+> Défendre la sobremesa, en définitive, c'est défendre l'idée que le temps partagé n'a pas besoin de se justifier. | Defender la sobremesa, en definitiva, es defender la idea de que el tiempo compartido no necesita justificarse.
+? Qu'est-ce qui surprend les étrangers ? | Que personne ne quitte la table à la fin du repas | Qu'on mange si tard | Qu'il n'y ait pas de dessert | Qu'on parle de football
+? Quelle thèse défend l'auteur ? | La sobremesa n'est pas une perte de temps | Il faut supprimer la sobremesa | La sobremesa ne sert qu'à parler politique | Les enfants ne devraient pas y participer
+? Selon l'auteur, qu'apprennent les enfants pendant la sobremesa ? | À argumenter et à perdre une discussion sans perdre l'affection | À cuisiner | À se servir du téléphone | À toujours gagner
+? Que veut dire « sans écrans entre les gens » ? | Sans téléphones ni télévision | Sans fenêtres | Sans lumière | Sans table
+?v L'auteur considère que la sobremesa résout vraiment les problèmes du pays. | F
+?v D'après le texte, beaucoup de décisions familiales se prennent après le dessert. | V
+
+## c1-s6 | Courriel formel : réclamation à une compagnie aérienne | Correo formal: reclamo a una aerolínea | mail formel
+> Madame, Monsieur, | Estimados señores:
+> Je m'adresse à vous au sujet du vol du 3 mars entre Buenos Aires et Salta, qui a été annulé avec à peine deux heures de préavis. | Me dirijo a ustedes con motivo del vuelo del 3 de marzo entre Buenos Aires y Salta, que fue cancelado con apenas dos horas de anticipación.
+> Bien que je comprenne que des imprévus techniques puissent survenir, je considère inacceptable le manque d'information que nous avons reçu, nous les passagers. | Si bien entiendo que pueden surgir imprevistos técnicos, considero inaceptable la falta de información que recibimos los pasajeros.
+> Pendant plus de cinq heures, personne ne nous a indiqué si nous serions replacés sur un autre vol ni si un hébergement nous serait fourni. | Durante más de cinco horas nadie nos indicó si se nos reubicaría en otro vuelo ni si se nos proporcionaría alojamiento.
+> Finalement, j'ai dû acheter un billet de car par mes propres moyens, car le lendemain je devais me présenter à un examen. | Finalmente, tuve que comprar un pasaje de colectivo por mi cuenta, ya que al día siguiente debía presentarme a un examen.
+> En vertu de la réglementation en vigueur, je demande le remboursement intégral du billet non utilisé, ainsi que des frais supplémentaires, dont je joins les justificatifs. | En virtud de la normativa vigente, solicito el reintegro total del pasaje no utilizado, así como el de los gastos adicionales, cuyos comprobantes adjunto.
+> Dans l'attente d'une réponse dans un délai raisonnable. | Quedo a la espera de una respuesta en un plazo razonable.
+> Veuillez agréer mes salutations distinguées. | Saludo a ustedes atentamente.
+? Quel est le motif principal de la réclamation ? | Le manque d'information après l'annulation | Le prix du billet | Le repas dans l'avion | Un bagage perdu
+? Comment est-il finalement arrivé à Salta ? | En bus | Par un autre vol | Dans la voiture d'un ami | Il n'est pas arrivé
+? Que demande l'auteur ? | Le remboursement du billet et des frais supplémentaires | Un vol gratuit | Des excuses publiques | Une réduction sur son prochain voyage
+? À quoi sert l'expression « Si je comprends bien que… » dans ce courriel ? | À introduire une concession | À exprimer une condition | À donner un ordre | À exprimer une conséquence
+?v Le vol a été annulé plusieurs jours à l'avance. | F
+?v L'auteur joint des justificatifs de ses dépenses. | V
+
+## c2-s2 | Sur la traduction du silence | Sobre la traducción del silencio | essai
+> Traduire ne consiste pas à remplacer des mots par des mots, mais à transposer une manière de regarder le monde. | Traducir no consiste en reemplazar palabras por palabras, sino en trasladar una manera de mirar el mundo.
+> Le problème s'aggrave quand l'original joue avec ce qu'il ne dit pas : les sous-entendus, les ironies, les silences chargés de sens. | El problema se agudiza cuando el original juega con lo que no dice: los sobreentendidos, las ironías, los silencios cargados de sentido.
+> Un « bueno » prononcé par un Salteño à la fin d'une discussion peut signifier acceptation, résignation ou refus poli, selon le ton et le contexte. | Un «bueno» pronunciado por un salteño al final de una discusión puede significar aceptación, resignación o un rechazo cortés, según el tono y el contexto.
+> Aucun dictionnaire n'enregistre ces subtilités, et pourtant le lecteur les perçoit sans effort. | Ningún diccionario registra esas sutilezas, y sin embargo el lector las percibe sin esfuerzo.
+> Le traducteur se trouve alors face à un dilemme : expliciter l'implicite, au risque d'appauvrir le texte, ou maintenir l'ambiguïté, au risque qu'elle passe inaperçue. | El traductor se ve entonces ante una disyuntiva: explicitar lo implícito, a riesgo de empobrecer el texto, o mantener la ambigüedad, a riesgo de que pase inadvertida.
+> Il n'y a pas de recettes universelles ; chaque décision dépend du genre, du destinataire et de la voix de l'auteur. | No hay recetas universales; cada decisión depende del género, del destinatario y de la voz del autor.
+> C'est peut-être pour cela qu'on a dit que toute traduction est, au fond, une interprétation qui n'ose pas dire son nom. | Acaso por eso se ha dicho que toda traducción es, en el fondo, una interpretación que no se atreve a decir su nombre.
+> Ce qui distingue le bon traducteur n'est pas l'absence de pertes, mais la lucidité avec laquelle il choisit quoi perdre. | Lo que distingue al buen traductor no es la ausencia de pérdidas, sino la lucidez con que elige qué perder.
+? Qu'est-ce que traduire, selon l'auteur ? | Transporter une manière de regarder le monde | Remplacer un mot par un autre | Chercher dans le dictionnaire | Expliquer le texte
+? Pourquoi le « bueno » de Salta est-il mentionné ? | Pour montrer que le sens dépend du ton et du contexte | Pour critiquer le parler de Salta | Pour donner une traduction exacte | Pour expliquer une règle de grammaire
+? Quel est le dilemme du traducteur ? | Expliciter l'implicite ou garder l'ambiguïté | Traduire vite ou bien | Se faire payer plus ou moins | Prendre un dictionnaire ou un autre
+? D'après le texte, qu'est-ce qui distingue le bon traducteur ? | La lucidité pour choisir ce qu'il perd | Ne rien perdre de l'original | Connaître tous les dialectes | Employer toujours les mêmes solutions
+?v L'auteur croit qu'il existe des recettes universelles pour traduire. | F
+?v Les dictionnaires n'enregistrent pas certaines finesses que le lecteur perçoit. | V
+
+## c2-s4 | L'éloge de l'inutile | El elogio de lo inútil | essai
+> Nous vivons entourés de discours qui mesurent la valeur de toute chose selon son utilité immédiate. | Vivimos rodeados de discursos que miden el valor de todo según su utilidad inmediata.
+> On demande à quoi sert d'étudier la philosophie, d'apprendre de la poésie par cœur ou de passer un après-midi à regarder la lumière changer sur les montagnes. | Se pregunta para qué sirve estudiar filosofía, aprender poesía de memoria o pasar una tarde mirando cómo cambia la luz sobre los cerros.
+> La réponse honnête est que, probablement, à rien qui puisse se quantifier. | La respuesta honesta es que, probablemente, para nada que pueda cuantificarse.
+> Et pourtant, ce sont précisément ces activités « inutiles » qui nous permettent de penser le sens des activités utiles. | Y sin embargo, son precisamente esas actividades «inútiles» las que nos permiten pensar el sentido de las útiles.
+> Une société qui ne valoriserait que le productif serait efficace, peut-être, mais saurait difficilement où elle va. | Una sociedad que solo valorara lo productivo sería eficaz, quizás, pero difícilmente sabría hacia dónde va.
+> Il ne s'agit pas d'opposer l'art à la technique, ni la contemplation au travail, mais de reconnaître qu'ils ont besoin l'un de l'autre. | No se trata de oponer el arte a la técnica, ni la contemplación al trabajo, sino de reconocer que se necesitan mutuamente.
+> L'ingénieur qui conçoit un pont a lui aussi besoin, un jour, de s'arrêter pour regarder la rivière. | El ingeniero que diseña un puente también necesita, alguna vez, detenerse a mirar el río.
+> Peut-être la question n'est-elle pas à quoi sert l'inutile, mais quel genre de vie nous voulons que l'utile rende possible. | Quizás la pregunta no sea para qué sirve lo inútil, sino qué clase de vida queremos que lo útil haga posible.
+? Que critique l'auteur ? | Le fait de tout mesurer selon son utilité immédiate | L'étude de la technique | La philosophie | Le travail des ingénieurs
+? Selon l'auteur, à quoi servent les activités « inutiles » ? | À penser le sens de celles qui sont utiles | À gagner de l'argent | À rien du tout | Seulement à se reposer du travail
+? Quel rapport propose-t-il entre l'art et la technique ? | Ils ont besoin l'un de l'autre | L'art est supérieur | La technique est supérieure | Ils n'ont aucun rapport
+? Qu'illustre l'exemple de l'ingénieur ? | Que même le productif a besoin de contemplation | Que les ponts sont inutiles | Que les ingénieurs ne travaillent pas | Qu'il faut construire plus de ponts
+?v L'auteur propose de remplacer la technique par l'art. | F
+?v La dernière phrase repose autrement la question du début. | V
+
+## c2-s6 | Tourisme ou touristification ? | ¿Turismo o turistificación? | débat
+> Pendant des années, le tourisme a été présenté comme la solution à presque tous les maux économiques du nord. | Durante años, el turismo fue presentado como la solución a casi todos los males económicos del norte.
+> Et il est indéniable qu'il a créé des emplois, revalorisé l'artisanat et permis à des villages oubliés de réapparaître sur la carte. | Y es innegable que ha generado empleo, ha revalorizado artesanías y ha permitido que pueblos olvidados volvieran a figurar en el mapa.
+> Mais le terme « touristification » désigne autre chose : le processus par lequel un lieu commence à s'organiser en fonction des visiteurs plutôt que de ses habitants. | Pero el término «turistificación» designa otra cosa: el proceso por el cual un lugar empieza a organizarse en función de los visitantes antes que de sus habitantes.
+> Les symptômes sont connus : loyers inaccessibles, épiceries remplacées par des salons de thé, fêtes religieuses transformées en spectacle. | Los síntomas son conocidos: alquileres inaccesibles, almacenes reemplazados por casas de té, fiestas religiosas convertidas en espectáculo.
+> Certains soutiennent qu'il s'agit d'un prix inévitable du développement ; d'autres, qu'un autre modèle est possible, fondé sur la gestion communautaire et des limites claires. | Algunos sostienen que se trata de un precio inevitable del desarrollo; otros, que es posible otro modelo, basado en la gestión comunitaria y en límites claros.
+> Les expériences de tourisme rural communautaire sur la puna montrent que les visiteurs peuvent être accueillis sans que la communauté perde le contrôle de ses rythmes et de ses espaces. | Las experiencias de turismo rural comunitario en la puna muestran que los visitantes pueden ser recibidos sin que la comunidad pierda el control de sus tiempos y sus espacios.
+> Malgré tout, ces initiatives restent minoritaires et dépendent d'un soutien public intermittent. | Con todo, esas iniciativas siguen siendo minoritarias y dependen de un apoyo público intermitente.
+> La question de fond n'est pas de savoir si nous voulons des touristes, mais quel genre de lieu nous voulons continuer d'être quand ils seront partis. | La pregunta de fondo no es si queremos turistas, sino qué tipo de lugar queremos seguir siendo cuando se vayan.
+? Que signifie « touristification » dans le texte ? | Organiser un lieu pour les visiteurs avant ses habitants | Augmenter le nombre de touristes | Construire de nouveaux hôtels | Enseigner le tourisme à l'école
+? Lequel de ces faits est un symptôme de touristification ? | Des loyers inaccessibles | Plus d'épiceries de quartier | Des fêtes plus religieuses | Moins de salons de thé
+? Que montrent les expériences de tourisme communautaire ? | Qu'on peut accueillir des visiteurs sans perdre le contrôle | Que le tourisme est toujours négatif | Que la puna n'a pas de touristes | Qu'il faut interdire le tourisme
+? Quelle est « la question de fond » selon l'auteur ? | Quel genre d'endroit nous voulons continuer à être | Combien de touristes accueillir | Combien doivent coûter les hôtels | S'il faut faire payer l'entrée des villages
+?v L'auteur nie que le tourisme ait créé des emplois. | F
+?v Les initiatives de tourisme communautaire sont encore minoritaires. | V
+
+## c2-s7 | Extrait de roman : l'heure immobile | Fragmento de una novela: la hora quieta | fiction
+> À l'heure de la sieste, le village tout entier semblait retenir son souffle. | A la hora de la siesta, el pueblo entero parecía contener la respiración.
+> Même les chiens n'aboyaient pas ; seul le bourdonnement des cigales, insistant comme une idée fixe, rappelait que le temps continuait de courir. | Ni los perros ladraban; solo el zumbido de las chicharras, insistente como una idea fija, recordaba que el tiempo seguía corriendo.
+> Clara attendait assise sur le seuil, à l'ombre du caroubier, la lettre encore fermée sur les genoux. | Clara esperaba sentada en el umbral, a la sombra del algarrobo, con la carta todavía cerrada sobre las rodillas.
+> Elle savait de qui elle était sans avoir besoin de retourner l'enveloppe : personne d'autre n'écrivait son nom avec ce l si long, comme pour l'atteindre de loin. | Sabía de quién era sin necesidad de dar vuelta el sobre: nadie más escribía su nombre con esa ele tan larga, como si quisiera alcanzarla desde lejos.
+> Cela faisait onze ans qu'elle avait cessé de l'attendre, ou du moins se l'était-elle dit tant de fois qu'elle avait presque fini par le croire. | Hacía once años que había dejado de esperarlo, o eso se había dicho tantas veces que casi había terminado por creerlo.
+> Si elle ouvrait la lettre, elle devrait décider quelque chose ; si elle ne l'ouvrait pas, aussi, mais d'une autre manière. | Si abría la carta, tendría que decidir algo; si no la abría, también, aunque de otra manera.
+> Une rafale de vent chaud souleva la poussière de la rue et, un instant, l'enveloppe s'agita comme si elle voulait s'ouvrir toute seule. | Una ráfaga de viento caliente levantó el polvo de la calle y, por un instante, el sobre se agitó como si quisiera abrirse solo.
+> Clara la retint des deux mains, et c'est alors qu'elle comprit qu'elle avait déjà décidé. | Clara lo sujetó con ambas manos, y fue entonces cuando comprendió que ya había decidido.
+? Quelle ambiance décrit le premier paragraphe ? | Un village immobile et silencieux à l'heure de la sieste | Une fête de carnaval | Un orage violent | Une ville bruyante
+? Comment Clara sait-elle qui lui écrit ? | À la façon d'écrire son nom | Elle a lu l'expéditeur | Le facteur le lui a dit | Elle a ouvert la lettre
+? Que suggère l'idée qu'elle « se l'était dit tant de fois » ? | Qu'au fond elle n'a jamais cessé de l'attendre | Qu'elle ne l'a jamais connu | Que la lettre est de sa mère | Qu'elle l'a oublié
+? Que comprend Clara à la fin ? | Qu'elle avait déjà pris une décision | Que la lettre était vide | Que le vent a emporté l'enveloppe | Qu'elle ne sait pas lire
+?v Clara ouvre la lettre au début de l'extrait. | F
+?v Ne pas ouvrir la lettre serait aussi, d'après le texte, une façon de décider. | V

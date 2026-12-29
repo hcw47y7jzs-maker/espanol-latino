@@ -9,7 +9,8 @@
  "description": "Aplicación para aprender francés desde el español de Salta.",
  "replace": {
   "modules/pron/diagnose.js": "i18n/diagnose.fr.js",
-  "modules/practica/correct.js": "i18n/correct.fr.js"
+  "modules/practica/correct.js": "i18n/correct.fr.js",
+  "core/journey/scene.js": "i18n/scene.fr.js"
  },
  "patches": {
   "core/app.js": [
@@ -118,6 +119,32 @@
    [
     "const NOTE_TITLES = { argentine: \"En Argentine\", salta: \"À Salta et dans le Nord\", astuce: \"Astuce\", piege: \"Piège\" }",
     "const NOTE_TITLES = { argentine: \"En la calle\", salta: \"Desde Salta\", astuce: \"Consejo\", piege: \"Ojo\" }"
+   ]
+  ],
+  "modules/expr/index.js": [
+   [
+    "`${n} expression${n > 1 ? \"s\" : \"\"} ",
+    "`${n} ${n > 1 ? \"expresiones\" : \"expresión\"} "
+   ],
+   [
+    "niveau${g.lvl[0] === g.lvl[1] ? \"\" : \"x\"}",
+    "niveau${g.lvl[0] === g.lvl[1] ? \"\" : \"es\"}"
+   ]
+  ],
+  "modules/vocab/index.js": [
+   [
+    "${lots.length} lot${lots.length > 1 ? \"s\" : \"\"}",
+    "${lots.length} lotes"
+   ],
+   [
+    "const body = { mots: wordsTab",
+    "const body = { palabras: wordsTab"
+   ]
+  ],
+  "core/journey/index.js": [
+   [
+    "`Encore ${m.title}`",
+    "`Más ${m.title}`"
    ]
   ]
  }

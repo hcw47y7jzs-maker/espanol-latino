@@ -43,3 +43,6 @@ licencier | despedir del trabajo | ≠ licenciarse: *obtenir son diplôme*.
 enfermer | encerrar | ≠ enfermarse: *tomber malade*.
 bourse | beca / bolsa | *Avoir une bourse*: tener una beca.
 concours | concurso / examen de ingreso | Muchos trabajos públicos se ganan por *concours*.
+timbre | estampilla | ≠ timbre de la puerta: *la sonnette*.
+habits | ropa | ≠ hábitos: *les habitudes*.
+prétendre | afirmar / sostener | ≠ pretender: *vouloir, avoir l'intention de*.

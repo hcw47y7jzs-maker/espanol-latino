@@ -119,8 +119,8 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
     fill(
       result,
       h("p", { class: `speak-verdict ${cls}` }, verdict),
-      h("p", { class: "speak-heard" }, h("span", { class: "small muted" }, "J'ai entendu : "), h("span", { lang: "es", class: "es" }, `«${tr.text}»`)),
-      item.kind === "phrase" ? h("p", { class: "speak-words", lang: "es" }, d.words.map((w) => h("span", { class: `sw ${w.ok ? "ok" : "ko"}`, title: w.h ? `entendu : ${w.h}` : "non entendu" }, w.t))) : null,
+      h("p", { class: "speak-heard" }, h("span", { class: "small muted" }, "Escuché: "), h("span", { lang: "es", class: "es" }, `«${tr.text}»`)),
+      item.kind === "phrase" ? h("p", { class: "speak-words", lang: "es" }, d.words.map((w) => h("span", { class: `sw ${w.ok ? "ok" : "ko"}`, title: w.h ? `se escuchó: ${w.h}` : "no se escuchó" }, w.t))) : null,
       cats.length
         ? h("div", { class: "speak-tips" }, cats.map((c) => {
             const t = TIPS[c];
@@ -137,7 +137,7 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
   async function explainWithAI(d, heard, box) {
     fill(box, h("p", { class: "small muted" }, h("span", { class: "spinner" }), " El profe IA mira tu error…"));
     const labels = Object.keys(d.cats).map((c) => TIPS[c].label).join(", ");
-    const wrong = d.words.filter((w) => !w.ok).map((w) => `«${w.t}» se escuchó «${w.h ?? "rien"}»`).join(" ; ");
+    const wrong = d.words.filter((w) => !w.ok).map((w) => `«${w.t}» se escuchó «${w.h ?? "nada"}»`).join(" ; ");
     try {
       const text = await C.ai.chat([
         { role: "system", content: "Sos un profesor de fonética francesa que ayuda a un argentino de Salta a pronunciar el francés estándar de Francia. Respondé en español rioplatense, con vos, en 2 o 3 frases cortas, sin título ni lista, sin markdown. Explicá qué error de pronunciación hizo probablemente y dale un consejo articulatorio concreto (posición de la lengua, de los labios, del aire por la nariz). Pensá en las dificultades de un hispanohablante: u/ou, e/é/è, eu, vocales nasales, r, z/s, j/ch, v/b, consonantes finales mudas, liaison. Si la diferencia viene seguramente del reconocimiento de voz y no de la pronunciación, decilo simplemente. No corrijas nunca la ortografía." },

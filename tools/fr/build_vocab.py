@@ -86,7 +86,7 @@ def make(fr, senses, note, lvl=None, kind=None):
             art = ("un" if g == "m" else "une") if vowel else ("le" if g == "m" else "la")
     elif re.search(r"(er|ir|re|oir)$", fr) and ("VER" in cats or "AUX" in cats) and re.search(r"(ar|er|ir|ír|se|r)\b", senses[0]):
         noun = False
-    pos = "nom" if noun else "verbo" if ("VER" in cats or "AUX" in cats) and re.search(r"(ar|er|ir|ír|rse|arlo)\b", senses[0]) else "adjetivo" if "ADJ" in cats and max(cats, key=lambda c: cats[c][0]) in ("ADJ", "NOM", "ADV") else "adverbio" if "ADV" in cats else "mot"
+    pos = "nom" if noun else "verbo" if ("VER" in cats or "AUX" in cats) and re.search(r"(ar|er|ir|ír|rse|arlo)\b", senses[0]) else "adjetivo" if "ADJ" in cats and max(cats, key=lambda c: cats[c][0]) in ("ADJ", "NOM", "ADV") else "adverbio" if "ADV" in cats else "palabra"
     plain = list(dict.fromkeys(re.sub(STRIP, "", s) if noun else s for s in senses))
     if pos == "adjetivo" and not note:
         f = L.fem.get(fr)
@@ -137,7 +137,7 @@ lots, count = [], collections.Counter()
 for w in words:
     n = count[w["lvl"]] // 50 + 1
     if w["lvl"][0] == "C":
-        n = 1 if w["lvl"] == "C1" else min(n, 2)
+        n = 1 if w["lvl"] == "C1" else 1
     count[w["lvl"]] += 1
     w["lot"] = f"{w['lvl']}-{n}"
     if not lots or lots[-1]["id"] != w["lot"]:

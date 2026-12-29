@@ -59,7 +59,7 @@ export function register({ ctx, route }) {
 
 export function summary() {
   const n = Object.keys(C.store.get(K.stats(), {})).length;
-  return n ? `${n} exercice${n > 1 ? "s" : ""} faits` : "Empezar";
+  return n ? `${n} ejercicio${n > 1 ? "s" : ""} faits` : "Empezar";
 }
 
 const remember = (label) => C.store.set("nav/last", { path: current(), label });
@@ -76,7 +76,7 @@ function hub() {
   remember("Pratique");
   const done = C.store.get(K.done(), {});
   const nDone = (prefix) => Object.keys(done).filter((k) => k.startsWith(prefix)).length;
-  const sub = { frases: null, textos: `${nDone("textos:")} / ${D.lecturas.length} textes`, escucha: `${nDone("escucha:")} / ${D.escuchas.length} escuchas`, lectura: `${nDone("lectura:")} / ${D.lecturas.length} lectures`, escritura: `${C.store.get(K.writings(), []).length} textos escritos` };
+  const sub = { frases: null, textos: `${nDone("textos:")} / ${D.lecturas.length} textos`, escucha: `${nDone("escucha:")} / ${D.escuchas.length} escuchas`, lectura: `${nDone("lectura:")} / ${D.lecturas.length} lecturas`, escritura: `${C.store.get(K.writings(), []).length} textos escritos` };
   return screen(
     bar({ title: M.title, back: "#/chemin/practice", subtitle: M.subtitle }),
     h("section", { class: "sheet" },
@@ -109,7 +109,7 @@ function frasesPage() {
       st.scope === "level" ? levelPicker(draw) : h("p", { class: "small muted" }, gram.length ? `${gram.length} puntos de gramática marcados como repasados.` : "Todavía no hay puntos de gramática marcados como repasados."),
       h("p", { class: "field-label" }, "Sentido de la traducción"),
       segmented([{ id: "fr-es", label: "Español → francés" }, { id: "es-fr", label: "Francés → español" }, { id: "both", label: "Los dos" }], st.dir, (id) => { st.dir = id; C.store.set(K.dir(), id); draw(); }, { scroll: true }),
-      h("p", { class: "small muted" }, `${n} phrases disponibles.`),
+      h("p", { class: "small muted" }, `${n} frases disponibles.`),
       h("div", { class: "actions" },
         h("button", { class: "btn", type: "button", disabled: !n, onclick: () => startFrases(st, false) }, "Practicar (10 frases)"),
         h("button", { class: "btn secondary", type: "button", disabled: !n, onclick: () => startFrases(st, true) }, "Prueba (10 frases)")
@@ -125,7 +125,7 @@ function startFrases(st, test) {
   const gram = Object.keys(C.store.get(C.key("grammar/reviewed"), {}));
   const items = E.buildFrases({ ...(st.scope === "grammar" ? { points: gram } : { lvl: level() }), dir: st.dir, n: 10, stats: C.store.get(K.stats(), {}) });
   if (!items.length) return toast("No hay frases con estas opciones.");
-  startSession({ items, test, back: "#/practice/frases", title: test ? "Prueba: frases" : "Frases", testKey: test ? "frases" : null, meta: test ? `niveau ${st.scope === "level" ? level() : "gramática repasada"}` : null });
+  startSession({ items, test, back: "#/practice/frases", title: test ? "Prueba: frases" : "Frases", testKey: test ? "frases" : null, meta: test ? `nivel ${st.scope === "level" ? level() : "gramática repasada"}` : null });
 }
 
 function history(key) {
@@ -232,7 +232,7 @@ function readingHeader(t, open = false) {
 function lecturaPage(id) {
   const t = E.lectura[id];
   if (!t) return listPage("lectura");
-  remember(`${t.es}, lecture`);
+  remember(`${t.es}, lectura`);
   const showFr = h("div", { class: "reading" });
   let tr = false;
   const draw = () => fill(showFr, t.lines.map((ln) => h("p", { class: "reading-line", lang: "es" }, ln.es, tr ? h("span", { class: "reading-fr", lang: "fr" }, ln.fr) : null)));
@@ -305,7 +305,7 @@ function escrituraPage(q = {}) {
             aiNote(),
             levelPicker(draw),
             h("div", { class: "actions" }, h("button", { class: "btn", type: "button", onclick: () => { const p = shuffle(prompts)[0]; go(`/practice/escritura/sujet/${p.id}?v=${Math.floor(Math.random() * 1000)}`); } }, "Una consigna al azar"), h("button", { class: "btn secondary", type: "button", onclick: () => { const p = shuffle(prompts)[0]; go(`/practice/escritura/sujet/${p.id}?v=${Math.floor(Math.random() * 1000)}&test=1`); } }, "Prueba de escritura")),
-            h("div", { class: "rows" }, prompts.map((p) => h("a", { class: "row link", href: `#/practice/escritura/sujet/${p.id}?v=0` }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, promptVariant(p.text, 0)), h("span", { class: "row-sub" }, `${p.genre}, ${p.min} à ${p.max} palabras${p.combos > 1 ? `, ${p.combos} variantes` : ""}`))))),
+            h("div", { class: "rows" }, prompts.map((p) => h("a", { class: "row link", href: `#/practice/escritura/sujet/${p.id}?v=0` }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, promptVariant(p.text, 0)), h("span", { class: "row-sub" }, `${p.genre}, ${p.min} a ${p.max} palabras${p.combos > 1 ? `, ${p.combos} variantes` : ""}`))))),
             history("escritura"),
           ]
         : writings.length
@@ -331,7 +331,7 @@ function writePage(pid, q = {}) {
     const task = { lvl: p.lvl, prompt, defi: d >= 0 ? defis[d] : null, min: p.min, max: p.max, points: p.points, pid, v };
     fill(
       holder,
-      !test && defis.length ? [h("p", { class: "field-label" }, "Desafío opcional"), segmented([{ id: -1, label: "Ninguno" }, ...defis.map((_, i) => ({ id: i, label: `Desafío ${i + 1}` }))], d, (id) => { d = id; draw(); })] : null,
+      !test && defis.length ? [h("p", { class: "field-label" }, "Desafío opcional"), segmented([{ id: -1, label: "Ninguno" }, ...defis.map((_, i) => ({ id: i, label: `N.° ${i + 1}` }))], d, (id) => { d = id; draw(); })] : null,
       renderWriting(task, {
         C, E,
         draft: C.store.get(draftKey, ""),

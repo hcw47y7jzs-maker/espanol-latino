@@ -71,7 +71,7 @@ function tabs(tab, q = {}) {
   remember(`Vocabulaire, ${TABS.find((t) => t.id === tab).label.toLowerCase()}`);
   const hd = topbar({ title: M.title, back: "#/chemin/vocab", subtitle: M.subtitle, color: M.color, ink: M.ink });
   hd.append(segmented(TABS, tab, (id) => go(`/vocab/${id}`), { label: "Secciones del módulo Vocabulario" }));
-  const body = { mots: wordsTab, entrainement: practiceTab, test: testTab }[tab](q);
+  const body = { palabras: wordsTab, entrainement: practiceTab, test: testTab }[tab](q);
   return h("main", { class: "screen", style: { "--band": M.color } }, hd, h("section", { class: "sheet" }, body));
 }
 
@@ -96,7 +96,7 @@ function wordsTab() {
     const lots = D.lots.filter((l) => l.lvl === lvl);
     const done = lots.filter((l) => rev[l.id]).length;
     return [
-      h("h2", { class: "section-title level-title" }, levelChip(lvl), h("span", {}, done ? ` ${done} lot${done > 1 ? "s" : ""} de ${lots.length} repasado${done > 1 ? "s" : ""}` : ` ${lots.length} lot${lots.length > 1 ? "s" : ""}`)),
+      h("h2", { class: "section-title level-title" }, levelChip(lvl), h("span", {}, done ? ` ${done} lote${done > 1 ? "s" : ""} de ${lots.length} repasado${done > 1 ? "s" : ""}` : ` ${lots.length} lotes`)),
       h("p", { class: "small muted level-text" }, LEVEL_TEXT[lvl]),
       h(
         "div",
@@ -150,7 +150,7 @@ function lotPage(id) {
         toast(on ? "Estas palabras van a entrar en tus pruebas." : "Marca quitada.");
       },
     },
-    rev[id] ? `Repasado el ${fmtDate(rev[id])}, retirer` : "Marcar el lote como repasado"
+    rev[id] ? `Repasado el ${fmtDate(rev[id])}, quitar` : "Marcar el lote como repasado"
   );
   const idx = D.lots.findIndex((l) => l.id === id);
   const next = D.lots[idx + 1];
@@ -379,7 +379,7 @@ function sessionView() {
     const answerText = (r) => (r.item.t === "Q" ? r.item.o[Number(r.answer)] : r.item.t === "V" ? (r.answer === "true" ? "Verdadero" : "Falso") : r.answer) || "(vide)";
     fill(
       stage,
-      h("p", { class: "result-line" }, `${ok} bonne${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
+      h("p", { class: "result-line" }, `${ok} buena${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
       h("p", { class: "small muted" }, wrong.length ? (test ? "Esta es la corrección completa." : "Las palabras para repasar:") : "Ningún error en esta serie."),
       h(
         "div",

@@ -1,0 +1,99 @@
+# nivel | registro | francés (variantes « / ») | español (respuestas « / ») | ejemplo con [expresión] | traducción | nota
+
+## saludos | Saludar y despedirse | Las fórmulas del primer día.
+A1 | latam | Bonjour | Buen día / Buenas tardes / Hola | [Bonjour] madame, une baguette s'il vous plaît. | Buen día señora, una baguette por favor. | En Francia se dice al entrar a cualquier negocio. No decirlo queda mal.
+A1 | latam | Bonsoir | Buenas noches / Buenas tardes | [Bonsoir], vous avez une table pour deux ? | Buenas noches, ¿tienen mesa para dos? | Desde las seis de la tarde, más o menos.
+A1 | ar | Salut ! | ¡Hola! / ¡Chau! | [Salut], tu vas bien ? | Hola, ¿andás bien? | Entre amigos. Sirve para llegar y para irse.
+A1 | ar | Coucou ! | ¡Hola! / ¡Holis! | [Coucou], c'est moi ! | ¡Holis, soy yo! | Cariñoso, entre amigos y familia.
+A1 | latam | Au revoir | Adiós / Hasta luego / Chau | [Au revoir], bonne journée ! | Hasta luego, ¡que tenga buen día! | Vale con todo el mundo.
+A1 | latam | Ça va ? / Comment ça va ? | ¿Cómo andás? / ¿Cómo va? / ¿Todo bien? | Salut Léa, [ça va] ? | Hola Léa, ¿cómo andás? | La respuesta es *Ça va, et toi ?*
+A1 | latam | Comment allez-vous ? | ¿Cómo está usted? / ¿Cómo está? / ¿Cómo le va? | Bonjour docteur, [comment allez-vous] ? | Buen día doctor, ¿cómo está usted? | Con *vous*.
+A1 | latam | Enchanté / Enchantée | Encantado / Mucho gusto | [Enchanté], moi c'est Martín. | Encantado, yo soy Martín. | Una mujer escribe *enchantée*. Suena igual.
+A1 | latam | À bientôt | Hasta pronto | Merci pour tout, [à bientôt] ! | Gracias por todo, ¡hasta pronto! |
+A1 | latam | À demain | Hasta mañana | Bonne nuit, [à demain]. | Que descanses, hasta mañana. |
+A1 | latam | Bonne journée | Que tengas buen día / Buen día / Que tenga buen día | Voilà votre monnaie, [bonne journée] ! | Acá tiene el vuelto, ¡que tenga buen día! | Al irse, no al llegar. Al llegar, *bonjour*.
+A1 | latam | Bonne soirée | Que tengas buena noche / Buenas noches | On ferme, [bonne soirée] ! | Cerramos, ¡que tenga buena noche! | Al irse, a la tardecita.
+A1 | latam | Bonne nuit | Buenas noches / Que descanses | Je vais me coucher, [bonne nuit]. | Me voy a acostar, que descanses. | Solo antes de dormir.
+A2 | ar | À plus / À plus tard | Nos vemos / Hasta luego | Je file, [à plus] ! | Me voy, ¡nos vemos! | En un mensaje: *A+*.
+A2 | latam | Bienvenue | Bienvenido / Bienvenida / Bienvenidos | [Bienvenue] chez nous ! | ¡Bienvenido a nuestra casa! | No cambia nunca para saludar.
+A2 | ar | Quoi de neuf ? | ¿Qué contás? / ¿Qué hay de nuevo? / ¿Novedades? | Ça fait longtemps ! [Quoi de neuf] ? | ¡Tanto tiempo! ¿Qué contás? |
+A2 | latam | Ça fait longtemps ! | ¡Tanto tiempo! | Oh, Karim ! [Ça fait longtemps] ! | ¡Uh, Karim! ¡Tanto tiempo! |
+A2 | latam | Bon retour | Buen regreso / Buena vuelta | Au revoir et [bon retour] ! | ¡Chau y buen regreso! |
+
+## cortesia | Pedir y agradecer | Lo que abre todas las puertas.
+A1 | latam | S'il te plaît | Por favor | Passe-moi l'eau, [s'il te plaît]. | Pasame el agua, por favor. | Con *tu*.
+A1 | latam | S'il vous plaît | Por favor | L'addition, [s'il vous plaît]. | La cuenta, por favor. | Con *vous*.
+A1 | latam | Merci beaucoup | Muchas gracias | [Merci beaucoup] pour ton aide. | Muchas gracias por tu ayuda. |
+A1 | latam | De rien | De nada | — Merci ! — [De rien]. | — ¡Gracias! — De nada. |
+A2 | latam | Je vous en prie | No hay de qué / De nada / Por favor / Adelante | — Merci monsieur. — [Je vous en prie]. | — Gracias señor. — No hay de qué. | También para dejar pasar: « adelante ».
+A1 | latam | Pardon | Perdón | [Pardon], je descends ici. | Perdón, bajo acá. | En el subte, para pasar.
+A1 | latam | Excusez-moi | Disculpe / Perdón / Disculpen | [Excusez-moi], où est la gare ? | Disculpe, ¿dónde está la estación? | Siempre antes de preguntarle algo a un desconocido.
+A1 | latam | Je suis désolé / Je suis désolée | Lo siento / Perdón / Lo lamento | [Je suis désolé], je suis en retard. | Perdón, llego tarde. |
+A2 | ar | Pas de souci | No hay problema / No hay drama | — Je serai en retard. — [Pas de souci] ! | — Voy a llegar tarde. — ¡No hay drama! | Se escucha cien veces por día.
+A2 | latam | Ce n'est pas grave | No pasa nada / No es grave | J'ai cassé un verre. — [Ce n'est pas grave]. | Rompí un vaso. — No pasa nada. | Al hablar: *C'est pas grave*.
+A1 | latam | Je voudrais… | Quisiera… / Querría… | [Je voudrais] un café et un croissant. | Quisiera un café y una medialuna. | Mucho mejor que *je veux*.
+A2 | latam | Est-ce que je peux… ? | ¿Puedo…? | [Est-ce que je peux] m'asseoir ici ? | ¿Puedo sentarme acá? |
+A2 | latam | Avec plaisir | Con gusto / Con mucho gusto | — Tu viens dîner ? — [Avec plaisir] ! | — ¿Venís a cenar? — ¡Con gusto! |
+A2 | latam | Volontiers | Con gusto / Encantado / Dale | — Un café ? — [Volontiers]. | — ¿Un café? — Dale, con gusto. | Un sí educado.
+A2 | latam | Après vous | Después de usted / Pase usted | [Après vous], madame. | Después de usted, señora. | Delante de una puerta.
+A2 | latam | Ça ne vous dérange pas ? | ¿No le molesta? / ¿Le molesta? | J'ouvre la fenêtre, [ça ne vous dérange pas] ? | Abro la ventana, ¿no le molesta? |
+B1 | latam | C'est gentil | Qué amable / Es muy amable | Tu m'as gardé une part ? [C'est gentil] ! | ¿Me guardaste una porción? ¡Qué amable! | También es una forma de decir no: *C'est gentil, mais…*
+
+## entenderse | Presentarse y entenderse | Hablar de uno y pedir ayuda cuando no entendés.
+A1 | latam | Je m'appelle… | Me llamo… | [Je m'appelle] Sofía et je viens de Salta. | Me llamo Sofía y vengo de Salta. |
+A1 | latam | Je viens d'Argentine | Vengo de Argentina / Soy de Argentina | [Je viens d'Argentine], et toi ? | Vengo de Argentina, ¿y vos? |
+A1 | latam | Je ne comprends pas | No entiendo | Pardon, [je ne comprends pas]. | Perdón, no entiendo. |
+A1 | latam | Vous pouvez répéter ? | ¿Puede repetir? | [Vous pouvez répéter], s'il vous plaît ? | ¿Puede repetir, por favor? |
+A1 | latam | Plus lentement | Más despacio / Más lento | Vous pouvez parler [plus lentement] ? | ¿Puede hablar más despacio? |
+A1 | latam | Je ne sais pas | No sé | — Il est où ? — [Je ne sais pas]. | — ¿Dónde está? — No sé. | Al hablar suena « chepá ».
+A1 | latam | Ça veut dire quoi ? | ¿Qué quiere decir? / ¿Qué significa? | « Dépaysement », [ça veut dire quoi] ? | « Dépaysement », ¿qué quiere decir? |
+A1 | latam | Comment on dit… ? | ¿Cómo se dice…? | [Comment on dit] « bombilla » en français ? | ¿Cómo se dice « bombilla » en francés? |
+A2 | latam | Ça s'écrit comment ? | ¿Cómo se escribe? | Votre nom, [ça s'écrit comment] ? | Su apellido, ¿cómo se escribe? |
+A2 | latam | J'apprends le français | Estoy aprendiendo francés / Aprendo francés | Soyez patient, [j'apprends le français]. | Tenga paciencia, estoy aprendiendo francés. |
+A2 | latam | On peut se tutoyer ? | ¿Nos tuteamos? / ¿Podemos tutearnos? | On a le même âge, [on peut se tutoyer] ? | Tenemos la misma edad, ¿nos tuteamos? | La frase para pasar de *vous* a *tu*.
+A2 | latam | Je me débrouille | Me defiendo / Me las arreglo | — Tu parles bien ! — [Je me débrouille]. | — ¡Hablás bien! — Me defiendo. |
+A2 | latam | Tu vois ce que je veux dire ? | ¿Ves lo que quiero decir? / ¿Me entendés? | C'est compliqué, [tu vois ce que je veux dire] ? | Es complicado, ¿me entendés? |
+B1 | latam | J'ai un trou de mémoire | Se me fue / Me olvidé / Tengo una laguna | Son nom… Attends, [j'ai un trou de mémoire]. | Su nombre… Esperá, se me fue. | Palabra por palabra: « tengo un agujero de memoria ».
+B1 | latam | Avoir un mot sur le bout de la langue | Tener una palabra en la punta de la lengua | J'[ai le mot sur le bout de la langue] ! | ¡Tengo la palabra en la punta de la lengua! |
+
+## calle-viaje | En la calle y de viaje | Preguntar, comprar, moverse.
+A1 | latam | C'est combien ? / Ça coûte combien ? | ¿Cuánto es? / ¿Cuánto sale? / ¿Cuánto cuesta? | Bonjour, [c'est combien], les cerises ? | Buen día, ¿cuánto salen las cerezas? |
+A1 | latam | Où sont les toilettes ? | ¿Dónde está el baño? | Excusez-moi, [où sont les toilettes] ? | Disculpe, ¿dónde está el baño? | Siempre en plural en Francia.
+A1 | latam | Tout droit | Derecho / Todo derecho | Continuez [tout droit] jusqu'au feu. | Siga derecho hasta el semáforo. | No confundas *tout droit* (derecho) con *à droite* (a la derecha).
+A1 | latam | À gauche | A la izquierda | Tournez [à gauche] après la banque. | Doble a la izquierda después del banco. |
+A1 | latam | À droite | A la derecha | La boulangerie est [à droite]. | La panadería está a la derecha. |
+A2 | latam | L'addition, s'il vous plaît | La cuenta, por favor | [L'addition, s'il vous plaît] ! | ¡La cuenta, por favor! |
+A2 | latam | Je peux payer par carte ? | ¿Puedo pagar con tarjeta? | [Je peux payer par carte] ou en liquide ? | ¿Puedo pagar con tarjeta o en efectivo? | *En liquide, en espèces*: en efectivo.
+A2 | latam | C'est complet | Está completo / Está lleno | Désolé, [c'est complet] ce soir. | Lo siento, esta noche está completo. |
+A2 | latam | Je regarde, merci | Estoy mirando, gracias / Miro nomás | — Je peux vous aider ? — [Je regarde, merci]. | — ¿Lo puedo ayudar? — Estoy mirando, gracias. | En un negocio.
+A2 | latam | Je suis perdu / Je suis perdue | Estoy perdido / Me perdí | Vous connaissez le quartier ? [Je suis perdu]. | ¿Conoce el barrio? Estoy perdido. |
+A2 | latam | Un aller-retour | Ida y vuelta / Un ida y vuelta | [Un aller-retour] pour Lyon, s'il vous plaît. | Un ida y vuelta a Lyon, por favor. | *Un aller simple*: solo ida.
+A2 | latam | À emporter | Para llevar | Sur place ou [à emporter] ? | ¿Para comer acá o para llevar? |
+A2 | latam | Faire la queue | Hacer la cola / Hacer cola | On a [fait la queue] une heure au musée. | Hicimos una hora de cola en el museo. |
+A2 | latam | Il y a du monde | Hay gente / Hay mucha gente | [Il y a du monde] ce soir ! | ¡Hay mucha gente esta noche! |
+B1 | latam | En panne | Descompuesto / Roto / Averiado | L'ascenseur est [en panne]. | El ascensor está descompuesto. |
+B1 | latam | En grève | De huelga / De paro | Les trains sont [en grève] demain. | Los trenes están de paro mañana. | La vas a escuchar seguido.
+B1 | latam | Rater son train | Perder el tren | Dépêche-toi, on va [rater notre train] ! | ¡Apurate, vamos a perder el tren! | *Perdre* es extraviar; el tren se *rate*.
+B1 | latam | À deux pas | A dos pasos / Acá cerca | L'hôtel est [à deux pas] de la gare. | El hotel está a dos pasos de la estación. |
+
+## opinar | Dar una opinión | Estar de acuerdo, dudar, decir no.
+A2 | latam | Je suis d'accord | Estoy de acuerdo | [Je suis d'accord] avec toi. | Estoy de acuerdo con vos. |
+A2 | ar | D'accord | De acuerdo / Dale / Bueno | [D'accord], on se voit à huit heures. | Dale, nos vemos a las ocho. | Es nuestro « dale ».
+A2 | latam | À mon avis | En mi opinión / Para mí | [À mon avis], il va pleuvoir. | Para mí, va a llover. |
+A2 | latam | Je trouve que… | Me parece que… / Creo que… | [Je trouve que] c'est trop cher. | Me parece que es demasiado caro. | *Trouver* es también « parecer ».
+A2 | latam | Ça dépend | Depende | — Tu cours souvent ? — [Ça dépend]. | — ¿Corrés seguido? — Depende. |
+A2 | latam | Tu as raison | Tenés razón | [Tu as raison], c'est par là. | Tenés razón, es por allá. |
+A2 | latam | Bien sûr | Claro / Por supuesto | — Tu viens ? — [Bien sûr] ! | — ¿Venís? — ¡Por supuesto! |
+A2 | latam | Peut-être | Quizás / Tal vez / Capaz | Je viendrai [peut-être] demain. | Capaz que vengo mañana. | Nuestro « capaz ».
+A2 | latam | Pas du tout | Para nada / En absoluto | — Ça te gêne ? — [Pas du tout] ! | — ¿Te molesta? — ¡Para nada! |
+B1 | latam | Ça m'est égal | Me da igual / Me da lo mismo | Thé ou café, [ça m'est égal]. | Té o café, me da igual. |
+B1 | latam | En fait | En realidad / De hecho | [En fait], je n'ai jamais aimé ce film. | En realidad, nunca me gustó esa película. |
+B1 | latam | Au fait | A propósito / Ah, por cierto | [Au fait], tu as appelé Marie ? | A propósito, ¿llamaste a Marie? | La *t* se pronuncia. No es *en fait*.
+B1 | latam | Tant mieux | Mejor / Me alegro / Mejor así | — Il va mieux. — [Tant mieux] ! | — Está mejor. — ¡Me alegro! |
+B1 | latam | Tant pis | Mala suerte / Ni modo / Qué se le va a hacer | Il n'y a plus de places ? [Tant pis]. | ¿No hay más lugares? Qué se le va a hacer. |
+B1 | latam | Ça vaut la peine / Ça vaut le coup | Vale la pena | Le musée est loin, mais [ça vaut le coup]. | El museo queda lejos, pero vale la pena. |
+B1 | latam | N'importe quoi ! | ¡Cualquiera! / ¡Qué pavada! | Lui, champion ? [N'importe quoi] ! | ¿Él, campeón? ¡Cualquiera! |
+B1 | latam | Avoir tort | Estar equivocado / No tener razón | Tu [as tort], c'était en mai. | Estás equivocado, fue en mayo. |
+B2 | latam | Il ne faut pas exagérer | Tampoco hay que exagerar / No exageremos | Froid ? [Il ne faut pas exagérer], il fait quinze degrés. | ¿Frío? Tampoco hay que exagerar, hace quince grados. |
+B2 | latam | Je n'en reviens pas | No lo puedo creer / No salgo de mi asombro | Tu as gagné ? [Je n'en reviens pas] ! | ¿Ganaste? ¡No lo puedo creer! |
+B2 | latam | Ça ne tient pas debout | No tiene pies ni cabeza / No se sostiene | Son histoire [ne tient pas debout]. | Su historia no tiene pies ni cabeza. |

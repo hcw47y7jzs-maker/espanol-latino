@@ -18,6 +18,9 @@ export function createVerbEngine({ pack, data, lang }) {
   /** Pronom + forme, avec l'élision propre à la langue (« j'ai »). */
   const join = lang.join || ((who, form) => `${who} ${form}`);
 
+  /** Formes admises avec ce sujet précis (« elle est allée ») quand la langue accorde le participe. */
+  const agree = (who, form) => (who && form && lang.agree ? lang.agree(who, form) : form);
+
   const forms = (verb, tense) => verb.t[tense] || null;
   const display = (form) => (form || "").split("|").join(" / ");
 
@@ -96,7 +99,7 @@ export function createVerbEngine({ pack, data, lang }) {
 
   function check(item, user) {
     const f = forms(item.verb, item.tense);
-    const expected = f[item.i];
+    const expected = agree(item.who, f[item.i]);
     const cmp = compare(user, expected, ignored);
     const res = { ok: cmp.ok, accentOnly: cmp.accentOnly, correct: display(expected), user: cmp.user };
     if (!cmp.ok) Object.assign(res, explain(item.verb, item.tense, item.i, cmp));
@@ -115,7 +118,7 @@ export function createVerbEngine({ pack, data, lang }) {
     const marker = pick(t.markers, rnd);
     const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
     // « En tu lugar, yo… » : le marqueur ouvre la phrase.
-    return { before: `${cap(marker)} ${join(subj, "", forms(verb, tense)[slot.i])}`.replace(/([^' ])$/, "$1 "), after: ` (${verb.inf}).`, context: null };
+    return { who: subj, before: `${cap(marker)} ${join(subj, "", forms(verb, tense)[slot.i])}`.replace(/([^' ])$/, "$1 "), after: ` (${verb.inf}).`, context: null };
   }
 
   function qcmOptions(verb, tense, i, rnd) {
@@ -233,5 +236,5 @@ export function createVerbEngine({ pack, data, lang }) {
     return out;
   }
 
-  return { twoYou, join, verbs, byInf, tenses, tenseById, label, forms, display, slots, check, explain, makeItem, buildSession, buildTest, pairsForScope, qcmOptions, verbLevelOk };
+  return { twoYou, join, agree, verbs, byInf, tenses, tenseById, label, forms, display, slots, check, explain, makeItem, buildSession, buildTest, pairsForScope, qcmOptions, verbLevelOk };
 }

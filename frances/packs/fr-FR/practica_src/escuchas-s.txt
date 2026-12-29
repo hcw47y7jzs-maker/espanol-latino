@@ -1,0 +1,296 @@
+# Diálogos retomados de la app de español, dados vuelta
+
+## a1-t2 | Où est la place ? | ¿Dónde queda la plaza? | direction | A=touriste, B=voisin
+> A: Excusez-moi, où se trouve la place 9 de Julio ? | Disculpe, ¿dónde queda la plaza 9 de Julio?
+> B: C'est près. Continuez tout droit sur trois rues par cette rue. | Está cerca. Siga derecho tres cuadras por esta calle.
+> A: Trois rues tout droit ? | ¿Tres cuadras derecho?
+> B: Oui, et ensuite tournez à gauche. La place est en face de la cathédrale. | Sí, y después doble a la izquierda. La plaza está enfrente de la catedral.
+> A: C'est loin pour y aller à pied ? | ¿Está lejos para ir caminando?
+> B: Non, c'est cinq minutes. | No, son cinco minutos.
+> A: Merci beaucoup. | Muchas gracias.
+? ¿Qué busca la turista? | La plaza 9 de Julio | La catedral | La estación | Un hotel
+? ¿Cuántas cuadras derecho? | Tres | Dos | Cinco | Nueve
+? ¿Para dónde hay que doblar después? | A la izquierda | A la derecha | No se dobla | En la rotonda
+? ¿Cuánto tarda a pie? | Cinco minutos | Tres minutos | Quince minutos | Una hora
+?v La plaza está enfrente de la catedral. | V
+?v Queda demasiado lejos para ir caminando. | F
+
+## a1-t4 | Chez le marchand de légumes | En la verdulería | achat | A=cliente, B=marchand de légumes
+> B: Qu'est-ce que je vous donne, madame ? | ¿Qué le doy, señora?
+> A: Un kilo de pommes de terre et un demi-kilo d'oignons. | Un kilo de papas y medio kilo de cebollas.
+> B: Autre chose ? Les fraises sont très bonnes aujourd'hui. | ¿Algo más? Las frutillas están muy ricas hoy.
+> A: Elles sont à combien ? | ¿A cuánto están?
+> B: Quatre mille le kilo. | Cuatro mil el kilo.
+> A: Bon, donnez-m'en un demi-kilo. | Bueno, deme medio kilo.
+> B: Je vous en mets quelques-unes en plus. | Le pongo unas de yapa.
+? ¿Cuántas papas compra? | Un kilo | Medio kilo | Dos kilos | Ninguna
+? ¿Qué fruta aconseja el verdulero? | Las frutillas | Las manzanas | Las bananas | Las naranjas
+? ¿Cuánto sale el kilo de frutillas? | 4 000 pesos | 400 pesos | 14 000 pesos | 2 000 pesos
+? ¿Qué hace el verdulero al final? | Agrega unas frutillas de regalo | Hace un descuento | Se niega | Regala cebollas
+?v Compra un kilo de frutillas. | F
+?v Compra cebollas. | V
+
+## a1-t5 | Présentations en cours | Presentaciones en clase | présentation | A=Ana, B=Diego
+> A: Salut, je m'appelle Ana. Et toi ? | Hola, me llamo Ana. ¿Y vos?
+> B: Moi, c'est Diego. Je suis de Tucumán. | Yo soy Diego. Soy de Tucumán.
+> A: Ah, super ! Moi je suis d'ici, de Salta. Qu'est-ce que tu étudies ? | ¡Ah, qué bueno! Yo soy de acá, de Salta. ¿Qué estudiás?
+> B: J'étudie le tourisme. J'aime beaucoup les langues. | Estudio turismo. Me gustan mucho los idiomas.
+> A: Moi aussi. Je parle anglais et un peu français. | Yo también. Hablo inglés y un poco de francés.
+> B: Génial ! Après on prend un café, d'accord ? | ¡Genial! Después tomamos un café, ¿dale?
+? ¿De dónde es Diego? | De Tucumán | De Salta | De Buenos Aires | De Jujuy
+? ¿Qué estudia Diego? | Turismo | Medicina | Idiomas | Derecho
+? ¿Qué idiomas habla Ana? | Inglés y un poco de francés | Solo español | Italiano | Quechua
+? ¿Qué propone Diego? | Tomar un café después | Estudiar juntos esta noche | Ir al cine | Irse de viaje
+?v Ana es de Salta. | V
+?v A Diego no le gustan los idiomas. | F
+
+## a1-t7 | Réserver une table | Reservar una mesa | téléphone | A=Paula, B=serveur
+> B: Restaurant El Solar, bonjour. | Restaurante El Solar, buenas tardes.
+> A: Bonjour, je voudrais réserver une table pour samedi soir. | Hola, quería reservar una mesa para el sábado a la noche.
+> B: Pour combien de personnes ? | ¿Para cuántas personas?
+> A: Pour quatre, à neuf heures et demie. | Para cuatro, a las nueve y media.
+> B: Parfait. À quel nom ? | Perfecto. ¿A nombre de quién?
+> A: Au nom de Paula Ríos. | De Paula Ríos.
+> B: C'est noté, madame Ríos. Nous vous attendons samedi. | Listo, señora Ríos. La esperamos el sábado.
+? ¿Para qué día es la reserva? | El sábado | El viernes | El domingo | El lunes
+? ¿Para cuántas personas? | Cuatro | Dos | Seis | Tres
+? ¿A qué hora? | 21:30 | 20:30 | 22:00 | 19:00
+? ¿Cómo se llama la clienta? | Paula Ríos | Paula Ruiz | Laura Ríos | Clara Ríos
+?v La reserva es para el mediodía. | F
+?v El mozo confirma la reserva. | V
+
+## a2-t1 | Projets pour le week-end | Planes para el fin de semana | conversation | A=Sofi, B=Nacho
+> A: Dis, Nacho, qu'est-ce que tu vas faire ce week-end ? | Che, Nacho, ¿qué vas a hacer el finde?
+> B: Rien de spécial. Pourquoi ? | Nada especial. ¿Por?
+> A: Avec des amies, on va aller à San Lorenzo samedi. Il y a un joli sentier pour marcher. | Con unas amigas vamos a ir a San Lorenzo el sábado. Hay un sendero lindo para caminar.
+> B: Super ! Vous partez à quelle heure ? | ¡Qué bueno! ¿A qué hora salen?
+> A: Tôt, à huit heures, parce qu'après il fait très chaud. | Temprano, a las ocho, porque después hace mucho calor.
+> B: Ouf, tôt… Bon, d'accord, je viens. J'apporte quelque chose ? | Uf, temprano... Bueno, dale, voy. ¿Llevo algo?
+> A: Apporte de l'eau et quelque chose à manger. Nous, on apporte le maté. | Traé agua y algo para comer. Nosotras llevamos el mate.
+? ¿Adónde van el sábado? | A San Lorenzo | A Cafayate | Al cine | A la pileta
+? ¿Por qué salen temprano? | Porque después hace mucho calor | Porque el colectivo sale temprano | Porque después trabajan | Porque va a llover
+? ¿Qué piensa Nacho de la hora? | Le parece temprano, pero acepta | Se niega | Prefiere más temprano todavía | Le da igual
+? ¿Qué tiene que llevar Nacho? | Agua y comida | El mate | Nada | Una carpa
+?v Las chicas llevan el mate. | V
+?v Nacho ya tenía planes importantes. | F
+
+## a2-t2 | À la pharmacie | En la farmacia | santé | A=pharmacienne, B=client
+> B: Bonjour. Ça fait deux jours que je tousse et que j'ai mal à la gorge. | Buenas. Hace dos días que tengo tos y me duele la garganta.
+> A: Vous avez de la fièvre ? | ¿Tiene fiebre?
+> B: Hier soir j'en ai eu un peu, trente-sept et demi. | Anoche tuve un poco, treinta y siete y medio.
+> A: Je peux vous donner ces pastilles pour la gorge et un sirop pour la toux. | Le puedo dar estas pastillas para la garganta y un jarabe para la tos.
+> A: Prenez le sirop trois fois par jour, après avoir mangé. | Tome el jarabe tres veces por día, después de comer.
+> A: Si dans trois jours ça ne va pas mieux, vous devez aller chez le médecin. | Si en tres días no mejora, tiene que ir al médico.
+> B: Parfait, merci beaucoup. | Perfecto, muchas gracias.
+? ¿Desde cuándo tiene tos? | Desde hace dos días | Desde hace una semana | Desde hace tres días | Desde ayer
+? ¿Cuánta fiebre tenía? | 37,5 °C | 39 °C | 38,5 °C | No tenía
+? ¿Cuántas veces por día hay que tomar el jarabe? | Tres | Dos | Una | Cuatro
+? ¿Qué tiene que hacer si no mejora? | Ir al médico | Volver a la farmacia | Tomar el doble | Quedarse en cama una semana
+?v Hay que tomar el jarabe antes de comer. | F
+?v La farmacéutica da pastillas para la garganta. | V
+
+## a2-t4 | À la recherche d'un appartement | Buscando departamento | conversation | A=Mariela, B=propriétaire
+> A: Bonjour, j'appelle pour l'appartement de l'annonce. Il est toujours disponible ? | Hola, llamo por el departamento del aviso. ¿Todavía está disponible?
+> B: Oui, toujours. C'est un deux-pièces dans le quartier Tres Cerritos. | Sí, todavía sí. Es un dos ambientes en el barrio Tres Cerritos.
+> A: C'est combien le loyer ? | ¿Cuánto es el alquiler?
+> B: Trois cent mille par mois, plus les charges. | Trescientos mil por mes, más las expensas.
+> A: Mmm, c'est un peu cher. Il y a un garage ? | Mmm, es un poco caro. ¿Tiene cochera?
+> B: Non, mais on peut se garer dans la rue sans problème. | No, pero se puede estacionar en la calle sin problema.
+> A: Je peux le visiter demain après-midi ? | ¿Puedo verlo mañana a la tarde?
+> B: Oui, je vous attends à cinq heures. | Sí, la espero a las cinco.
+? ¿En qué barrio está el departamento? | Tres Cerritos | El centro | Grand Bourg | San Lorenzo
+? ¿Cuánto sale el alquiler? | 300 000 pesos más las expensas | 300 000 pesos con todo incluido | 30 000 pesos | 3 000 pesos
+? ¿Qué piensa Mariela? | Es un poco caro | Es barato | Es muy chico | Es perfecto
+? ¿Cuándo va a verlo? | Mañana a las 17 | Hoy a las 17 | Mañana a las 15 | El sábado a la mañana
+?v El departamento tiene cochera. | F
+?v Se puede estacionar en la calle. | V
+
+## a2-t6 | À la réception de l'hôtel | En la recepción del hotel | hôtel | A=réceptionniste, B=client
+> B: Bonsoir, j'ai une réservation au nom de Lefèvre. | Buenas noches, tengo una reserva a nombre de Lefèvre.
+> A: Voyons… Oui, une chambre double pour trois nuits. Vous me prêtez votre passeport ? | A ver... Sí, una habitación doble por tres noches. ¿Me presta su pasaporte?
+> B: Voici. Le petit-déjeuner est compris ? | Acá tiene. ¿El desayuno está incluido?
+> A: Oui, il est servi de sept à dix heures au premier étage. | Sí, se sirve de siete a diez en el primer piso.
+> B: Et le mot de passe du wifi ? | ¿Y la clave del wifi?
+> A: Il est écrit sur la carte de la clé. Votre chambre est la deux cent quatorze. | Está escrita en la tarjeta de la llave. Su habitación es la doscientos catorce.
+? ¿Cuántas noches se queda? | Tres | Dos | Una | Cuatro
+? ¿Qué documento le piden? | El pasaporte | El registro de conducir | Una tarjeta de crédito | Un pasaje de avión
+? ¿Dónde se sirve el desayuno? | En el primer piso | En la habitación | En la planta baja | En el restaurante de enfrente
+? ¿Qué número tiene la habitación? | 214 | 204 | 240 | 114
+?v El desayuno no está incluido. | F
+?v La clave del wifi está en la tarjeta de la llave. | V
+
+## b1-t1 | Un entretien d'embauche | Una entrevista de trabajo | travail | A=Laura, B=Javier
+> A: Bon, Javier, raconte-moi un peu ton expérience. | Bueno, Javier, contame un poco de tu experiencia.
+> B: J'ai travaillé trois ans comme réceptionniste dans un hôtel de Cafayate, et avant j'ai fait des saisons au Train des nuages. | Trabajé tres años como recepcionista en un hotel de Cafayate, y antes hice temporadas en el Tren a las Nubes.
+> A: Et pourquoi as-tu quitté l'hôtel ? | ¿Y por qué dejaste el hotel?
+> B: Parce que je me suis installé à Salta pour finir mes études de tourisme. Il ne me manque que le mémoire. | Porque me mudé a Salta para terminar la carrera de turismo. Me falta solo la tesis.
+> A: Le poste exige l'anglais. Quel niveau as-tu ? | El puesto requiere inglés. ¿Qué nivel tenés?
+> B: Assez bon. Je l'utilise tous les jours avec les touristes, même si j'ai un peu de mal à écrire. | Bastante bueno. Lo uso todos los días con los turistas, aunque me cuesta un poco escribir.
+> A: Parfait. Les horaires sont tournants, parfois de nuit. Ça te pose un problème ? | Perfecto. Los turnos son rotativos, a veces de noche. ¿Tenés algún problema con eso?
+> B: Aucun, au contraire : comme ça je peux étudier la journée. | Ninguno, al contrario: así puedo estudiar de día.
+? Où Javier a-t-il travaillé pendant trois ans ? | Dans un hôtel de Cafayate | Au Train des nuages | Dans une agence de Salta | Dans un restaurant
+? Pourquoi a-t-il quitté ce travail ? | Il a déménagé à Salta pour finir ses études | On l'a licencié | Il voulait gagner plus | Il n'aimait pas le tourisme
+? Qu'est-ce qui lui est un peu difficile en anglais ? | Écrire | Parler | Comprendre les touristes | Lire
+? Que pense-t-il des horaires de nuit ? | Ils lui conviennent car il peut étudier le jour | Il les refuse | Ils lui font peur | Il préfère travailler seulement le jour
+?v Il ne reste à Javier que son mémoire à terminer. | V
+?v Le poste ne demande pas d'anglais. | F
+
+## b1-t2 | Une réclamation au téléphone | Un reclamo por teléfono | service | A=opératrice, B=client
+> A: Fournisseur internet, Romina à l'appareil. En quoi puis-je vous aider ? | Empresa de internet, le habla Romina. ¿En qué puedo ayudarlo?
+> B: Bonjour, Romina. Depuis une semaine, internet fonctionne mal chez moi : ça coupe toutes les dix minutes. | Hola, Romina. Hace una semana que internet funciona mal en casa: se corta cada diez minutos.
+> A: Je suis vraiment désolée. Vous avez déjà essayé de redémarrer le modem ? | Lamento mucho la situación. ¿Ya probó reiniciar el módem?
+> B: Oui, mille fois. Et j'ai appelé deux fois la semaine dernière, mais personne n'est venu. | Sí, mil veces. Y llamé dos veces la semana pasada, pero nadie vino.
+> A: Je vois dans le système qu'il y a eu un problème dans votre secteur. Je vais vous envoyer un technicien. | Veo en el sistema que hubo un problema en su zona. Le voy a mandar un técnico.
+> B: Quand ? Parce que je travaille depuis chez moi et je ne peux pas continuer comme ça. | ¿Cuándo? Porque yo trabajo desde casa y así no puedo seguir.
+> A: Jeudi entre neuf heures et treize heures. En plus, nous allons déduire les jours sans service de la prochaine facture. | El jueves entre las nueve y las trece. Además, le vamos a descontar los días sin servicio de la próxima factura.
+? Quel est le problème du client ? | Internet se coupe souvent | Il n'a pas de téléphone | La facture est trop élevée | Son ordinateur est cassé
+? Que lui suggère d'abord l'opératrice ? | De redémarrer la box | De changer d'entreprise | D'acheter une autre box | D'attendre un mois
+? Pourquoi le client est-il si fâché ? | Il travaille chez lui et personne n'est venu | On l'a fait payer deux fois | L'opératrice a été grossière | Il a perdu des fichiers
+? Que lui offre l'entreprise en plus du technicien ? | De déduire les jours sans service | Une box neuve gratuite | Un mois gratuit | Un autre forfait
+?v Le technicien passera jeudi matin. | V
+?v Le client n'avait jamais appelé auparavant. | F
+
+## b1-t4 | Chez le médecin | En el médico | santé | A=docteure, B=patient
+> A: Voyons, qu'est-ce qui vous arrive ? | A ver, ¿qué le anda pasando?
+> B: Depuis que je suis arrivé à San Antonio de los Cobres, j'ai très mal à la tête et je n'arrive presque pas à dormir. | Desde que llegué a San Antonio de los Cobres me duele mucho la cabeza y casi no puedo dormir.
+> A: Quand êtes-vous arrivé ? | ¿Cuándo llegó?
+> B: Hier après-midi, directement depuis Salta. | Ayer a la tarde, directo desde Salta.
+> A: C'est le soroche, le mal de l'altitude. Ici, nous sommes à presque quatre mille mètres. Vous êtes monté très vite. | Es soroche, el mal de altura. Acá estamos a casi cuatro mil metros. Subió muy rápido.
+> A: Je vous recommande de vous reposer, de boire beaucoup et de manger léger. Une infusion de coca aide aussi. | Le recomiendo descansar, tomar mucho líquido y comer liviano. Un té de coca también ayuda.
+> A: Si demain c'est pareil ou si vous manquez d'air, il vaut mieux que vous redescendiez à une altitude plus basse. | Si mañana sigue igual o le falta el aire, conviene que baje a una altura menor.
+? Quels symptômes a le patient ? | Mal à la tête et insomnie | Fièvre et toux | Mal au ventre | Mal au dos
+? Pourquoi a-t-il le mal des montagnes ? | Il est monté trop vite en altitude | Il a trop mangé | Il a pris froid | Il a trop marché
+? Que lui recommande la docteure ? | Se reposer, boire et manger léger | Faire du sport | Prendre des antibiotiques | Monter plus haut
+? Que doit-il faire si ça ne va pas mieux ? | Descendre à une altitude plus basse | Revenir dans une semaine | Boire plus de thé | Dormir le jour
+?v San Antonio de los Cobres est à presque quatre mille mètres. | V
+?v Le patient est arrivé il y a une semaine. | F
+
+## b1-t6 | Dispute entre colocataires | Discusión entre compañeros de piso | conversation | A=Meli, B=Fede
+> A: Fede, il faut qu'on parle. Tu as encore laissé la vaisselle sale toute la nuit. | Fede, tenemos que hablar. Otra vez dejaste los platos sucios toda la noche.
+> B: Je sais, pardon. Je suis rentré mort de fatigue du travail et j'ai oublié. | Ya sé, perdón. Llegué muerto del trabajo y me olvidé.
+> A: Je te comprends, mais ce n'est pas la première fois. Et la semaine dernière tu n'as pas sorti les poubelles. | Te entiendo, pero no es la primera vez. Y la semana pasada no sacaste la basura.
+> B: Tu as raison. Et si on faisait un tableau avec les tâches de chacun ? | Tenés razón. ¿Y si armamos un cuadro con las tareas de cada uno?
+> A: Ça me va. Moi je préfère cuisiner, et toi tu peux t'occuper de la vaisselle. | Me parece bien. Yo prefiero cocinar, y vos podés encargarte de lavar.
+> B: D'accord. Et le samedi, on fait le ménage ensemble et après on se boit quelques matés. | Dale. Y los sábados limpiamos juntos y después nos tomamos unos mates.
+? Pourquoi Meli est-elle fâchée ? | Fede a encore laissé la vaisselle sale | Fede n'a pas payé le loyer | Fede fait du bruit la nuit | Fede a invité des amis
+? Qu'est-ce que Fede n'a pas fait non plus ? | Sortir la poubelle | Acheter à manger | Payer l'électricité | Nettoyer la salle de bains
+? Que propose Fede ? | Un tableau avec les tâches de chacun | D'embaucher quelqu'un | De déménager | De manger dehors
+? Que vont-ils faire le samedi ? | Nettoyer ensemble et boire du maté | Faire des achats | Aller danser | Rendre visite à leurs familles
+?v Meli préfère cuisiner. | V
+?v Fede se fâche et refuse les critiques. | F
+
+## b2-t1 | Débat radio : interdire les voitures dans le centre ? | Debate radial: ¿prohibir los autos en el centro? | débat | A=Gabriela, B=Martín
+> A: Le centre historique est saturé. Nous proposons qu'à partir de l'an prochain, seuls puissent circuler les transports publics, les vélos et les riverains. | El centro histórico está colapsado. Proponemos que, a partir del año que viene, solo puedan circular el transporte público, las bicicletas y los vecinos.
+> B: Je comprends l'intention, mais si les gens ne peuvent pas venir en voiture, ils vont arrêter de venir faire leurs courses. Beaucoup de commerces sont déjà en difficulté. | Entiendo la intención, pero si la gente no puede llegar en auto, va a dejar de venir a comprar. Muchos negocios ya están en una situación difícil.
+> A: Les expériences d'autres villes montrent le contraire : quand les rues deviennent piétonnes, le nombre de personnes qui marchent et achètent augmente. | Las experiencias de otras ciudades muestran lo contrario: cuando las calles se vuelven peatonales, aumenta la cantidad de gente que camina y compra.
+> B: C'est possible, mais ces villes ont des transports publics efficaces. Ici, les bus mettent énormément de temps. | Puede ser, pero esas ciudades tienen un transporte público eficiente. Acá los colectivos tardan muchísimo.
+> A: C'est pour cela que le projet prévoit plus de fréquences et des parkings en bordure du centre. | Por eso el proyecto incluye más frecuencias y estacionamientos en los bordes del centro.
+> B: Si cela est fait avant l'interdiction, on peut en discuter. Ce que nous ne voulons pas, c'est qu'on interdise d'abord et qu'ensuite, s'il y a de l'argent, on améliore les transports. | Si eso se cumple antes de la prohibición, lo podemos discutir. Lo que no queremos es que primero prohíban y después, si hay plata, mejoren el transporte.
+? Que propose la conseillère municipale ? | Que seuls circulent les transports publics, les vélos et les riverains | D'interdire les bus | De construire plus de parkings dans le centre | De fermer les magasins
+? Que craint le commerçant ? | Que les gens ne viennent plus acheter | Que les loyers augmentent | Qu'il y ait plus de bruit | Qu'il vienne plus de touristes
+? Quel argument utilise la conseillère ? | Les rues piétonnes attirent plus de passants et d'acheteurs | Les voitures coûtent cher | Les commerçants sont d'accord | Le centre est laid
+? À quelle condition le commerçant accepterait-il de discuter ? | Qu'on améliore les transports avant d'interdire | Qu'on lui verse une compensation | Que ce soit seulement le dimanche | Aucune
+?v Le commerçant trouve les bus de Salta efficaces. | F
+?v Le projet prévoit des parkings autour du centre. | V
+
+## b2-t4 | Entretien avec un luthier | Entrevista a un luthier | entretien | A=journaliste, B=Hugo
+> A: Hugo, comment avez-vous commencé à fabriquer des charangos ? | Hugo, ¿cómo empezó a fabricar charangos?
+> B: Par nécessité. Je jouais dans un groupe et je ne pouvais pas me payer un bon instrument, alors je me suis mis à en monter un avec un oncle menuisier. | Por necesidad. Yo tocaba en un grupo y no podía pagar un buen instrumento, así que me puse a armar uno con un tío carpintero.
+> A: Traditionnellement, la caisse se faisait avec une carapace de tatou, n'est-ce pas ? | Tradicionalmente la caja se hacía con caparazón de quirquincho, ¿no?
+> B: C'est exact, mais aujourd'hui c'est interdit et en plus ça n'a pas de sens : avec du bois on obtient un son égal ou meilleur, sans faire de mal à aucun animal. | Así es, pero hoy está prohibido y además no tiene sentido: con madera se logra un sonido igual o mejor, sin dañar a ningún animal.
+> A: Combien de temps mettez-vous à en faire un ? | ¿Cuánto tarda en hacer uno?
+> B: Entre deux et trois semaines, selon le bois. Le plus délicat, c'est le séchage ; si on se dépêche, l'instrument se fend avec les changements de température. | Entre dos y tres semanas, según la madera. Lo más delicado es el secado; si uno se apura, el instrumento se raja con los cambios de temperatura.
+> A: Qui sont vos clients ? | ¿Quiénes son sus clientes?
+> B: Des musiciens de tout le pays, mais de plus en plus d'étrangers qui découvrent le folklore andin sur internet. | Músicos de todo el país, pero cada vez más extranjeros que descubren el folclore andino por internet.
+? Pourquoi Hugo a-t-il commencé à fabriquer des charangos ? | Il ne pouvait pas se payer un bon instrument | Son père était luthier | Il a étudié la musique à l'université | Un touriste lui a passé commande
+? En quoi faisait-on autrefois la caisse ? | En carapace de tatou | En métal | En cuir de vache | En calebasse
+? Quelle est l'étape la plus délicate ? | Le séchage du bois | Le choix des cordes | La peinture | La vente
+? Qui sont de plus en plus ses clients ? | Des étrangers qui découvrent le folklore sur internet | Des écoles publiques | Des collectionneurs d'antiquités | Des touristes à l'aéroport
+?v Aujourd'hui, il est permis d'utiliser la carapace de tatou. | F
+?v Fabriquer un charango lui prend deux à trois semaines. | V
+
+## b2-t6 | Consultation chez un avocat | Consulta a un abogado | consultation | A=Silvia, B=avocat
+> A: Maître, mon propriétaire veut me mettre dehors avant la fin du bail. Il peut le faire ? | Doctor, mi casero quiere echarme del departamento antes de que termine el contrato. ¿Puede hacerlo?
+> B: En principe, non. Si vous payez à temps et respectez le contrat, il doit respecter la durée convenue. | En principio, no. Si usted paga en término y cumple con el contrato, él tiene que respetar el plazo acordado.
+> A: Il dit qu'il a besoin de l'appartement pour sa fille. | Dice que necesita el departamento para su hija.
+> B: Ça ne lui donne pas le droit de rompre le contrat, sauf s'il y avait une clause spécifique. Vous avez apporté une copie ? | Eso no le da derecho a romper el contrato, salvo que hubiera una cláusula específica. ¿Trajo una copia?
+> A: Oui, je l'ai ici. | Sí, acá la tengo.
+> B: Voyons… Non, il n'y a aucune clause de ce type. Je vous suggère de ne rien signer sans me consulter et de lui répondre par écrit, pour qu'il en reste une trace. | A ver... No, no hay ninguna cláusula de ese tipo. Le sugiero que no firme nada sin consultarme y que le responda por escrito, así queda constancia.
+? Que veut faire le propriétaire ? | Faire partir Silvia avant la fin du bail | Augmenter le loyer | Vendre l'appartement à Silvia | Renouveler le bail
+? Quelle raison donne-t-il ? | Il a besoin de l'appartement pour sa fille | Silvia ne paie pas | Il va faire des travaux | Il veut le vendre
+? Qu'a trouvé l'avocat dans le contrat ? | Aucune clause qui permette de le rompre | Une clause en faveur du propriétaire | Une erreur de date | Une amende
+? Que lui conseille-t-il ? | De ne rien signer et de répondre par écrit | De partir au plus vite | De ne plus payer | De parler avec la fille
+?v Selon l'avocat, si Silvia respecte le contrat, le propriétaire doit respecter la durée. | V
+?v Silvia a oublié d'apporter le contrat. | F
+
+## b2-t7 | Conférence locale : revenir au village | Charla TED local: volver al pueblo | conférence | B=Matías
+> B: J'ai quitté mon village, dans les vallées Calchaquíes, à dix-huit ans, convaincu que l'avenir était en ville. | Me fui de mi pueblo, en los Valles Calchaquíes, a los dieciocho años, convencido de que el futuro estaba en la ciudad.
+> B: J'ai étudié l'ingénierie, j'ai travaillé à Buenos Aires et pendant des années je ne suis revenu que pour les fêtes. | Estudié ingeniería, trabajé en Buenos Aires y durante años volví solo para las fiestas.
+> B: Un jour, je me suis rendu compte que mon village se vidait de ses jeunes et que personne n'allait changer ça à notre place. | Un día me di cuenta de que mi pueblo se estaba quedando sin jóvenes y de que nadie iba a cambiar eso por nosotros.
+> B: Je suis revenu avec une idée simple : installer des panneaux solaires dans les maisons qui n'avaient pas encore d'électricité. | Volví con una idea sencilla: instalar paneles solares en las casas que todavía no tenían luz.
+> B: Au début, les gens se méfiaient ; ensuite, les habitants eux-mêmes ont appris à les installer et aujourd'hui nous formons une coopérative de quinze membres. | Al principio la gente desconfiaba; después, los mismos vecinos aprendieron a instalarlos y hoy formamos una cooperativa con quince socios.
+> B: Je ne dis pas que tout le monde doit revenir. Je dis que partir ne devrait pas être la seule option. | No digo que todos tengan que volver. Digo que irse no debería ser la única opción.
+? Pourquoi Matías a-t-il quitté son village ? | Il croyait que l'avenir était en ville | Sa famille a déménagé | Il n'y avait pas d'école | Pour un travail au Chili
+? Qu'est-ce qui l'a fait revenir ? | Voir que le village se vidait de ses jeunes | Il a perdu son travail | Il est tombé malade | Il s'est marié
+? Quel a été son projet ? | Installer des panneaux solaires dans des maisons sans électricité | Ouvrir un hôtel | Construire une école | Planter des vignes
+? Quelle idée défend-il à la fin ? | Que partir ne devrait pas être la seule option | Que tous doivent revenir au village | Que la ville est mieux | Que les jeunes ne doivent pas étudier
+?v Au début, les habitants ont tout de suite cru au projet. | F
+?v Aujourd'hui, la coopérative compte quinze membres. | V
+
+## c1-t1 | Table ronde : l'avenir du folklore | Mesa redonda: el futuro del folclore | débat | A=Carolina, B=Ernesto
+> A: Pour moi, il est essentiel que le folklore se renouvelle. Si on continue de jouer les zambas exactement comme il y a cinquante ans, les jeunes ne vont pas s'en approcher. | A mí me parece fundamental que el folclore se renueve. Si seguimos tocando las zambas exactamente igual que hace cincuenta años, los jóvenes no se van a acercar.
+> B: Je suis d'accord en partie, mais il faut distinguer renouveler et diluer. Il y a des fusions qui enrichissent et d'autres qui n'utilisent le folklore que comme décor. | Coincido en parte, pero hay que distinguir entre renovar y diluir. Hay fusiones que enriquecen y otras que solo usan el folclore como decorado.
+> A: Et qui décide de ça ? Ça m'inquiète que les puristes deviennent les gardiens d'un musée. | ¿Y quién decide eso? Me preocupa que los puristas se conviertan en guardianes de un museo.
+> B: Personne ne le décide par décret, bien sûr. C'est le temps qui décide : ce qui a de la substance reste et ce qui est une mode passe. | Nadie lo decide por decreto, por supuesto. Lo decide el tiempo: lo que tiene sustancia queda y lo que es moda pasa.
+> A: C'est possible, mais en attendant il y a des artistes qui n'arrivent pas à jouer dans les festivals parce qu'ils ne sonnent pas « assez traditionnels ». | Puede ser, pero mientras tanto hay artistas que no consiguen tocar en los festivales porque no suenan «lo suficientemente tradicionales».
+> B: C'est un vrai problème, et là je crois que les organisateurs ont une responsabilité : ouvrir des espaces sans fermer les autres. | Ese es un problema real, y ahí sí creo que los organizadores tienen una responsabilidad: abrir espacios sin cerrar los otros.
+? Que craint Carolina si le folklore ne se renouvelle pas ? | Que les jeunes s'en éloignent | Que les festivals disparaissent | Que les musiciens gagnent moins | Que les paroles se perdent
+? Quelle distinction propose Ernesto ? | Entre renouveler et diluer | Entre musique urbaine et rurale | Entre zamba et chacarera | Entre artistes jeunes et vieux
+? Selon Ernesto, qui décide des mélanges qui valent la peine ? | Le temps | Les organisateurs | Les critiques | Le public des festivals
+? Sur quoi finissent-ils par s'accorder ? | Les organisateurs doivent ouvrir des espaces sans en fermer d'autres | Il faut interdire les mélanges | Le folklore n'intéresse plus personne | Les puristes ont raison
+?v Ernesto rejette totalement les mélanges. | F
+?v Carolina regrette que certains artistes ne puissent pas jouer dans les festivals. | V
+
+## c1-t3 | Appel à une assurance | Llamada a una aseguradora | service | A=agente, B=Andrés
+> B: Bonjour. J'appelle parce qu'hier soir on a percuté ma voiture garée et l'autre conducteur a pris la fuite. | Buenas tardes. Llamo porque anoche me chocaron el auto estacionado y el otro conductor se dio a la fuga.
+> A: Je suis désolée de ce qui s'est passé. Vous avez porté plainte à la police ? | Lamento lo ocurrido. ¿Hizo la denuncia policial?
+> B: Oui, ce matin. Un voisin a tout vu et a noté une partie de la plaque. | Sí, esta mañana. Un vecino vio todo y anotó parte de la patente.
+> A: Très bien, ça peut aider. Selon votre contrat, vous avez une couverture tous risques avec une franchise de deux cent mille pesos. | Muy bien, eso puede ayudar. Según su póliza, tiene cobertura contra todo riesgo con una franquicia de doscientos mil pesos.
+> B: Donc si la réparation coûte moins que ça, c'est moi qui paie ? | ¿O sea que si el arreglo cuesta menos que eso, lo pago yo?
+> A: Exactement. Mais si on identifie le responsable, nous pouvons réclamer à son assurance et vous récupéreriez aussi la franchise. | Exactamente. Pero si se identifica al responsable, podemos reclamarle a su aseguradora y usted recuperaría también la franquicia.
+> A: Je vais vous envoyer un formulaire par e-mail ; j'ai besoin que vous le remplissiez et que vous joigniez des photos des dégâts et la copie de la plainte. | Le voy a enviar por correo un formulario; necesito que lo complete y adjunte fotos de los daños y la copia de la denuncia.
+? Qu'est-il arrivé à la voiture d'Andrés ? | On l'a heurtée à l'arrêt et le conducteur a fui | On la lui a volée | Le moteur a cassé | Il a eu un accident sur la route
+? Qu'a apporté le voisin ? | Il a tout vu et noté une partie de la plaque | Il a payé la réparation | Il a appelé l'assurance | Il a pris le conducteur en photo
+? Que signifie la franchise dans ce cas ? | Si la réparation coûte moins, c'est Andrés qui paie | L'assurance paie le double | Andrés n'est pas couvert | C'est une réduction
+? Quand Andrés récupérerait-il la franchise ? | Si le responsable est identifié | Jamais | S'il paie une amende | À la fin de l'année
+?v Andrés n'a pas encore porté plainte. | F
+?v Il doit envoyer des photos des dégâts. | V
+
+## c1-t5 | Entretien : une médecin de campagne | Entrevista: una médica rural | entretien | A=journaliste, B=docteure Quispe
+> A: Docteure, vous tenez un poste de santé sur la puna depuis quinze ans. Qu'est-ce qui est le plus difficile ? | Doctora, usted atiende un puesto sanitario en la puna desde hace quince años. ¿Qué es lo más difícil?
+> B: Les distances. Il y a des familles qui vivent à six heures de cheval du poste, et en hiver les chemins deviennent impraticables. | Las distancias. Hay familias que viven a seis horas a caballo del puesto, y en invierno los caminos se vuelven intransitables.
+> A: Comment vous organisez-vous, alors ? | ¿Cómo se organizan entonces?
+> B: Nous travaillons avec des agents de santé, des gens des communautés elles-mêmes qui font le tour des maisons, surveillent les enfants et nous préviennent s'il y a une urgence. | Trabajamos con agentes sanitarios, gente de las propias comunidades que recorre las casas, controla a los chicos y nos avisa si hay alguna urgencia.
+> B: Sans eux, sincèrement, le système ne fonctionnerait pas. | Sin ellos, sinceramente, el sistema no funcionaría.
+> A: Et la médecine traditionnelle ? Est-ce qu'elle entre en conflit avec votre travail ? | ¿Y la medicina tradicional? ¿Choca con su trabajo?
+> B: Au début, j'ai pensé que oui. Avec les années, j'ai appris que si on respecte les savoirs des gens, eux aussi font davantage confiance à ce qu'on propose. Il ne s'agit pas de rivaliser, mais de se compléter. | Al principio pensé que sí. Con los años aprendí que, si uno respeta los saberes de la gente, ellos también confían más en lo que uno propone. No se trata de competir, sino de complementarse.
+? Quelle est la plus grande difficulté, selon la docteure ? | Les distances | Le manque de médicaments | La langue | Le froid dans le dispensaire
+? Qui sont les agents de santé ? | Des gens des communautés qui vont de maison en maison | Des médecins de la ville | Des infirmiers étrangers | Des policiers
+? Qu'a-t-elle appris sur la médecine traditionnelle ? | Que la respecter crée plus de confiance | Qu'il faut l'interdire | Qu'elle est plus efficace que la sienne | Qu'elle n'existe pas sur la puna
+? Que veut dire « il ne s'agit pas de rivaliser, mais de se compléter » ? | Les deux médecines peuvent s'aider | Une médecine doit l'emporter | Il faut n'en choisir qu'une | Les médecins ne doivent pas travailler ensemble
+?v La docteure travaille sur la puna depuis cinq ans. | F
+?v Sans les agents de santé, le système ne marcherait pas. | V
+
+## c1-t7 | Conte oral : le lutin de la sieste | Cuento oral: el duende de la siesta | récit | A=grand-mère
+> A: Quand j'étais petite, dans la ferme de mes parents, à l'heure de la sieste, personne ne pouvait sortir dans la cour. | Cuando yo era chica, en la finca de mis padres, a la hora de la siesta nadie podía salir al patio.
+> A: Ma mère disait que le Lutin rôdait, un petit homme avec un énorme chapeau qui emportait les enfants désobéissants. | Mi madre decía que andaba el Duende, un hombrecito con un sombrero enorme que se llevaba a los chicos desobedientes.
+> A: Un après-midi, mon frère Julio, qui était très effronté, s'échappa pour aller chercher des figues au fond du terrain. | Una tarde, mi hermano Julio, que era muy atrevido, se escapó para ir a buscar higos al fondo del terreno.
+> A: Il revint peu après, pâle, sans les figues et incapable de parler. | Volvió al rato, pálido, sin los higos y sin poder hablar.
+> A: Nous n'avons jamais su ce qu'il avait vu. Lui, une fois adulte, disait que ça avait été une ombre, rien de plus, mais il n'est jamais ressorti à l'heure de la sieste. | Nunca supimos qué vio. Él, ya de grande, decía que había sido una sombra, nada más, pero nunca volvió a salir a la hora de la siesta.
+> A: Je crois que le Lutin était une invention des mères pour pouvoir dormir tranquilles un moment. Mais, au cas où, à cette heure-là, moi non plus je ne sors pas. | Yo creo que el Duende era el invento de las madres para poder dormir tranquilas un rato. Pero, por las dudas, a esa hora yo tampoco salgo.
+? Qui était le Lutin, d'après la mère ? | Un petit homme qui emportait les enfants désobéissants | Un chien de la ferme | Un voisin | Un grand oiseau
+? Pourquoi Julio est-il sorti dans la cour ? | Pour chercher des figues | Pour jouer au ballon | Pour voir le Lutin | Pour chercher sa mère
+? Comment Julio est-il revenu ? | Pâle et incapable de parler | Content et avec des figues | Blessé | En courant et en riant
+? Que pense la grand-mère du Lutin ? | Que c'était une invention des mères pour dormir tranquilles | Qu'il existe vraiment | Que c'était Julio déguisé | Elle n'a pas d'avis
+?v Devenu grand, Julio a dit qu'il avait bien vu le Lutin. | F
+?v Par précaution, la grand-mère ne sort pas non plus à l'heure de la sieste. | V

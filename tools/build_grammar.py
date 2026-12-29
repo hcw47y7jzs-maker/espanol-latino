@@ -52,6 +52,7 @@ def full_sentence(q: str, answer: str) -> str:
     s = s.replace("___", answer, 1)
     if FR:  # l'espace devant ? ! : ; se garde ; les apostrophes collent
         s = elide(re.sub(r"\s+([,.])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()).replace("' ", "'")
+        s = re.sub(r"\s*\([^)]*\)$", "", s)  # indice entre paréntesis al final
     else:
         s = re.sub(r"\s+([,.?!])", r"\1", re.sub(r"\s{2,}", " ", s)).strip()
     return s[0].upper() + s[1:] if s and s[0].islower() and q.startswith("___") else s

@@ -6,7 +6,7 @@ import { checkTranslation, wordDiff, countWords } from "./engine.js";
 import { correctTranslation, correctWriting } from "./correct.js";
 
 const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
-const LABEL = { es: "espagnol", fr: "español" };
+const LABEL = { es: "francés", fr: "español" };
 
 function lessonBox(C, E, lecon, pointId) {
   const g = pointId && E.grammar[pointId];
@@ -99,7 +99,7 @@ export function renderTranslate(item, { C, E, onResult, test = false }) {
   fill(
     wrap,
     item.context ? h("div", { class: "tr-context" }, item.context) : null,
-    h("p", { class: "item-context" }, `Traducí al ${LABEL[item.to]} :`),
+    h("p", { class: "item-context" }, `Traducí al ${LABEL[item.to]}:`),
     h("p", { class: item.from === "es" ? "phrase" : "phrase fr-prompt", lang: item.from }, item.source, item.from === "es" ? h("button", { class: "icon-btn small", type: "button", "aria-label": "Escuchar", onclick: () => C.audio.speak(item.source) }, icon("speaker")) : null),
     area,
     h("div", { class: "actions" }, btn),
@@ -123,7 +123,7 @@ export function renderWriting(task, { C, E, onResult, draft = "", onDraft = () =
   const btn = h("button", { class: "btn", type: "button" }, C.ai.hasKey() ? "Pedir la corrección" : "Terminar");
   const upd = () => {
     const n = countWords(area.value);
-    counter.textContent = `${n} palabra${n > 1 ? "s" : ""} (se piden: ${task.min} à ${task.max})`;
+    counter.textContent = `${n} palabra${n > 1 ? "s" : ""} (se piden: ${task.min} a ${task.max})`;
     counter.className = `word-count ${n < task.min ? "under" : n > task.max * 1.25 ? "over" : "good"}`;
     onDraft(area.value);
   };
@@ -154,7 +154,7 @@ export function renderWriting(task, { C, E, onResult, draft = "", onDraft = () =
 
   fill(
     wrap,
-    h("div", { class: "write-task" }, h("p", { class: "write-prompt" }, task.prompt), task.defi ? h("p", { class: "write-defi" }, h("b", {}, "Desafío: "), task.defi) : null, h("p", { class: "small muted" }, `Nivel ${task.lvl}, ${task.min} à ${task.max} palabras.`)),
+    h("div", { class: "write-task" }, h("p", { class: "write-prompt" }, task.prompt), task.defi ? h("p", { class: "write-defi" }, h("b", {}, "Desafío: "), task.defi) : null, h("p", { class: "small muted" }, `Nivel ${task.lvl}, ${task.min} a ${task.max} palabras.`)),
     area,
     counter,
     h("div", { class: "actions" }, btn),

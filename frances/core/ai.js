@@ -33,7 +33,7 @@ async function call(path, init = {}, key = getKey()) {
   if (r.status === 401) throw new AIError("Groq rechazó la clave. Revisala en Ajustes.", "auth");
   if (r.status === 429) {
     const s = Number(r.headers.get("retry-after")) || 20;
-    throw new AIError(`Llegaste al límite gratis por ahora: probá de nuevo en ${s} secondes.`, "rate");
+    throw new AIError(`Llegaste al límite gratis por ahora: probá de nuevo en ${s} segundos.`, "rate");
   }
   if (!r.ok) {
     let msg = "";

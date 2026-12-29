@@ -1,0 +1,46 @@
+# lección | título | ejemplo con [letras] | traducción | nota
+alfabeto | Beau, chaud: una o | b[eau], ch[aud] | lindo, caliente | Eau y au suenan « o ».
+alfabeto | Oi suena ua | m[oi], tr[oi]s | yo, tres | Siempre.
+alfabeto | Ch es la « sh » | [ch]at, diman[ch]e | gato, domingo | Nunca como en « chico ».
+u-ou | Decí i, redondeá los labios | t[u], r[ue] | vos, calle | La lengua no se mueve.
+u-ou | Ou es nuestra u | v[ous], r[ou]ge | usted, rojo | Esa ya la sabés decir.
+u-ou | Encima o debajo | dess[us], dess[ous] | encima, debajo | Una letra cambia todo.
+finales | La última consonante calla | peti[t], tro[p], gran[d] | chico, demasiado, grande | Casi siempre.
+finales | La e la despierta | peti[te], gran[de], ver[te] | chica, grande, verde | Así se oye el femenino.
+finales | Ils parlent suena parl | ils parl[ent] | ellos hablan | El -ent del verbo no se dice.
+e-muda | É cerrada, è abierta | [é]t[é], m[è]re | verano, madre | El acento te dice cuál es.
+e-muda | Le no es les | l[e] chat, l[es] chats | el gato, los gatos | En le, labios redondos; en les, sonrisa.
+e-muda | La e se cae | sam[e]di, p[e]tit | sábado, chico | Suena « samdi, pti ».
+nasales | An, on, in: una sola vocal | enf[an]t, b[on], v[in] | chico, bueno, vino | La n no se pronuncia.
+nasales | Tres palabras distintas | v[in], v[ent], v[ont] | vino, viento, van | Sonreí, abrí, redondeá.
+nasales | Con dos n, no es nasal | b[on], bo[nne] | bueno, buena | Ahí sí se dice la n.
+r | La punta de la lengua no se mueve | [r]ue, Pa[r]is | calle, París | Se hace atrás, como una jota suave con voz.
+r | Después de t, p, c, casi jota | t[r]ois, p[r]endre | tres, tomar | Ahí es más fácil empezar.
+r | R y rr suenan igual | a[rr]iver, Pa[r]is | llegar, París | Nada de « pero » y « perro ».
+eu | Boca de o, voz de e | d[eu]x, p[eu], bl[eu] | dos, poco, azul | Un sonido que no existe en español.
+eu | Más abierto con una consonante | h[eu]re, s[œu]r, p[eu]r | hora, hermana, miedo | Heure, neuf, jeune.
+eu | Un œuf, des œufs | un œu[f], des œ[ufs] | un huevo, huevos | En plural la f se calla.
+s-z | Una s entre vocales vibra | poi[s]on, mai[s]on, ro[s]e | veneno, casa, rosa | Zzz, como una abeja.
+s-z | Dos s, no vibra | poi[ss]on, de[ss]ert | pescado, postre | Como nuestra s.
+s-z | Son o tienen | ils [s]ont, il[s] ont | son, tienen | Con z es tener.
+j-ch | Ch: sh | [ch]at, [ch]ercher | gato, buscar | Como « sho » de Buenos Aires.
+j-ch | J: lo mismo, con voz | [j]our, rou[g]e | día, rojo | Tiene que vibrar la garganta.
+j-ch | Mejilla o repollo | [j]oue, [ch]ou | mejilla, repollo | Solo cambia la voz.
+v-b | Dientes sobre el labio | [v]in, [v]oir, a[v]oir | vino, ver, tener | Tiene que hacer cosquillas.
+v-b | Labios cerrados | [b]ain, [b]oire, ha[b]iter | baño, beber, vivir | Fuerte también entre vocales.
+v-b | Ver o tomar | [v]oir, [b]oire | ver, tomar | Je vais voir, je vais boire.
+liaison | La s despierta y suena z | le[s] amis, vou[s] avez | los amigos, usted tiene | Delante de una vocal.
+liaison | Un, on, en: una n | u[n] ami, o[n] a | un amigo, tenemos | Se pega a la palabra siguiente.
+liaison | Después de et, nunca | un homme et une femme | un hombre y una mujer | La t de et no se dice jamás.
+semivocales | Fille: fiy | f[ille], fam[ille] | hija, familia | Pero ville, mille y tranquille llevan l.
+semivocales | Travail, soleil | trav[ail], sol[eil] | trabajo, sol | Terminan como « hay » y « ley ».
+semivocales | Lui no es Louis | l[ui], L[oui]s | él, Luis | U francesa o u española.
+entonacion | La fuerza va al final | Je travaille de[main]. | Trabajo mañana. | Solo la última sílaba del grupo.
+entonacion | La voz sube si no terminaste | Quand il pleut, je reste ici. | Cuando llueve me quedo acá. | Sube en pleut, baja en ici.
+entonacion | Sí o no: sube | Tu viens [?] | ¿Venís? | Con où o quand, baja.
+oral | Je suis se vuelve chuis | [Chuis] fatigué. | Estoy cansado. | La e se cae y la j pierde la voz.
+oral | T'as, t'es | [T'as] faim ? [T'es] où ? | ¿Tenés hambre? ¿Dónde estás? | La u de tu desaparece.
+oral | Il y a: ya | [Y a] plus de pain. | No hay más pan. | Nadie dice il.
+trabalenguas | S y ch mezcladas | Les [ch]au[ss]ettes de l'ar[ch]idu[ch]e[ss]e | las medias de la archiduquesa | El más famoso de Francia.
+trabalenguas | La r después de t | [Tr]ois tortues [tr]ottaient | tres tortugas trotaban | Todo con la garganta.
+trabalenguas | Primero lento | Un cha[ss]eur sa[ch]ant cha[ss]er | un cazador que sabe cazar | Claro primero, rápido después.

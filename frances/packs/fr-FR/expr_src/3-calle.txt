@@ -1,0 +1,147 @@
+# nivel | registro | francés | español | ejemplo | traducción | nota
+
+## muletillas | Las palabritas de la charla | Lo que dicen los franceses cada tres frases.
+A2 | ar | Ben | Y… / Eh… / Bueno… | [Ben] oui, évidemment. | Y sí, obvio. | Suena nasal, como *bain*. Es el « y » con el que arrancamos nosotros.
+A2 | ar | Du coup | Entonces / Así que | Il pleut, [du coup] on reste ici. | Llueve, así que nos quedamos acá. | La muletilla número uno de Francia.
+A2 | ar | Bah oui | Y sí / Obvio | — Tu connais Paris ? — [Bah oui] ! | — ¿Conocés París? — ¡Obvio! |
+A2 | ar | Voilà | Eso / Listo / Acá está | [Voilà], c'est tout. | Eso, nada más. |
+A2 | ar | Tu sais | Viste / Sabés | [Tu sais], c'est pas facile tous les jours. | Viste, no es fácil todos los días. | Es nuestro « viste ».
+A2 | ar | Bon | Bueno | [Bon], on y va ? | Bueno, ¿vamos? |
+A2 | ar | Allez ! | ¡Dale! / ¡Vamos! | [Allez], encore un effort ! | ¡Dale, un esfuerzo más! |
+A2 | ar | Hein ? | ¿Eh? / ¿No? | C'est beau, [hein] ? | Es lindo, ¿no? |
+A2 | ar | Quand même | Igual / De todos modos | Il fait froid, mais je sors [quand même]. | Hace frío, pero salgo igual. |
+B1 | ar | En gros | Más o menos / A grandes rasgos | [En gros], il a dit non. | A grandes rasgos, dijo que no. |
+B1 | ar | Genre | Tipo / Onda | Il y avait [genre] vingt personnes. | Había tipo veinte personas. | Exactamente nuestro « tipo ».
+B1 | ar | Enfin bref | En fin / Bueno, en resumen | [Enfin bref], on a tout perdu. | En fin, perdimos todo. |
+B1 | ar | Franchement | La verdad / Sinceramente | [Franchement], c'était nul. | La verdad, fue malísimo. |
+B1 | ar | Carrément | Directamente / Posta / Totalmente | — C'était bien ? — [Carrément] ! | — ¿Estuvo bueno? — ¡Totalmente! |
+B1 | ar | Tiens | Mirá vos / Tomá | [Tiens], voilà ton frère ! | Mirá vos, ¡ahí está tu hermano! | También « tomá »: *Tiens, c'est pour toi.*
+B1 | ar | Oh là là | Uy / Ay, ay, ay | [Oh là là], quelle chaleur ! | ¡Uy, qué calor! | Sí, de verdad lo dicen.
+B1 | ar | Bof | Más o menos / Ni fu ni fa | — Le film était bien ? — [Bof]. | — ¿Estuvo buena la película? — Ni fu ni fa. | Con los hombros para arriba.
+B2 | ar | Quoi | Digamos / Eso | Il est sympa, normal [quoi]. | Es copado, normal, digamos. | Al final de la frase, no pregunta nada.
+
+## amigos | Entre amigos | El francés de los mensajes y de los bares.
+A2 | ar | Ça marche | Dale / Listo / Hecho | — Huit heures ? — [Ça marche] ! | — ¿A las ocho? — ¡Dale! | Nuestro « dale ».
+A2 | ar | On y va | Vamos / Dale, vamos | Tout le monde est prêt ? [On y va] ! | ¿Están todos listos? ¡Vamos! |
+A2 | noa | Un truc | Una cosa / Un coso | J'ai [un truc] à te dire. | Tengo una cosa para decirte. |
+A2 | noa | Un pote | Un amigo / Un compinche | C'est [un pote] du lycée. | Es un amigo del secundario. |
+A2 | noa | Sympa | Copado / Simpático / Buena onda | Ton frère est super [sympa]. | Tu hermano es recopado. |
+A2 | noa | Trop bien ! | ¡Buenísimo! / ¡Qué bueno! | Un concert gratuit ? [Trop bien] ! | ¿Un recital gratis? ¡Buenísimo! |
+A2 | noa | Un resto | Un restaurante | On se fait [un resto] samedi ? | ¿Vamos a comer afuera el sábado? |
+B1 | noa | Le boulot | El laburo | Je sors du [boulot] à six heures. | Salgo del laburo a las seis. |
+B1 | noa | Bosser | Laburar | Je [bosse] demain matin. | Laburo mañana a la mañana. |
+B1 | noa | Un mec | Un tipo / Un flaco / Un chabón | C'est qui, [ce mec] ? | ¿Quién es ese tipo? |
+B1 | noa | Une nana / Une meuf | Una mina / Una chica | C'est [une nana] géniale. | Es una mina genial. | *Meuf* es más joven; no gusta a todos.
+B1 | noa | Le fric / Le pognon | La guita / La plata | Il n'a plus de [fric]. | No tiene más guita. |
+B1 | noa | La bouffe | La comida / El morfi | [La bouffe] est bonne ici. | El morfi es rico acá. |
+B1 | noa | Kiffer | Encantarle a uno / Copar | Je [kiffe] cette chanson. | Me recopa esta canción. | Viene del árabe.
+B1 | noa | Avoir la flemme | Tener fiaca / Dar fiaca | J'[ai la flemme] de cuisiner. | Me da fiaca cocinar. | La fiaca tal cual.
+B1 | noa | Avoir la dalle | Tener hambre / Morirse de hambre / Tener lija | On mange ? J'[ai la dalle]. | ¿Comemos? Me muero de hambre. |
+B1 | noa | Faire la tête / Faire la gueule | Estar con cara de traste / Estar enojado | Pourquoi tu [fais la tête] ? | ¿Por qué tenés esa cara? |
+B1 | noa | C'est chiant | Es un embole / Es un plomo | Ce film, [c'est chiant]. | Esta película es un embole. | Un poco grosero: solo entre amigos.
+B1 | noa | Laisse tomber | Dejá / Olvidate | Il ne répondra pas, [laisse tomber]. | No va a contestar, olvidate. |
+B1 | noa | T'inquiète | Tranqui / No te preocupes | [T'inquiète], je m'en occupe. | Tranqui, yo me ocupo. |
+B1 | noa | Prendre un verre / Boire un verre | Tomar algo | On va [boire un verre] ce soir ? | ¿Vamos a tomar algo esta noche? |
+B2 | noa | Un truc de ouf | Una locura / Una cosa de locos | Ce concert, c'était [un truc de ouf]. | Ese recital fue una locura. | *Ouf* es *fou* al revés.
+B2 | noa | Relou | Pesado / Denso | Arrête, t'es [relou]. | Basta, sos pesado. | *Lourd* al revés.
+B2 | noa | Chelou | Raro / Sospechoso | Il est [chelou], ce mec. | Es raro, ese tipo. | *Louche* al revés.
+B2 | noa | Une galère | Un garrón / Un bardo / Un quilombo | Trouver un appart à Paris, quelle [galère] ! | Encontrar un depto en París, ¡qué garrón! |
+B2 | noa | Se planter | Pifiarla / Equivocarse / Mandarse una macana | Je me suis [planté] de rue. | Le pifié de calle. |
+
+## reacciones | Reaccionar | Sorpresa, admiración, fastidio.
+A2 | ar | C'est vrai ? | ¿En serio? / ¿De verdad? | Tu pars demain ? [C'est vrai] ? | ¿Te vas mañana? ¿En serio? |
+A2 | ar | Pas mal | Nada mal / Bastante bien | [Pas mal], ton gâteau ! | ¡Nada mal tu torta! | En boca de un francés es un gran elogio.
+A2 | ar | C'est nul | Es malísimo / Es una porquería | Ce jeu, [c'est nul]. | Este juego es malísimo. |
+A2 | ar | Bravo ! | ¡Bien! / ¡Felicitaciones! / ¡Bravo! | Tu as eu ton permis ? [Bravo] ! | ¿Sacaste el registro? ¡Felicitaciones! |
+A2 | ar | Bon courage | Ánimo / Fuerza / Suerte | Tu travailles dimanche ? [Bon courage] ! | ¿Trabajás el domingo? ¡Fuerza! | No tiene traducción exacta. Se dice a quien tiene algo pesado por delante.
+A2 | ar | Bonne chance | Suerte / Buena suerte | [Bonne chance] pour ton examen ! | ¡Suerte en tu examen! |
+A2 | ar | C'est dommage | Es una lástima / Qué lástima | Tu ne viens pas ? [C'est dommage]. | ¿No venís? Qué lástima. |
+B1 | ar | Tu m'étonnes ! | ¡Y claro! / ¡Me imagino! | — Il est fatigué. — [Tu m'étonnes] ! | — Está cansado. — ¡Y claro! | Es irónico: no me sorprende nada.
+B1 | ar | Sans blague ? | ¿Me estás cargando? / ¿En serio? | Il a démissionné ? [Sans blague] ? | ¿Renunció? ¿Me estás cargando? |
+B1 | ar | Ça alors ! | ¡Mirá vos! / ¡No me digas! | [Ça alors], tu parles français ! | ¡Mirá vos, hablás francés! |
+B1 | ar | Tu rigoles ? / Tu plaisantes ? | ¿Me estás cargando? / ¿Es joda? | Mille euros ? [Tu rigoles] ? | ¿Mil euros? ¿Es joda? |
+B1 | ar | Ça suffit ! | ¡Basta! / ¡Ya está! | [Ça suffit], les enfants ! | ¡Basta, chicos! |
+B1 | ar | Bien fait ! | ¡Bien hecho! / ¡Se lo merece! | Il a triché et il a perdu ? [Bien fait] ! | ¿Hizo trampa y perdió? ¡Se lo merece! |
+B1 | ar | Mince ! | ¡Uy! / ¡Pucha! / ¡Caramba! | [Mince], j'ai oublié mes clés ! | ¡Pucha, me olvidé las llaves! | Versión educada de *merde*.
+B2 | noa | J'hallucine | No lo puedo creer / Estoy alucinando | Il a pris ma place, [j'hallucine] ! | ¡Me sacó el lugar, no lo puedo creer! |
+B2 | noa | Ça déchire ! | ¡La rompe! / ¡Está buenísimo! | Leur nouvel album, [ça déchire] ! | Su nuevo disco, ¡la rompe! |
+B2 | noa | La honte ! | ¡Qué vergüenza! / ¡Qué papelón! | J'ai appelé la prof « maman », [la honte] ! | Le dije « mamá » a la profe, ¡qué papelón! |
+
+## dia-a-dia | Todos los días | La casa, el trabajo, la vuelta en subte.
+A2 | ar | Faire les courses | Hacer las compras | Je [fais les courses] le samedi. | Hago las compras los sábados. | *Faire du shopping*: salir de compras.
+A2 | ar | Faire le ménage | Limpiar la casa | Dimanche, on [fait le ménage]. | El domingo limpiamos la casa. |
+A2 | ar | Mettre la table | Poner la mesa | Tu peux [mettre la table] ? | ¿Podés poner la mesa? |
+A2 | ar | Passer un coup de fil | Llamar por teléfono / Pegar un llamado / Pegar un tubazo | Je te [passe un coup de fil] ce soir. | Te pego un llamado esta noche. |
+A2 | ar | Faire attention | Tener cuidado / Prestar atención | [Fais attention] à la marche ! | ¡Cuidado con el escalón! |
+A2 | ar | Avoir l'air | Parecer / Tener cara de | Tu [as l'air] fatigué. | Tenés cara de cansado. |
+B1 | ar | Métro, boulot, dodo | Del trabajo a casa y de casa al trabajo / La rutina | Ma vie ? [Métro, boulot, dodo]. | ¿Mi vida? Del trabajo a casa y de casa al trabajo. | « Subte, laburo, cama ».
+B1 | ar | Faire la bise | Saludar con un beso / Dar un beso | En France, on [fait la bise]. | En Francia se saluda con un beso. | Dos besos en general; en algunas zonas tres o cuatro.
+B1 | ar | Tomber malade | Enfermarse | Il est [tombé malade] hier. | Se enfermó ayer. |
+B1 | ar | Se rendre compte | Darse cuenta | Je ne me suis pas [rendu compte] de l'heure. | No me di cuenta de la hora. |
+B1 | ar | Avoir hâte | No ver la hora / Tener muchas ganas | J'[ai hâte] de te voir ! | ¡No veo la hora de verte! |
+B1 | ar | Faire exprès | Hacer a propósito | Pardon, je n'ai pas [fait exprès]. | Perdón, no lo hice a propósito. |
+B1 | ar | Être en train de | Estar haciendo algo | Je [suis en train de] lire. | Estoy leyendo. |
+B1 | ar | Se casser la figure | Pegarse un porrazo / Caerse | Il s'est [cassé la figure] dans l'escalier. | Se pegó un porrazo en la escalera. |
+B1 | ar | En avoir pour son argent | Valer lo que uno pagó | Le menu est copieux, on [en a pour son argent]. | El menú es abundante, vale lo que se paga. |
+B2 | ar | Joindre les deux bouts | Llegar a fin de mes | Avec ce salaire, c'est dur de [joindre les deux bouts]. | Con este sueldo cuesta llegar a fin de mes. |
+B2 | ar | Se serrer la ceinture | Ajustarse el cinturón | Ce mois-ci, on [se serre la ceinture]. | Este mes nos ajustamos el cinturón. |
+B2 | ar | Avoir du pain sur la planche | Tener mucho trabajo por delante | On déménage lundi, on [a du pain sur la planche]. | Nos mudamos el lunes, tenemos mucho por delante. |
+B2 | ar | Faire d'une pierre deux coups | Matar dos pájaros de un tiro | En passant par Lyon, on [fait d'une pierre deux coups]. | Pasando por Lyon matamos dos pájaros de un tiro. |
+
+## mesa-bar | En la mesa y en el bar | Comer y tomar a la francesa.
+A1 | ar | Bon appétit ! | ¡Buen provecho! | C'est prêt, [bon appétit] ! | ¡Está listo, buen provecho! |
+A1 | ar | Santé ! / À la vôtre ! | ¡Salud! | On lève nos verres : [santé] ! | Levantamos las copas: ¡salud! | Mirá a los ojos al brindar.
+A2 | ar | L'apéro | La picada / El copetín | Tu viens prendre [l'apéro] ? | ¿Venís a tomar algo antes de comer? | Copa y picada antes de la cena: sagrado.
+A2 | ar | C'est bon | Está rico / Está bien | Goûte, [c'est bon] ! | Probá, ¡está rico! |
+A2 | ar | Une carafe d'eau | Una jarra de agua | [Une carafe d'eau], s'il vous plaît. | Una jarra de agua, por favor. | En los restaurantes de Francia el agua de la canilla es gratis.
+A2 | ar | Le plat du jour | El plato del día | Je prends [le plat du jour]. | Quiero el plato del día. |
+A2 | ar | Encore un peu ? | ¿Un poco más? | [Encore un peu] de fromage ? | ¿Un poco más de queso? |
+A2 | ar | Je n'ai plus faim | Ya comí bien / No tengo más hambre | Merci, [je n'ai plus faim]. | Gracias, ya comí bien. | No digas *je suis plein*: suena mal.
+B1 | ar | Se régaler | Comer riquísimo / Disfrutar | On s'est [régalés], merci ! | ¡Comimos riquísimo, gracias! | El mejor cumplido para quien cocinó.
+B1 | ar | Saignant, à point, bien cuit | Jugoso, a punto, cocido | Votre steak : [saignant, à point, bien cuit] ? | ¿Su bife: jugoso, a punto, cocido? | Ojo: *à point* en Francia es más jugoso que en Argentina.
+B1 | ar | C'est ma tournée | Invito yo / Pago yo la vuelta | Rangez vos sous, [c'est ma tournée] ! | Guarden la plata, ¡invito yo! |
+B1 | ar | Faire moit-moit | Pagar a medias / Ir a medias | On [fait moit-moit] ? | ¿Vamos a medias? |
+B1 | ar | Un canon | Una copa de vino | On va boire [un canon] ? | ¿Vamos a tomar una copa de vino? | Muy común en Lyon.
+B2 | ar | Avoir un coup dans le nez | Estar entonado / Estar en pedo | Tonton [a un coup dans le nez]. | El tío está entonado. |
+B2 | ar | Avoir la gueule de bois | Tener resaca | Dimanche matin, j'[avais la gueule de bois]. | El domingo a la mañana tenía resaca. | « Tener la jeta de madera ».
+
+## subido | Subido de tono | Para entender. Pensalo antes de decirlo.
+B2 | noa | Putain ! | ¡La puta madre! / ¡Carajo! | [Putain], j'ai raté le bus ! | ¡La puta madre, perdí el colectivo! | Grosero, pero en el sur es casi una coma.
+B2 | noa | Merde ! | ¡Mierda! / ¡Suerte! | [Merde], il est déjà tard ! | ¡Mierda, ya es tarde! | También es « suerte » antes de un examen o un estreno.
+B2 | noa | Je m'en fous | Me importa un carajo / Me chupa un huevo | Il est fâché ? [Je m'en fous]. | ¿Está enojado? Me importa un carajo. | Más suave: *je m'en fiche*.
+B2 | noa | Ça me saoule | Me tiene podrido / Me embola | [Ça me saoule], cette histoire. | Esta historia me tiene podrido. |
+C1 | noa | Se foutre de la gueule de quelqu'un | Cagarse de risa de alguien / Tomar el pelo | Tu [te fous de ma gueule] ? | ¿Me estás tomando el pelo? | Suave: *se moquer de*.
+C1 | noa | Avoir le cul bordé de nouilles | Tener un culo bárbaro / Tener mucha suerte | Encore gagné ! Il [a le cul bordé de nouilles]. | ¡Ganó otra vez! Tiene un culo bárbaro. | Grosero y gracioso.
+C1 | noa | Péter un câble | Volverse loco / Saltar la térmica / Perder la cabeza | Le chef a [pété un câble]. | Al jefe le saltó la térmica. |
+C1 | noa | En faire des caisses | Exagerar / Sobreactuar | Elle [en fait des caisses], comme d'habitude. | Sobreactúa, como siempre. |
+
+## finos | Expresiones finas | Para sorprender a un francés.
+C1 | latam | Avoir l'esprit de l'escalier | Que la respuesta te llegue tarde | J'[ai l'esprit de l'escalier] : j'y pense toujours après. | La respuesta me llega tarde: siempre se me ocurre después. | Se atribuye a Diderot.
+C1 | latam | Tirer les vers du nez | Sacarle información a alguien / Tirar de la lengua | J'ai dû lui [tirer les vers du nez]. | Tuve que tirarle de la lengua. |
+C1 | latam | Être tiré à quatre épingles | Estar de punta en blanco | Il [est tiré à quatre épingles]. | Está de punta en blanco. |
+C1 | latam | Noyer le poisson | Marear la perdiz / Irse por las ramas | Le ministre [noie le poisson]. | El ministro marea la perdiz. |
+C1 | latam | Avoir plusieurs cordes à son arc | Tener varios recursos / Ser polifacético | Elle danse, elle peint : elle [a plusieurs cordes à son arc]. | Baila, pinta: es polifacética. |
+C1 | latam | Tourner autour du pot | Dar vueltas / Andar con rodeos | Arrête de [tourner autour du pot]. | Dejá de dar vueltas. |
+C1 | latam | Le dépaysement | La sensación de estar en otro mundo / El desarraigo feliz | J'aime [le dépaysement] des voyages. | Me gusta esa sensación de estar en otro mundo que dan los viajes. | Una de las palabras que no se traducen.
+C2 | latam | Faire contre mauvaise fortune bon cœur | Al mal tiempo, buena cara | Il a perdu, mais il [fait contre mauvaise fortune bon cœur]. | Perdió, pero al mal tiempo, buena cara. |
+C2 | latam | À bon entendeur, salut | A buen entendedor, pocas palabras | Je ne le répéterai pas : [à bon entendeur, salut]. | No lo voy a repetir: a buen entendedor, pocas palabras. |
+C2 | latam | Tomber de Charybde en Scylla | Salir de Guatemala y entrar en Guatepeor / Ir de mal en peor | En changeant de chef, on est [tombés de Charybde en Scylla]. | Cambiando de jefe salimos de Guatemala y entramos en Guatepeor. |
+C2 | latam | Jeter l'éponge | Tirar la toalla | Après dix ans, il a [jeté l'éponge]. | Después de diez años tiró la toalla. |
+C2 | latam | Un secret de Polichinelle | Un secreto a voces | Leur histoire, c'est [un secret de Polichinelle]. | Lo de ellos es un secreto a voces. |
+C2 | latam | Être sorti de la cuisse de Jupiter | Creerse mil / Creerse la gran cosa | Il se croit [sorti de la cuisse de Jupiter]. | Se cree la gran cosa. |
+
+## mundo | El francés de otros países | Bélgica, Suiza, Quebec y África.
+B1 | be | Septante | Setenta | Ma grand-mère a [septante] ans. | Mi abuela tiene setenta años. | En Bélgica y Suiza. En Francia, *soixante-dix*.
+B1 | ch | Nonante | Noventa | Ça coûte [nonante] francs. | Cuesta noventa francos. | En Suiza y Bélgica. En Francia, *quatre-vingt-dix*.
+B1 | be | Une drache | Un chaparrón / Una lluvia fuerte | Quelle [drache], on est trempés ! | ¡Qué chaparrón, estamos empapados! |
+B2 | be | Un GSM | Un celular | J'ai oublié mon [GSM] à la maison. | Me olvidé el celular en casa. |
+B2 | ch | Faire la noce | Irse de joda / Ir de fiesta | On a [fait la noce] tout le week-end. | Estuvimos de fiesta todo el fin de semana. | También se entiende en Francia.
+B2 | qc | Une blonde | Una novia | Il vient avec sa [blonde]. | Viene con su novia. | En Quebec, aunque sea morocha. El novio es *le chum*.
+B2 | qc | C'est le fun | Es divertido | Le ski, [c'est le fun] ! | El esquí, ¡es divertido! |
+B2 | qc | Magasiner | Ir de compras | On va [magasiner] samedi. | Vamos de compras el sábado. |
+B2 | qc | Un char | Un auto | Mon [char] ne démarre plus. | Mi auto no arranca más. |
+B2 | qc | Bienvenue (respuesta) | De nada | — Merci ! — [Bienvenue] ! | — ¡Gracias! — ¡De nada! | En Quebec, calco del inglés *welcome*.
+C1 | qc | Tabarnak ! | ¡La puta madre! | [Tabarnak], il fait frette ! | ¡La puta madre, qué frío! | Grosero: en Quebec se insulta con palabras de la iglesia.
+C1 | af | Un maquis | Un bodegón / Un boliche popular | On mange dans [un maquis] à Abidjan. | Comemos en un bodegón en Abiyán. | Costa de Marfil.
+C1 | af | Il n'y a pas de drap | No hay problema / No hay drama | Tu paies demain, [il n'y a pas de drap]. | Pagás mañana, no hay drama. | Costa de Marfil, familiar.
+C1 | af | Ambiancer | Animar la fiesta / Poner onda | Le DJ sait [ambiancer] la salle. | El DJ sabe animar la sala. | Nació en África y hoy se usa en toda Francia.

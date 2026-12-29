@@ -131,7 +131,7 @@ async function lessonPage(id) {
     el.addEventListener("click", () => C.audio.speak(el.textContent));
   });
   const sample = E.wordsFor(l).filter((w) => w.src !== "vos" || l.tag === "vos").slice(0, 16);
-  const label = (r) => (r ? `Lección vista el ${fmtDate(r)}, retirer` : "Marcar la lección como vista");
+  const label = (r) => (r ? `Lección vista el ${fmtDate(r)}, quitar` : "Marcar la lección como vista");
   const btn = h("button", {
     class: `btn ${rev[id] ? "secondary" : ""}`, type: "button",
     onclick: () => {
@@ -263,7 +263,7 @@ function testTab() {
     rev.length ? null : h("p", { class: "empty" }, "Primero marcá lecciones como vistas en la pestaña Lecciones."),
     h("div", { class: "actions" }, rev.length ? h("button", { class: "btn", type: "button", onclick: startTest }, "Empezar una prueba") : h("a", { class: "btn", href: "#/pronunciation/lecons" }, "Ver las lecciones")),
     history.length ? h("h2", { class: "section-title" }, "Pruebas hechas") : null,
-    history.length ? h("div", { class: "rows" }, history.slice(-15).reverse().map((t) => h("div", { class: "row" }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, fmtDate(t.ts)), h("span", { class: "row-sub" }, `${t.lessons} clase${t.lessons > 1 ? "s" : ""} vue${t.lessons > 1 ? "s" : ""}`)), h("span", { class: "row-end" }, `${t.score} / ${t.total}`)))) : null,
+    history.length ? h("div", { class: "rows" }, history.slice(-15).reverse().map((t) => h("div", { class: "row" }, h("span", { class: "row-text" }, h("span", { class: "row-title" }, fmtDate(t.ts)), h("span", { class: "row-sub" }, `${t.lessons} clase${t.lessons > 1 ? "s" : ""} vista${t.lessons > 1 ? "s" : ""}`)), h("span", { class: "row-end" }, `${t.score} / ${t.total}`)))) : null,
   ];
 }
 
@@ -356,7 +356,7 @@ function sessionView() {
     const answerText = (r) => (r.res.skipped ? "pasado" : r.item.t === "R" ? (r.res.self ? "autoevaluación" : `${Math.round((r.res.score || 0) * 100)} % de las palabras reconocidas`) : r.item.t === "Q" ? r.item.o[Number(r.answer)] : r.answer) || "(vide)";
     fill(
       stage,
-      h("p", { class: "result-line" }, `${ok} bonne${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
+      h("p", { class: "result-line" }, `${ok} buena${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
       h("p", { class: "small muted" }, wrong.length ? (test ? "Esta es la corrección completa." : "Para repasar:") : "Ningún error en esta serie."),
       h("div", { class: "rows recap" }, shown.map((r) =>
         h("div", { class: `row recap-row ${r.res.ok ? "ok" : "ko"}` },

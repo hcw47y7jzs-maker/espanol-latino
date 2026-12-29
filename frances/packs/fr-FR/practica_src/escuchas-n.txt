@@ -1,0 +1,304 @@
+# Diálogos nuevos. A = voz de Siwis, B = voz grave
+
+## a1-e1 | À la boulangerie | En la panadería | achat | A=Lucía, B=boulanger
+> B: Bonjour ! Vous désirez ? | ¡Buen día! ¿Qué desea?
+> A: Bonjour. Une baguette, s'il vous plaît. | Buen día. Una baguette, por favor.
+> B: Et avec ceci ? | ¿Algo más?
+> A: Deux pains au chocolat. | Dos « pains au chocolat ».
+> B: Ça fait trois euros quarante. | Son tres euros con cuarenta.
+> A: Voilà. Je peux avoir un sac ? | Acá tiene. ¿Me da una bolsa?
+> B: Bien sûr. Bonne journée ! | Por supuesto. ¡Que tenga buen día!
+? ¿Cuántos « pains au chocolat » compra? | Dos | Uno | Tres | Cuatro
+? ¿Cuánto paga? | 3,40 € | 4,30 € | 3,14 € | 13,40 €
+? ¿Qué pide al final? | Una bolsa | El vuelto | Un café | Otra baguette
+? ¿Qué quiere decir « Et avec ceci ? » | ¿Algo más? | ¿Cuánto es? | ¿Con qué paga? | ¿Quién sigue?
+?v Lucía compra una baguette. | V
+?v El panadero no tiene bolsas. | F
+
+## a1-e2 | Dans le métro | En el subte | direction | A=Martín, B=une passante
+> A: Pardon, je cherche la station Bastille. | Perdón, busco la estación Bastille.
+> B: C'est la ligne 1, direction Château de Vincennes. | Es la línea 1, dirección Château de Vincennes.
+> A: C'est loin ? | ¿Queda lejos?
+> B: Non, c'est à quatre stations. | No, son cuatro estaciones.
+> A: Il faut changer ? | ¿Hay que combinar?
+> B: Non, c'est direct. Dix minutes, pas plus. | No, es directo. Diez minutos, no más.
+> A: Merci beaucoup, madame ! | ¡Muchas gracias, señora!
+? ¿Qué estación busca? | Bastille | Château de Vincennes | La Gare du Nord | Saint-Michel
+? ¿Qué línea tiene que tomar? | La 1 | La 4 | La 10 | La 7
+? ¿A cuántas estaciones está? | A cuatro | A diez | A una | A catorce
+? ¿Cuánto tarda? | Diez minutos | Cuatro minutos | Una hora | Veinte minutos
+?v Hay que combinar con otra línea. | F
+?v Martín agradece a la señora. | V
+
+## a1-e3 | Au café | En el café | commande | A=serveuse, B=Hugo
+> A: Bonsoir, vous avez choisi ? | Buenas noches, ¿ya eligió?
+> B: Oui, je voudrais un croque-monsieur et une salade. | Sí, quisiera un « croque-monsieur » y una ensalada.
+> A: Et comme boisson ? | ¿Y para tomar?
+> B: Une carafe d'eau, s'il vous plaît. | Una jarra de agua, por favor.
+> A: Très bien. Un dessert, après ? | Muy bien. ¿Un postre, después?
+> B: Non merci, juste un café. | No, gracias, solo un café.
+? ¿Qué come Hugo? | Un croque-monsieur y una ensalada | Una omelette | Un bife con papas | Una torta
+? ¿Qué toma? | Agua | Vino | Cerveza | Jugo
+? ¿Qué pide después? | Un café | Un postre | Un té | La cuenta
+? ¿En qué momento del día están? | A la noche | A la mañana | Al mediodía | A las cinco de la tarde
+?v Hugo quiere un postre. | F
+?v « Une carafe d'eau » es una jarra de agua. | V
+
+## a2-e1 | Chez le médecin | En el médico | santé | A=médecin, B=Karim
+> A: Bonjour monsieur, qu'est-ce qui vous arrive ? | Buen día señor, ¿qué le pasa?
+> B: J'ai mal à la gorge depuis trois jours et je suis très fatigué. | Me duele la garganta desde hace tres días y estoy muy cansado.
+> A: Vous avez de la fièvre ? | ¿Tiene fiebre?
+> B: Hier soir, j'avais trente-huit cinq. | Anoche tenía treinta y ocho y medio.
+> A: Ouvrez la bouche… C'est rouge. C'est une angine. | Abra la boca… Está rojo. Es una angina.
+> B: C'est grave ? | ¿Es grave?
+> A: Non. Je vous fais une ordonnance et un arrêt de travail de deux jours. | No. Le hago una receta y un certificado para faltar dos días al trabajo.
+> B: Merci docteur. Je vous dois combien ? | Gracias doctor. ¿Cuánto le debo?
+? ¿Desde cuándo está enfermo? | Desde hace tres días | Desde ayer | Desde hace dos días | Desde hace una semana
+? ¿Cuánta fiebre tenía? | 38,5 | 37,5 | 39,5 | 38
+? ¿Qué tiene? | Una angina | Una gripe | Una alergia | Un diente mal
+? ¿Cuántos días no va a trabajar? | Dos | Tres | Uno | Cinco
+?v « Une ordonnance » es una receta del médico. | V
+?v El médico dice que es grave. | F
+
+## a2-e2 | Un appel pour un logement | Una llamada por un alquiler | téléphone | A=Sofía, B=propriétaire
+> A: Bonjour, j'appelle pour l'annonce du studio. Il est toujours libre ? | Buen día, llamo por el aviso del monoambiente. ¿Todavía está libre?
+> B: Oui, il est libre à partir du quinze mars. | Sí, está libre a partir del quince de marzo.
+> A: Le loyer est bien de cinq cent vingt euros ? | ¿El alquiler es de quinientos veinte euros, no?
+> B: C'est ça, plus quarante euros de charges. | Eso es, más cuarenta euros de expensas.
+> A: Il est meublé ? | ¿Está amueblado?
+> B: Oui, il y a un lit, une table et un frigo. | Sí, hay una cama, una mesa y una heladera.
+> A: Je peux le visiter cette semaine ? | ¿Puedo visitarlo esta semana?
+> B: Jeudi à dix-huit heures, ça vous va ? | ¿El jueves a las dieciocho le viene bien?
+? ¿A partir de cuándo está libre? | Del 15 de marzo | Del 5 de marzo | Del 15 de mayo | De hoy
+? ¿Cuánto paga en total por mes? | 560 € | 520 € | 540 € | 440 €
+? ¿Qué muebles hay? | Cama, mesa y heladera | Solo una cama | Un sillón y una tele | Ninguno
+? ¿Cuándo es la visita? | El jueves a las 18 | El martes a las 18 | El jueves a las 8 | El sábado a las 10
+?v El monoambiente ya está alquilado. | F
+?v Está amueblado. | V
+
+## a2-e3 | À la préfecture | En la prefectura | administration | A=agente, B=Diego
+> A: Bonjour. Vous avez un rendez-vous ? | Buen día. ¿Tiene turno?
+> B: Oui, à dix heures vingt, au nom de Ríos. | Sí, a las diez y veinte, a nombre de Ríos.
+> A: C'est pour un renouvellement de titre de séjour ? | ¿Es para renovar el permiso de residencia?
+> B: Oui. Voilà mon passeport et les photos. | Sí. Acá está mi pasaporte y las fotos.
+> A: Il manque un justificatif de domicile. | Falta un comprobante de domicilio.
+> B: Ah mince ! Une facture de téléphone, ça marche ? | ¡Uy! ¿Una factura del teléfono sirve?
+> A: Oui, si elle a moins de trois mois. | Sí, si tiene menos de tres meses.
+> B: Je l'ai sur mon portable, je vous l'envoie tout de suite. | La tengo en el celular, se la mando ya mismo.
+? ¿A qué hora tiene turno? | A las 10:20 | A las 10:10 | A las 12:20 | A las 2:10
+? ¿Qué trámite hace? | Renueva su permiso de residencia | Saca un pasaporte | Paga una multa | Se casa
+? ¿Qué falta? | Un comprobante de domicilio | Las fotos | El pasaporte | La firma
+? ¿Cómo lo resuelve? | Manda una factura desde el celular | Vuelve otro día | Va al correo | Llama a su mamá
+?v La factura puede tener un año. | F
+?v Diego trajo las fotos. | V
+
+## b1-e1 | Un entretien au restaurant | Una entrevista en el restaurante | travail | A=patronne, B=Nico
+> A: Vous avez déjà travaillé en salle ? | ¿Ya trabajó de mozo?
+> B: Oui, deux ans à Salta, et un été dans une crêperie à Saint-Malo. | Sí, dos años en Salta, y un verano en una crepería en Saint-Malo.
+> A: Et pourquoi vous êtes parti de la crêperie ? | ¿Y por qué se fue de la crepería?
+> B: C'était un contrat saisonnier, ça s'est arrêté fin août. | Era un contrato de temporada, terminó a fines de agosto.
+> A: Ici, on travaille le soir et le week-end. Ça vous pose un problème ? | Acá trabajamos a la noche y los fines de semana. ¿Es un problema para usted?
+> B: Non, au contraire : la journée, je suis des cours de français. | No, al contrario: de día hago un curso de francés.
+> A: Bon. Je vous propose un essai vendredi soir. S'il se passe bien, on signe. | Bueno. Le propongo una prueba el viernes a la noche. Si sale bien, firmamos.
+> B: Parfait, je serai là à dix-huit heures. | Perfecto, voy a estar a las dieciocho.
+? Quelle expérience a Nico ? | Deux ans à Salta et un été à Saint-Malo | Deux étés à Paris | Aucune | Cinq ans en cuisine
+? Pourquoi a-t-il quitté la crêperie ? | Son contrat était terminé | Il s'est disputé avec le patron | Il était malade | Il gagnait trop peu
+? Pourquoi les horaires lui conviennent-ils ? | Il étudie pendant la journée | Il aime dormir le matin | Il a un autre travail le soir | Il habite à côté
+? Que va-t-il se passer vendredi ? | Une soirée d'essai | La signature du contrat | Une fête | Un cours de français
+?v Nico refuse de travailler le week-end. | F
+?v S'il réussit l'essai, il aura un contrat. | V
+
+## b1-e2 | Qui a mangé mon fromage ? | ¿Quién se comió mi queso? | conversation | A=Inès, B=Jules
+> A: Jules, c'est toi qui as fini mon comté ? | Jules, ¿vos terminaste mi queso comté?
+> B: Euh… Il restait un tout petit bout, je croyais que c'était pour tout le monde. | Eh… Quedaba un pedacito, creía que era para todos.
+> A: Il y avait mon nom dessus ! | ¡Tenía mi nombre!
+> B: Je suis désolé. J'étais rentré tard, j'avais une faim de loup. | Perdón. Había llegado tarde, me moría de hambre.
+> A: C'est la troisième fois ce mois-ci. J'en ai un peu marre. | Es la tercera vez este mes. Estoy un poco harta.
+> B: Tu as raison. Demain je vais au marché, je t'en rapporte un entier. | Tenés razón. Mañana voy al mercado y te traigo uno entero.
+> A: Un entier ? Ça coûte une fortune ! | ¿Entero? ¡Sale una fortuna!
+> B: Bon, d'accord : un gros morceau, et je fais la vaisselle toute la semaine. | Bueno, dale: un pedazo grande, y lavo los platos toda la semana.
+? De quoi se plaint Inès ? | Jules a mangé son fromage | Jules a cassé un verre | Jules fait du bruit | Jules n'a pas payé le loyer
+? Quelle excuse donne Jules ? | Il est rentré tard et il avait faim | Il n'a pas vu Inès | Il n'aime pas le fromage | C'était son anniversaire
+? Combien de fois est-ce arrivé ce mois-ci ? | Trois | Une | Deux | Dix
+? Que propose Jules à la fin ? | Un morceau de fromage et la vaisselle | De déménager | De payer le loyer | Rien
+?v Le nom d'Inès était écrit sur le fromage. | V
+?v Un comté entier est bon marché. | F
+
+## b1-e3 | Sur le marché d'Arles | En el mercado de Arles | marché | A=cliente, B=marchand
+> B: Allez, elles sont belles, mes tomates ! Goûtez-moi ça ! | ¡Vamos, qué lindos mis tomates! ¡Pruébeme esto!
+> A: Oh, elles ont un goût incroyable. D'où viennent-elles ? | Uy, tienen un gusto increíble. ¿De dónde son?
+> B: De mon jardin, à dix minutes d'ici. Cueillies ce matin. | De mi huerta, a diez minutos de acá. Cosechados esta mañana.
+> A: Il m'en faudrait assez pour une salade de six personnes. | Necesitaría lo suficiente para una ensalada para seis personas.
+> B: Je vous mets un kilo et demi. Et un peu de basilic, c'est cadeau. | Le pongo un kilo y medio. Y un poco de albahaca, de regalo.
+> A: C'est gentil ! Et pour l'huile d'olive, vous me conseillez laquelle ? | ¡Qué amable! Y de aceite de oliva, ¿cuál me aconseja?
+> B: Celle de mon cousin, là-bas, au fond. Dites-lui que vous venez de ma part. | El de mi primo, allá, en el fondo. Dígale que va de parte mía.
+? Quand les tomates ont-elles été cueillies ? | Ce matin | Hier soir | La semaine dernière | On ne sait pas
+? Quelle quantité achète la cliente ? | Un kilo et demi | Six kilos | Un demi-kilo | Un kilo
+? Que lui offre le marchand ? | Du basilic | De l'huile | Une tomate | Un sac
+? Où trouver l'huile d'olive ? | Chez le cousin du marchand | Au supermarché | Chez lui | Il n'y en a plus
+?v La cliente prépare une salade pour six. | V
+?v Les tomates viennent d'Espagne. | F
+
+## b2-e1 | Débat : le train ou l'avion ? | Debate: ¿tren o avión? | débat | A=Élodie, B=Pascal
+> A: Franchement, prendre l'avion pour faire Paris-Lyon, ça n'a plus aucun sens. | La verdad, tomar un avión para hacer París-Lyon no tiene más ningún sentido.
+> B: Sauf que le train est souvent plus cher. Tout le monde n'a pas les moyens d'être vertueux. | Salvo que el tren muchas veces es más caro. No todos pueden pagarse ser virtuosos.
+> A: Parce qu'on ne fait pas payer à l'avion ce qu'il coûte vraiment à la planète. | Porque no se le hace pagar al avión lo que de verdad le cuesta al planeta.
+> B: D'accord, mais en attendant, c'est la famille avec trois enfants qui trinque. | De acuerdo, pero mientras tanto la que paga el pato es la familia con tres hijos.
+> A: Justement : si on taxait l'avion, on pourrait baisser le prix des billets de train. | Justamente: si se le pusieran impuestos al avión, se podría bajar el precio de los pasajes de tren.
+> B: Là-dessus, je vous rejoins, à condition que l'argent aille vraiment au rail. | En eso coincido, con tal de que la plata vaya de verdad al ferrocarril.
+? Que défend Élodie ? | Le train plutôt que l'avion pour les trajets courts | L'avion pour tous | L'interdiction de voyager | La voiture électrique
+? Quel est l'argument de Pascal ? | Le train coûte souvent trop cher | L'avion est plus confortable | Le train est lent | Il a peur du train
+? Que signifie « trinquer » ici ? | Subir les conséquences | Boire un verre | Voyager loin | Gagner de l'argent
+? Sur quoi finissent-ils par s'accorder ? | Taxer l'avion pour financer le train | Supprimer les taxes | Ne rien changer | Fermer les gares
+?v Pascal pose une condition. | V
+?v Élodie pense que l'avion paie son vrai prix écologique. | F
+
+## b2-e2 | À la banque | En el banco | rendez-vous | A=conseillère, B=Matías
+> A: Alors, vous souhaitez ouvrir un compte courant, c'est bien ça ? | Entonces, desea abrir una cuenta corriente, ¿es así?
+> B: Oui, mon employeur me réclame un RIB depuis deux semaines. | Sí, mi empleador me pide los datos bancarios desde hace dos semanas.
+> A: Sans justificatif de domicile à votre nom, ça risque d'être compliqué. | Sin un comprobante de domicilio a su nombre, puede que sea complicado.
+> B: C'est le serpent qui se mord la queue : sans compte, pas de logement ; sans logement, pas de compte ! | Es la historia sin fin: sin cuenta no hay vivienda; ¡sin vivienda no hay cuenta!
+> A: Je comprends. Vous êtes hébergé chez quelqu'un ? | Entiendo. ¿Está viviendo en lo de alguien?
+> B: Chez un ami, oui, le temps de trouver quelque chose. | En lo de un amigo, sí, hasta encontrar algo.
+> A: Alors, une attestation d'hébergement signée par votre ami suffira, avec une copie de sa pièce d'identité. | Entonces alcanza con un certificado de alojamiento firmado por su amigo, con una copia de su documento.
+> B: Vous me sauvez la vie. Je reviens demain avec tout ça. | Me salva la vida. Mañana vuelvo con todo eso.
+? Pourquoi Matías a-t-il besoin d'un compte ? | Pour que son employeur le paie | Pour acheter une maison | Pour partir en voyage | Pour aider un ami
+? Quel est le problème ? | Il n'a pas de justificatif de domicile | Il n'a pas de travail | Il a des dettes | Il a perdu son passeport
+? Que veut dire « le serpent qui se mord la queue » ? | Une situation sans issue apparente | Une personne méchante | Une longue attente | Un animal de zoo
+? Quelle est la solution ? | Une attestation signée par son ami | Un prêt | Changer de banque | Attendre un mois
+?v Matías habite seul. | F
+?v Il reviendra le lendemain. | V
+
+## b2-e3 | Réunion du lundi | La reunión del lunes | travail | A=Camille, B=Yann
+> A: Bon, on fait le point ? Où est-ce qu'on en est avec le site du client ? | Bueno, ¿repasamos? ¿En qué estamos con el sitio del cliente?
+> B: On a pris du retard : ils ont changé d'avis trois fois sur la page d'accueil. | Nos atrasamos: cambiaron de idea tres veces con la página de inicio.
+> A: Tu leur as rappelé qu'au-delà de deux modifications, c'est facturé ? | ¿Les recordaste que después de dos modificaciones se cobra?
+> B: J'ai essayé, mais ils font la sourde oreille. | Traté, pero se hacen los sordos.
+> A: Mets-moi en copie du prochain mail, je m'en charge. | Poneme en copia en el próximo mail, yo me encargo.
+> B: Volontiers. Sinon, on tient toujours la livraison du vingt ? | Con gusto. Por lo demás, ¿seguimos con la entrega del veinte?
+> A: On la tient, quitte à laisser tomber l'animation. | Seguimos, aunque tengamos que dejar de lado la animación.
+? Pourquoi le projet a-t-il pris du retard ? | Le client change souvent d'avis | Yann était malade | Le site est tombé en panne | Il manque des photos
+? Que signifie « faire la sourde oreille » ? | Faire semblant de ne pas entendre | Avoir mal aux oreilles | Parler trop fort | Écouter avec attention
+? Que va faire Camille ? | S'occuper elle-même du client | Annuler le projet | Changer d'équipe | Prendre des vacances
+? Que sont-ils prêts à abandonner ? | L'animation | La page d'accueil | La date du vingt | Le client
+?v La date de livraison ne change pas. | V
+?v Toutes les modifications sont gratuites. | F
+
+## c1-e1 | Entretien avec une libraire | Entrevista a una librera | entretien | A=journaliste, B=Mme Duval
+> A: Votre librairie fête ses quarante ans. Comment avez-vous tenu face aux géants d'internet ? | Su librería cumple cuarenta años. ¿Cómo resistió frente a los gigantes de internet?
+> B: En ne cherchant surtout pas à les imiter. Eux vendent des livres ; nous, on en parle. | Sobre todo, no tratando de imitarlos. Ellos venden libros; nosotros hablamos de ellos.
+> A: Le prix unique du livre y est tout de même pour quelque chose, non ? | El precio único del libro algo tiene que ver, ¿no?
+> B: Pour beaucoup. Sans cette loi, je ne serais plus là pour vous répondre. | Mucho. Sin esa ley, no estaría acá para contestarle.
+> A: On dit pourtant que les jeunes ne lisent plus. | Sin embargo, se dice que los jóvenes ya no leen.
+> B: C'est une rengaine. Ils lisent autrement, et ils sont plus fidèles que leurs parents, croyez-moi. | Es un verso repetido. Leen de otra manera, y son más fieles que sus padres, créame.
+> A: Si vous ne deviez conseiller qu'un seul livre à nos auditeurs ? | ¿Si tuviera que aconsejar un solo libro a nuestros oyentes?
+> B: Celui qu'ils ont abandonné il y a dix ans. On ne lit jamais deux fois le même. | El que abandonaron hace diez años. Nunca se lee dos veces el mismo.
+? Quelle est la force de la librairie, selon Mme Duval ? | L'échange avec les lecteurs | Des prix plus bas | La vente en ligne | Sa grande taille
+? Quel rôle attribue-t-elle à la loi sur le prix unique ? | Un rôle décisif | Un rôle négatif | Aucun rôle | Un rôle symbolique
+? Que pense-t-elle de l'idée que les jeunes ne lisent plus ? | C'est un cliché | C'est une évidence | C'est un drame | C'est la faute des écrans
+? Pourquoi conseille-t-elle un livre abandonné ? | Parce que le lecteur a changé entre-temps | Parce qu'il est moins cher | Parce qu'il est plus court | Par nostalgie du passé
+?v Une « rengaine » est une idée répétée sans cesse. | V
+?v Elle a survécu en imitant les géants d'internet. | F
+
+## c1-e2 | Le voisin du dessus | El vecino de arriba | litige | A=Mme Ferrand, B=M. Costa
+> A: Monsieur Costa, je ne voudrais pas vous importuner, mais il est onze heures passées. | Señor Costa, no quisiera molestarlo, pero ya son más de las once.
+> B: Vous m'en voyez navré. Je pensais que le parquet étouffait davantage les pas. | Lo lamento muchísimo. Pensaba que el parqué amortiguaba más los pasos.
+> A: Les pas, passe encore. C'est la batterie de votre fils qui me réveille. | Los pasos, vaya y pase. Lo que me despierta es la batería de su hijo.
+> B: Il a un concours dans dix jours. Cela dit, je conçois que ce ne soit pas votre problème. | Tiene un concurso en diez días. Dicho esto, entiendo que no sea su problema.
+> A: Je ne demande pas le silence absolu, seulement qu'il s'arrête à une heure décente. | No pido silencio absoluto, solo que pare a una hora decente.
+> B: Que diriez-vous de vingt et une heures, et rien le dimanche ? | ¿Qué le parecería a las veintiuna, y nada los domingos?
+> A: Voilà qui me paraît raisonnable. Et souhaitez-lui bonne chance de ma part. | Eso me parece razonable. Y deséele suerte de mi parte.
+? De quoi se plaint surtout Mme Ferrand ? | De la batterie | Des pas | De la télévision | D'une fête
+? Quelle est l'attitude de M. Costa ? | Conciliante | Agressive | Indifférente | Moqueuse
+? Quel accord trouvent-ils ? | Plus de bruit après 21 h ni le dimanche | Plus jamais de batterie | Un déménagement | Une amende
+? Que veut dire « passe encore » ? | C'est encore acceptable | Repassez plus tard | Continuez à marcher | C'est insupportable
+?v Le fils prépare un concours. | V
+?v Mme Ferrand exige le silence total. | F
+
+## c1-e3 | Table ronde : travailler moins ? | Mesa redonda: ¿trabajar menos? | débat | A=sociologue, B=chef d'entreprise
+> A: La semaine de quatre jours n'est pas une lubie : là où on l'a testée, l'absentéisme a reculé. | La semana de cuatro días no es un capricho: donde se probó, bajó el ausentismo.
+> B: Dans des bureaux, peut-être. Allez expliquer ça à un boulanger ou à une infirmière. | En oficinas, puede ser. Vaya a explicarle eso a un panadero o a una enfermera.
+> A: Personne ne prétend appliquer le même modèle partout. Encore faudrait-il accepter d'en discuter. | Nadie pretende aplicar el mismo modelo en todos lados. Pero habría que aceptar discutirlo.
+> B: J'en discute volontiers, pourvu qu'on ne fasse pas comme si les commandes se livraient toutes seules. | Lo discuto con gusto, con tal de que no hagamos como si los pedidos se entregaran solos.
+> A: Et si le vrai sujet n'était pas la durée du travail, mais son sens ? | ¿Y si el verdadero tema no fuera la duración del trabajo sino su sentido?
+> B: Là, vous marquez un point. Mes meilleurs éléments ne partent pas pour l'argent. | Ahí se anota un punto. Mis mejores empleados no se van por la plata.
+? Quel résultat positif cite la sociologue ? | Moins d'absences | De meilleurs salaires | Plus de commandes | Moins de chômage
+? Quelle objection fait le chef d'entreprise ? | Certains métiers s'y prêtent mal | Les employés refusent | C'est illégal | Cela coûte trop cher à l'État
+? Sur quel point se rejoignent-ils ? | L'importance du sens du travail | La durée idéale | Le salaire minimum | Les vacances
+? Que signifie « une lubie » ? | Un caprice | Une loi | Une enquête | Une erreur de calcul
+?v La sociologue veut le même modèle pour tous. | F
+?v D'après lui, ses meilleurs employés partent pour gagner plus. | F
+
+## c2-e1 | Une comédienne se raconte | Una actriz se cuenta | entretien | A=animateur, B=Hélène Marceau
+> A: Vous avez dit un jour que le trac ne vous avait jamais quittée. Coquetterie ? | Una vez dijo que los nervios nunca la abandonaron. ¿Coquetería?
+> B: Si seulement ! J'ai vomi avant chaque première, quarante années durant. | ¡Ojalá! Vomité antes de cada estreno, durante cuarenta años.
+> A: Qu'est-ce qui vous faisait remonter sur scène, alors ? | ¿Y qué la hacía volver a subir al escenario, entonces?
+> B: Le silence. Celui qui précède la première réplique, quand huit cents personnes retiennent leur souffle. | El silencio. El que hay antes de la primera línea, cuando ochocientas personas contienen la respiración.
+> A: On vous a souvent reproché d'être difficile. | Muchas veces le reprocharon ser difícil.
+> B: D'un homme, on aurait dit exigeant. Je vous laisse méditer la nuance. | De un hombre habrían dicho exigente. Lo dejo meditar el matiz.
+> A: Quel conseil donneriez-vous à une débutante ? | ¿Qué consejo le daría a una principiante?
+> B: D'apprendre à échouer avec élégance ; le reste, on finit toujours par le savoir. | Que aprenda a fracasar con elegancia; lo demás uno siempre termina sabiéndolo.
+? Que dit-elle de son trac ? | Il était réel et physique | Il était inventé | Il a vite disparu | Il l'amusait
+? Qu'est-ce qui l'attirait sur scène ? | Le silence avant le premier mot | Les applaudissements | L'argent | Les costumes
+? Que dénonce sa réponse sur « difficile » ? | Un traitement différent selon le sexe | La sévérité des critiques | La paresse des metteurs en scène | Le bruit du public
+? Que faut-il apprendre, d'après elle ? | À échouer avec élégance | À ne jamais échouer | À parler fort | À choisir ses rôles
+?v « Si seulement ! » exprime ici un regret ironique. | V
+?v Elle a joué pendant quatre ans. | F
+
+## c2-e2 | Dans le RER | En el tren suburbano | conversation familière | A=Inès, B=Samy
+> B: T'as vu la tête du contrôleur ? Il était vénère, le mec. | ¿Viste la cara del inspector? Estaba sacado, el tipo.
+> A: Normal, t'avais zéro ticket et tu te marrais. | Y claro, no tenías boleto y te cagabas de risa.
+> B: J'avais plus une thune, j'allais pas marcher deux heures. | No tenía un mango, no iba a caminar dos horas.
+> A: Résultat, t'as douillé cinquante balles. Bien joué, champion. | Resultado: te comiste cincuenta euros. Bien ahí, campeón.
+> B: Lâche-moi, j'ai déjà la rage. | Dejame en paz, ya estoy con bronca.
+> A: Allez, fais pas la gueule, je t'invite à grailler un kebab. | Dale, no pongas esa cara, te invito a morfar un kebab.
+> B: T'es une reine, meuf. Je te revaudrai ça. | Sos una reina, loca. Te la voy a devolver.
+? Que s'est-il passé avec le contrôleur ? | Samy a payé une amende | Samy a acheté un ticket | Inès s'est disputée | Le train est tombé en panne
+? Que veut dire « j'avais plus une thune » ? | Je n'avais plus d'argent | Je n'avais plus de batterie | J'étais fatigué | J'étais pressé
+? Que propose Inès ? | De lui payer à manger | De rentrer à pied | De porter plainte | De lui prêter un ticket
+? Le ton de « Bien joué, champion » est : | ironique | admiratif | triste | solennel
+?v « Vénère » est « énervé » en verlan. | V
+?v « Grailler » veut dire dormir. | F
+
+## c2-e3 | Message d'une avocate | Mensaje de una abogada | message | A=Maître Lefort
+> A: Bonjour monsieur Ruiz, maître Lefort à l'appareil. | Buen día señor Ruiz, habla la doctora Lefort.
+> A: La partie adverse nous a fait parvenir une proposition d'accord amiable que je vous engage à lire à tête reposée. | La otra parte nos hizo llegar una propuesta de acuerdo amistoso que le aconsejo leer con tranquilidad.
+> A: À première vue, elle est honorable, sans être mirobolante. | A primera vista es digna, sin ser una maravilla.
+> A: Rien ne vous oblige à trancher sur-le-champ, mais le délai court jusqu'au trente. | Nada lo obliga a decidir en el acto, pero el plazo corre hasta el treinta.
+> A: Si d'aventure vous croisiez votre ancien associé, abstenez-vous de tout commentaire. | Si por casualidad se cruzara con su ex socio, absténgase de todo comentario.
+> A: Rappelez-moi dès que vous aurez pris connaissance du document. | Llámeme apenas haya leído el documento.
+? Que contient le document ? | Une proposition d'accord | Une facture | Une condamnation | Une invitation
+? Quel est l'avis de l'avocate sur l'offre ? | Correcte, sans plus | Exceptionnelle | Scandaleuse | Illégale
+? Que recommande-t-elle au sujet de l'ancien associé ? | De ne rien lui dire | De l'appeler | De le menacer | De déjeuner avec lui
+? Jusqu'à quand peut-il réfléchir ? | Jusqu'au 30 | Jusqu'au 13 | Jusqu'au lendemain | Sans limite
+?v « À tête reposée » veut dire « avec calme ». | V
+?v Il doit répondre immédiatement. | F
+
+## c2-e4 | Conférence : l'art de la conversation | Conferencia: el arte de conversar | conférence | A=conférencière
+> A: On prétend que les Français coupent la parole ; je soutiens, moi, qu'ils la partagent. | Se dice que los franceses interrumpen; yo sostengo, en cambio, que comparten la palabra.
+> A: Se taire jusqu'au bout, à Paris, c'est laisser entendre qu'on s'ennuie. | Callarse hasta el final, en París, es dar a entender que uno se aburre.
+> A: L'objection y vaut politesse : on contredit ceux que l'on prend au sérieux. | La objeción ahí vale como cortesía: se contradice a los que uno toma en serio.
+> A: Encore faut-il savoir lâcher prise à temps, faute de quoi le jeu tourne au pugilat. | Eso sí, hay que saber soltar a tiempo, porque si no el juego termina en pelea.
+> A: Au dix-huitième siècle, les salons en avaient fait un art, dont les femmes tenaient la baguette. | En el siglo dieciocho, los salones habían hecho de eso un arte, dirigido por mujeres.
+> A: Il nous en reste le goût du bon mot, et la peur, bien française, d'avoir été ennuyeux. | De eso nos queda el gusto por la frase ingeniosa, y el miedo, muy francés, de haber sido aburridos.
+? Que signifie contredire quelqu'un, selon la conférencière ? | Le prendre au sérieux | Le mépriser | L'ignorer | Le flatter
+? Comment peut être compris un long silence à Paris ? | Comme de l'ennui | Comme du respect | Comme de la timidité | Comme un accord
+? Qui dirigeait les salons du XVIIIe siècle ? | Des femmes | Des ministres | Des étrangers | Des acteurs
+? Quelle limite faut-il respecter ? | S'arrêter avant la dispute | Ne jamais sourire | Parler moins de dix minutes | Éviter la politique
+?v « Faute de quoi » veut dire « sinon ». | V
+?v La conférencière critique l'habitude d'interrompre. | F
+
+## c2-e5 | On déménage ou pas ? | ¿Nos mudamos o no? | conversation | A=Claire, B=Antoine
+> A: Ça fait trois ans que tu me parles de la Bretagne et, maintenant qu'on a une maison en vue, tu tergiverses. | Hace tres años que me hablás de Bretaña y, ahora que tenemos una casa en vista, das vueltas.
+> B: Je ne tergiverse pas, je pèse le pour et le contre. | No doy vueltas, sopeso los pros y los contras.
+> A: Tu les pèses depuis l'an dernier ; à ce rythme, on prendra notre retraite dans ce couloir. | Los sopesás desde el año pasado; a este ritmo nos vamos a jubilar en este pasillo.
+> B: Et les petits ? Tu les vois quitter leur école en plein milieu d'année ? | ¿Y los chicos? ¿Los ves dejando la escuela a mitad de año?
+> A: Ce sont eux qui ont déjà choisi leur chambre, figure-toi. | Fijate que son ellos los que ya eligieron su pieza.
+> B: Ah. Donc je suis le dernier averti, comme de juste. | Ah. Así que soy el último en enterarme, como corresponde.
+> A: Le dernier convaincu, nuance. Alors, on signe ? | El último en convencerte, que no es lo mismo. ¿Entonces firmamos?
+? Que reproche Claire à Antoine ? | De ne pas se décider | De travailler trop | De mentir | De dépenser trop
+? Quel est le prétexte d'Antoine ? | L'école des enfants | Le prix de la maison | Le climat breton | La santé de sa mère
+? Que découvre-t-il ? | Les enfants sont déjà d'accord | La maison est vendue | Claire a déjà signé | L'école ferme
+? Quel est le ton de « comme de juste » ? | Ironique | Sincère | Menaçant | Neutre
+?v « Tergiverser » signifie hésiter pour gagner du temps. | V
+?v Antoine n'avait jamais parlé de la Bretagne. | F

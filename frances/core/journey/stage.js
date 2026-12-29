@@ -207,7 +207,7 @@ export function stage({ C, M, items, test = false, engine, onEnd, onQuit, lesson
       const box = h("div", { class: "j-text" }, it.lines.map((l) => h("p", { lang: "es", onclick: () => speak(l.es) }, l.es, h("span", { lang: "fr" }, l.fr))));
       const t = h("button", { class: "j-tx", type: "button", onclick: () => { fr = !fr; box.classList.toggle("open", fr); t.textContent = fr ? "Ocultar la traducción" : "Mostrar la traducción"; } }, "Mostrar la traducción");
       fill(play, h("p", { class: "j-ask" }, "Leé el texto. Tocá una frase para escucharla."), h("h2", { class: "j-title", lang: "es" }, it.h), box);
-      footer(go("J'ai lu", pass), t);
+      footer(go("Ya lo leí", pass), t);
     },
   };
 

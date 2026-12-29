@@ -24,7 +24,7 @@ export async function createPath(C) {
     parts[`${p.id}/2`] = { p, xs: rest, cards: [] };
     return [
       { id: `${p.id}/1`, lvl: p.level, title: p.fr, sub: p.es, lesson: `/grammar/lecon/${p.id}` },
-      { id: `${p.id}/2`, lvl: p.level, title: `${p.fr}: te toca`, sub: `${rest.length} exercices`, lesson: `/grammar/lecon/${p.id}` },
+      { id: `${p.id}/2`, lvl: p.level, title: `${p.fr}: te toca`, sub: `${rest.length} ejercicios`, lesson: `/grammar/lecon/${p.id}` },
     ];
   });
 

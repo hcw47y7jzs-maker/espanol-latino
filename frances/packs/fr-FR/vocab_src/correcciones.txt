@@ -836,3 +836,8 @@ asseoir | sentar
 occuper | ocupar
 arranger | arreglar
 raconter | contar
+enfuir | escaparse | Siempre con *se*: *il s'est enfui*.
+moquer | burlarse | Siempre con *se*: *se moquer de quelqu'un*.
+dépêcher | apurarse | Casi siempre con *se*: *Dépêche-toi !*, ¡apurate!
+méfier | desconfiar | Siempre con *se*: *se méfier de*.
+évanouir | desmayarse | Siempre con *se*: *elle s'est évanouie*.

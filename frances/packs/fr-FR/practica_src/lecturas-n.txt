@@ -1,0 +1,280 @@
+# Lecturas nuevas: la vida en Francia
+# ## id | título francés | título español | tipo ; > frase francesa | traducción ; ? pregunta | buena | malas ; ?v afirmación | V o F
+
+## a1-l1 | Je m'appelle Lucía | Me llamo Lucía | présentation
+> Bonjour, je m'appelle Lucía et j'ai vingt-six ans. | Hola, me llamo Lucía y tengo veintiséis años.
+> Je suis argentine, je viens de Salta. | Soy argentina, vengo de Salta.
+> J'habite à Lille depuis un mois. | Vivo en Lille desde hace un mes.
+> Je travaille dans un café le matin et j'étudie le français l'après-midi. | Trabajo en un café a la mañana y estudio francés a la tarde.
+> Ma voisine s'appelle Claire ; elle est très gentille. | Mi vecina se llama Claire; es muy amable.
+> Le dimanche, on mange ensemble et on parle beaucoup. | Los domingos comemos juntas y hablamos mucho.
+? ¿Cuántos años tiene Lucía? | 26 | 16 | 36 | 20
+? ¿Desde cuándo vive en Lille? | Desde hace un mes | Desde hace un año | Desde hace una semana | Desde siempre
+? ¿Dónde trabaja? | En un café | En una escuela | En una panadería | En su casa
+? ¿Qué hace los domingos? | Come con su vecina | Trabaja en el café | Estudia francés | Viaja a París
+?v Lucía es de Buenos Aires. | F
+?v Claire es la vecina de Lucía. | V
+
+## a1-l2 | La boulangerie de ma rue | La panadería de mi calle | description
+> Dans ma rue, il y a une petite boulangerie. | En mi calle hay una panadería chica.
+> Elle ouvre à sept heures et ferme à vingt heures. | Abre a las siete y cierra a las veinte.
+> Le lundi, elle est fermée. | Los lunes está cerrada.
+> Le matin, j'achète une baguette et deux croissants. | A la mañana compro una baguette y dos medialunas.
+> La baguette coûte un euro vingt. | La baguette cuesta un euro con veinte.
+> La boulangère dit toujours : « Bonjour ! Et avec ceci ? » | La panadera dice siempre: « ¡Buen día! ¿Algo más? »
+? ¿A qué hora abre la panadería? | A las 7 | A las 8 | A las 6 | A las 20
+? ¿Qué día está cerrada? | El lunes | El domingo | El sábado | Ningún día
+? ¿Qué compra a la mañana? | Una baguette y dos medialunas | Dos baguettes | Un café y una medialuna | Una torta
+? ¿Cuánto cuesta la baguette? | 1,20 € | 2,10 € | 1,12 € | 20 €
+?v « Et avec ceci ? » quiere decir « ¿algo más? ». | V
+?v La panadería es muy grande. | F
+
+## a1-l3 | Un message de Thomas | Un mensaje de Thomas | message
+> Salut Martín, ça va ? | Hola Martín, ¿cómo andás?
+> Samedi, c'est mon anniversaire et je fais une fête chez moi. | El sábado es mi cumpleaños y hago una fiesta en casa.
+> J'habite au 12, rue des Lilas, au troisième étage. | Vivo en la calle des Lilas 12, tercer piso.
+> Tu peux venir à partir de vingt heures. | Podés venir a partir de las veinte.
+> Apporte quelque chose à boire, moi je fais des crêpes. | Traé algo para tomar, yo hago panqueques.
+> À samedi ! | ¡Nos vemos el sábado!
+? ¿Qué festeja Thomas? | Su cumpleaños | Un casamiento | Su departamento nuevo | El Año Nuevo
+? ¿En qué piso vive? | En el tercero | En el segundo | En el décimo segundo | En la planta baja
+? ¿Qué tiene que llevar Martín? | Algo para tomar | Panqueques | Un regalo caro | Una silla
+? ¿A partir de qué hora empieza? | A las 20 | A las 12 | A las 22 | A las 18
+?v Thomas cocina panqueques. | V
+?v La fiesta es en un restaurante. | F
+
+## a2-l1 | La galette des rois | La rosca de reyes francesa | traditions
+> En janvier, les Français mangent la galette des rois. | En enero, los franceses comen la « galette des rois ».
+> C'est un gâteau rond, avec une crème aux amandes à l'intérieur. | Es una torta redonda, con una crema de almendras adentro.
+> On cache une petite figurine dedans : la fève. | Se esconde adentro una figurita: la « fève ».
+> Le plus jeune se met sous la table et dit à qui va chaque part. | El más chico se mete debajo de la mesa y dice para quién es cada porción.
+> Celui qui trouve la fève devient le roi et porte une couronne en papier. | El que encuentra la figurita es el rey y se pone una corona de papel.
+> Dans le sud de la France, on préfère une brioche avec des fruits confits. | En el sur de Francia prefieren un pan dulce con frutas abrillantadas.
+> Attention à vos dents ! | ¡Cuidado con los dientes!
+? ¿Cuándo se come la galette? | En enero | En diciembre | En Pascua | Todo el año
+? ¿Qué hay adentro? | Crema de almendras y una figurita | Dulce de leche | Chocolate y una moneda | Manzanas
+? ¿Qué hace el más chico? | Se mete debajo de la mesa | Corta la torta | Se pone la corona | Come primero
+? ¿Qué se come en el sur? | Un pan dulce con frutas | La misma torta | Una tarta salada | Nada especial
+?v El que encuentra la figurita paga la cuenta. | F
+?v La corona es de papel. | V
+
+## a2-l2 | Une journée au Mont-Saint-Michel | Un día en el Mont-Saint-Michel | récit
+> Samedi dernier, nous sommes allés au Mont-Saint-Michel. | El sábado pasado fuimos al Mont-Saint-Michel.
+> On est partis de Rennes en bus, vers neuf heures. | Salimos de Rennes en colectivo, a eso de las nueve.
+> Quand on est arrivés, la mer était très loin. | Cuando llegamos, el mar estaba muy lejos.
+> On a monté beaucoup de marches jusqu'à l'abbaye. | Subimos muchos escalones hasta la abadía.
+> À midi, on a mangé une omelette, mais c'était trop cher. | Al mediodía comimos una omelette, pero era demasiado cara.
+> L'après-midi, la mer est remontée très vite autour du mont. | A la tarde, el mar volvió a subir muy rápido alrededor del monte.
+> C'était magnifique : j'ai pris au moins cent photos. | Era una maravilla: saqué por lo menos cien fotos.
+? ¿Cómo viajaron? | En colectivo | En tren | En auto | En barco
+? ¿Cómo estaba el mar a la llegada? | Muy lejos | Muy alto | Congelado | Muy cerca
+? ¿Qué problema tuvo el almuerzo? | Era demasiado caro | Estaba frío | No había lugar | Era muy poco
+? ¿Qué pasó a la tarde? | El mar subió rápido | Empezó a nevar | Perdieron el colectivo | Cerró la abadía
+?v Hay que subir muchos escalones para llegar a la abadía. | V
+?v No sacó ninguna foto. | F
+
+## a2-l3 | Cherche colocataire | Se busca compañero de departamento | annonce
+> Nous sommes deux étudiantes et nous cherchons un ou une colocataire à Nantes. | Somos dos estudiantes y buscamos un compañero o una compañera de departamento en Nantes.
+> L'appartement est clair, au quatrième étage sans ascenseur. | El departamento es luminoso, en el cuarto piso sin ascensor.
+> La chambre fait douze mètres carrés et donne sur une cour calme. | La pieza tiene doce metros cuadrados y da a un patio tranquilo.
+> Le loyer est de quatre cents euros par mois, charges comprises. | El alquiler es de cuatrocientos euros por mes, expensas incluidas.
+> Il y a une grande cuisine, mais pas de lave-vaisselle : chacun lave ses assiettes ! | Hay una cocina grande, pero no hay lavavajillas: ¡cada uno lava sus platos!
+> Nous aimons cuisiner et regarder des films, mais on se couche tôt en semaine. | Nos gusta cocinar y ver películas, pero en la semana nos acostamos temprano.
+> Si tu es intéressé, écris-nous quelques lignes pour te présenter. | Si te interesa, escribinos unas líneas para presentarte.
+? ¿Quiénes buscan? | Dos estudiantes | Una familia | Un dueño | Tres amigos
+? ¿Cuánto sale por mes, con expensas? | 400 € | 412 € | 4 000 € | 140 €
+? ¿Qué falta en la cocina? | Un lavavajillas | Una heladera | Una mesa | Un horno
+? ¿Qué hay que hacer si a uno le interesa? | Escribir para presentarse | Llamar a la noche | Pasar a cualquier hora | Pagar por adelantado
+?v Hay ascensor. | F
+?v En la semana se acuestan temprano. | V
+
+## b1-l1 | Faire la bise : mode d'emploi | Saludar con un beso: instrucciones | chronique
+> Quand je suis arrivé en France, je croyais savoir faire la bise : en Argentine, on en fait une à tout le monde. | Cuando llegué a Francia, creía saber saludar con un beso: en Argentina le damos uno a todo el mundo.
+> Mon premier jour à Montpellier, j'ai donc embrassé une collègue une fois, et je me suis retourné. | Mi primer día en Montpellier le di entonces un beso a una compañera, y me di vuelta.
+> Elle est restée la joue tendue, dans le vide. | Ella se quedó con la cara estirada, en el aire.
+> Là-bas, c'est trois ! | ¡Allá son tres!
+> À Paris, c'est plutôt deux ; ailleurs, quatre. | En París son más bien dos; en otros lados, cuatro.
+> Et on ne commence pas partout par la même joue. | Y no en todos lados se empieza por la misma mejilla.
+> Avec un chef ou un inconnu, il vaut mieux serrer la main ou dire simplement bonjour. | Con un jefe o un desconocido, más vale dar la mano o decir simplemente buen día.
+> Mon conseil : attends une seconde et regarde ce que fait l'autre. | Mi consejo: esperá un segundo y mirá qué hace el otro.
+? Qu'est-ce que le narrateur croyait savoir ? | Faire la bise | Parler français | Cuisiner | Trouver du travail
+? Pourquoi sa collègue est-elle restée « la joue tendue » ? | Il n'a fait qu'une bise au lieu de trois | Elle avait mal aux dents | Il lui a serré la main | Elle ne l'aimait pas
+? Que faut-il faire avec un chef ? | Serrer la main ou dire bonjour | Faire quatre bises | Ne rien dire | Le tutoyer
+? Quel est son conseil ? | Observer l'autre avant d'agir | Toujours en faire trois | Refuser la bise | Commencer par la gauche
+?v Le nombre de bises change selon les régions. | V
+?v Tout le monde commence par la même joue. | F
+
+## b1-l2 | Mes premières vendanges | Mi primera vendimia | témoignage
+> En septembre, j'ai travaillé deux semaines dans un vignoble près de Bordeaux. | En septiembre trabajé dos semanas en un viñedo cerca de Burdeos.
+> On commençait à sept heures et demie, quand il faisait encore frais. | Empezábamos a las siete y media, cuando todavía estaba fresco.
+> Le premier soir, j'avais tellement mal au dos que je ne pouvais plus me baisser. | La primera noche me dolía tanto la espalda que no podía agacharme más.
+> Les autres rigolaient : « Demain, ce sera pire ; après, tu ne sentiras plus rien. » | Los otros se reían: « Mañana va a ser peor; después no vas a sentir más nada. »
+> Ils avaient raison. | Tenían razón.
+> À midi, on mangeait tous ensemble sous les arbres, et chacun racontait sa vie. | Al mediodía comíamos todos juntos bajo los árboles, y cada uno contaba su vida.
+> J'ai appris plus de français en deux semaines qu'en six mois de cours. | Aprendí más francés en dos semanas que en seis meses de clase.
+> Le dernier jour, le patron a ouvert de bonnes bouteilles et on a dansé jusqu'à minuit. | El último día el patrón abrió buenas botellas y bailamos hasta medianoche.
+? Où le narrateur a-t-il travaillé ? | Dans un vignoble | Dans un restaurant | Dans une école | Dans une ferme de montagne
+? De quoi souffrait-il le premier soir ? | Du dos | De la tête | Des dents | Du froid
+? Qu'est-ce qui l'a surtout aidé à apprendre le français ? | Les conversations avec les autres | Un professeur | Une application | La télévision
+? Que s'est-il passé le dernier jour ? | Une fête | Une dispute | Un orage | Un accident
+?v Les collègues lui ont dit que le deuxième jour serait plus facile. | F
+?v Ils déjeunaient dehors. | V
+
+## b1-l3 | Demain, grève | Mañana, paro | information
+> Les syndicats du transport appellent à la grève demain, mardi. | Los sindicatos del transporte llaman al paro mañana, martes.
+> Dans la région, un train sur trois circulera seulement. | En la región va a circular solo un tren de cada tres.
+> Le métro fonctionnera normalement le matin, mais il y aura moins de rames l'après-midi. | El subte va a funcionar normalmente a la mañana, pero va a haber menos formaciones a la tarde.
+> La compagnie conseille aux voyageurs de reporter leur déplacement s'ils le peuvent. | La empresa les aconseja a los pasajeros postergar el viaje si pueden.
+> Les billets seront remboursés sans frais jusqu'à vendredi. | Los pasajes se van a devolver sin cargo hasta el viernes.
+> Les grévistes demandent de meilleurs horaires et davantage de personnel. | Los que hacen paro piden mejores horarios y más personal.
+> Une manifestation partira de la gare à quatorze heures. | Una marcha va a salir de la estación a las catorce.
+? Combien de trains circuleront ? | Un sur trois | Deux sur trois | Aucun | Tous
+? Quand le métro sera-t-il perturbé ? | L'après-midi | Le matin | Toute la semaine | Jamais
+? Que conseille la compagnie ? | De voyager un autre jour si possible | De venir plus tôt | De prendre l'avion | De manifester
+? Que veulent les grévistes ? | De meilleurs horaires et plus de collègues | Des billets gratuits | Moins de trains | Un nouveau métro
+?v On peut se faire rembourser son billet. | V
+?v La manifestation part à midi. | F
+
+## b2-l1 | De Toulouse à la Patagonie | De Toulouse a la Patagonia | histoire
+> Dans les années 1920, des avions fragiles décollaient de Toulouse avec, à bord, quelques sacs de lettres. | En los años veinte, aviones frágiles despegaban de Toulouse llevando a bordo unas bolsas de cartas.
+> Les pilotes de l'Aéropostale traversaient l'Espagne, longeaient l'Afrique, puis rejoignaient l'Amérique du Sud. | Los pilotos de la Aéropostale cruzaban España, bordeaban África y después llegaban a América del Sur.
+> Parmi eux se trouvait un jeune homme qui aimait autant écrire que voler : Antoine de Saint-Exupéry. | Entre ellos había un joven al que le gustaba tanto escribir como volar: Antoine de Saint-Exupéry.
+> Nommé à Buenos Aires en 1929, il organisa les lignes vers la Patagonie, où le vent était capable d'immobiliser un avion en plein ciel. | Destinado a Buenos Aires en 1929, organizó las líneas hacia la Patagonia, donde el viento era capaz de dejar quieto un avión en pleno cielo.
+> Son ami Guillaumet s'écrasa un hiver dans les Andes et marcha plusieurs jours dans la neige avant d'être sauvé. | Su amigo Guillaumet se estrelló un invierno en los Andes y caminó varios días en la nieve antes de ser rescatado.
+> De cette expérience argentine est né un roman, « Vol de nuit », bien avant « Le Petit Prince ». | De esa experiencia argentina nació una novela, « Vuelo nocturno », mucho antes de « El Principito ».
+> Aujourd'hui, à Toulouse, la piste d'où partaient ces avions est devenue un quartier et un lieu de mémoire. | Hoy, en Toulouse, la pista de donde salían esos aviones se convirtió en un barrio y en un lugar de memoria.
+> Peu de gens savent qu'une partie de l'histoire de la Patagonie s'est écrite là-bas. | Poca gente sabe que una parte de la historia de la Patagonia se escribió allá.
+? Que transportaient ces avions ? | Du courrier | Des touristes | Des armes | Du vin
+? Quel était le rôle de Saint-Exupéry à Buenos Aires ? | Organiser les lignes vers la Patagonie | Enseigner le français | Construire des avions | Écrire pour un journal
+? Qu'est-il arrivé à Guillaumet ? | Il s'est écrasé dans les Andes et a survécu | Il a disparu en mer | Il est devenu écrivain | Il a quitté l'Aéropostale
+? Quel livre est lié à cette période ? | Vol de nuit | Le Petit Prince | Les Misérables | L'Étranger
+?v Le vent de Patagonie posait un vrai problème aux pilotes. | V
+?v « Le Petit Prince » a été écrit avant « Vol de nuit ». | F
+
+## b2-l2 | Trois mois sans voiture | Tres meses sin auto | article
+> Quand le garagiste lui a annoncé le prix de la réparation, Nadia a décidé de tenter l'expérience : vivre sans voiture. | Cuando el mecánico le dijo el precio del arreglo, Nadia decidió hacer la prueba: vivir sin auto.
+> Elle habite pourtant à la campagne, à onze kilomètres de Dijon, où les bus sont rares. | Sin embargo vive en el campo, a once kilómetros de Dijon, donde los colectivos son pocos.
+> Les premières semaines ont été pénibles : il fallait tout prévoir, jusqu'au moindre paquet de farine. | Las primeras semanas fueron duras: había que prever todo, hasta el más mínimo paquete de harina.
+> Puis elle s'est acheté un vélo électrique d'occasion et a commencé à partager des trajets avec ses voisins. | Después se compró una bicicleta eléctrica usada y empezó a compartir viajes con sus vecinos.
+> À sa grande surprise, elle a découvert des gens qu'elle croisait depuis dix ans sans leur parler. | Para su gran sorpresa, descubrió a gente que se cruzaba desde hacía diez años sin hablarle.
+> Le bilan financier est clair : elle a économisé près de trois cents euros par mois. | El balance económico es claro: ahorró cerca de trescientos euros por mes.
+> Elle reconnaît toutefois que, sans l'aide des autres, elle aurait abandonné au bout de quinze jours. | Reconoce, sin embargo, que sin la ayuda de los demás habría abandonado a los quince días.
+> Et l'hiver ? « On verra bien », répond-elle en riant. | ¿Y el invierno? « Ya veremos », contesta riéndose.
+? Pourquoi Nadia a-t-elle commencé cette expérience ? | La réparation coûtait trop cher | Elle avait perdu son permis | Elle a déménagé en ville | On lui a volé sa voiture
+? Qu'est-ce qui était difficile au début ? | Il fallait tout organiser à l'avance | Le vélo était en panne | Ses voisins se moquaient | Il neigeait
+? Quel a été l'effet inattendu ? | Elle a fait connaissance avec ses voisins | Elle a perdu son travail | Elle a grossi | Elle a acheté une autre voiture
+? Que dit-elle de l'aide des autres ? | Sans elle, elle aurait abandonné | Elle était inutile | Elle l'a payée cher | Elle l'a refusée
+?v Nadia vit en plein centre de Dijon. | F
+?v Elle a acheté un vélo neuf. | F
+
+## b2-l3 | Critique : une table à Lyon | Crítica: una mesa en Lyon | critique
+> Derrière une façade qui ne paie pas de mine se cache l'un des bouchons les plus sincères de la ville. | Detrás de una fachada que no dice nada se esconde uno de los « bouchons » más sinceros de la ciudad.
+> On y mange coude à coude, sur des nappes à carreaux, une cuisine que nos grands-mères auraient approuvée. | Se come codo a codo, sobre manteles a cuadros, una cocina que nuestras abuelas habrían aprobado.
+> Les quenelles, légères comme un nuage, justifient à elles seules le déplacement. | Las « quenelles », livianas como una nube, justifican por sí solas el viaje.
+> On regrettera en revanche que la carte des desserts se réduise à trois propositions sans grande imagination. | Es de lamentar, en cambio, que la carta de postres se reduzca a tres propuestas sin mucha imaginación.
+> Le service, tutoiement compris, est aussi rapide que bourru ; les âmes sensibles s'abstiendront. | El servicio, tuteo incluido, es tan rápido como tosco; que los sensibles se abstengan.
+> Quant à l'addition, elle reste raisonnable pour le quartier, à condition de résister à la carte des vins. | En cuanto a la cuenta, es razonable para el barrio, siempre que uno resista a la carta de vinos.
+> Il est indispensable de réserver, surtout le vendredi. | Es indispensable reservar, sobre todo los viernes.
+> En somme, une adresse où l'on sort de table un peu lourd, mais franchement heureux. | En suma, un lugar del que uno sale un poco pesado, pero francamente feliz.
+? Que pense le critique des quenelles ? | Elles sont excellentes | Elles sont trop lourdes | Elles sont trop chères | Il ne les a pas goûtées
+? Que regrette-t-il ? | Le peu de choix de desserts | Le bruit | Le prix des plats | La décoration moderne
+? Comment est le service ? | Rapide mais un peu brusque | Lent et poli | Absent | Très cérémonieux
+? Que peut faire monter l'addition ? | Le vin | Le pain | L'eau | Le café
+?v « Qui ne paie pas de mine » veut dire que l'endroit n'a pas l'air remarquable. | V
+?v Le critique déconseille cette adresse. | F
+
+## c1-l1 | L'heure du déjeuner | La hora del almuerzo | essai
+> Il est midi et demi, et la France se met à table. | Son las doce y media, y Francia se sienta a la mesa.
+> L'étranger qui l'ignore s'en aperçoit à ses dépens : magasins clos, bureaux muets, téléphones qui sonnent dans le vide. | El extranjero que lo ignora se da cuenta a su propia costa: negocios cerrados, oficinas mudas, teléfonos que suenan en el vacío.
+> On aurait tort d'y voir de la paresse ; il s'agit plutôt d'un accord tacite sur ce qui mérite d'être interrompu. | Sería un error ver ahí pereza; se trata más bien de un acuerdo tácito sobre lo que merece ser interrumpido.
+> Manger seul devant son écran, chose banale ailleurs, passe encore ici pour une forme de tristesse. | Comer solo frente a la pantalla, cosa común en otros lados, todavía pasa acá por una forma de tristeza.
+> À table, on parle surtout de ce que l'on mange, de ce que l'on a mangé, et de ce que l'on mangera. | En la mesa se habla sobre todo de lo que se come, de lo que se comió y de lo que se va a comer.
+> Certes, le sandwich gagne du terrain, et la pause s'est raccourcie de moitié en quelques décennies. | Es cierto que el sándwich gana terreno, y que la pausa se redujo a la mitad en unas décadas.
+> Il n'empêche que nul ne songerait à convoquer une réunion à treize heures sans s'en excuser longuement. | Aun así, a nadie se le ocurriría convocar una reunión a las trece sin pedir disculpas largamente.
+> Peut-être une société se juge-t-elle moins à ce qu'elle produit qu'à ce qu'elle refuse de sacrifier. | Quizás una sociedad se juzgue menos por lo que produce que por lo que se niega a sacrificar.
+? Selon l'auteur, que révèle la pause déjeuner ? | Un accord sur ce qui compte | La paresse des Français | Un problème économique | L'influence de l'étranger
+? Comment est perçu le fait de manger seul devant un écran ? | Comme quelque chose de triste | Comme un luxe | Comme un signe d'efficacité | Comme une obligation
+? Quelle évolution l'auteur reconnaît-il ? | La pause est devenue plus courte | On mange plus tard | Les restaurants ferment | On parle moins de politique
+? Que signifie « à ses dépens » ? | En en subissant les conséquences | Avec son argent | Avec plaisir | Sans le savoir
+?v « Il n'empêche que » introduit une opposition à ce qui précède. | V
+?v Il est normal d'organiser une réunion à 13 heures sans rien dire. | F
+
+## c1-l2 | L'accent des autres | El acento de los otros | essai
+> « Vous avez un petit accent, vous venez d'où ? » | « Tiene un acentito, ¿de dónde viene? »
+> La question, posée sans malice dix fois par semaine, finit par peser. | La pregunta, hecha sin mala intención diez veces por semana, termina pesando.
+> Car l'accent, en France, n'est jamais tout à fait neutre : il situe, il classe, parfois il condamne. | Porque el acento, en Francia, nunca es del todo neutro: ubica, clasifica, a veces condena.
+> Longtemps, les journalistes venus de Toulouse ou de Marseille ont dû gommer le leur pour passer à l'antenne. | Durante mucho tiempo, los periodistas que venían de Toulouse o de Marsella tuvieron que borrar el suyo para salir al aire.
+> On parle désormais de « glottophobie » pour désigner cette discrimination par la manière de parler. | Hoy se habla de « glotofobia » para nombrar esa discriminación por la manera de hablar.
+> Quant à moi, j'ai cessé de vouloir effacer le mien. | En cuanto a mí, dejé de querer borrar el mío.
+> Il porte les montagnes de Salta, la voix de ma mère et quelques r obstinés. | Lleva los cerros de Salta, la voz de mi mamá y algunas erres obstinadas.
+> Qu'on me comprenne suffit ; qu'on m'entende venir de quelque part, tant mieux. | Con que me entiendan alcanza; que se note que vengo de algún lado, mejor.
+? Pourquoi la question du début finit-elle par peser ? | Parce qu'elle revient sans cesse | Parce qu'elle est méchante | Parce que l'auteur ne la comprend pas | Parce qu'elle est illégale
+? Qu'ont dû faire certains journalistes ? | Cacher leur accent régional | Apprendre l'espagnol | Quitter la France | Parler plus fort
+? Que désigne la « glottophobie » ? | Le rejet de quelqu'un pour sa façon de parler | La peur de parler en public | Une maladie de la gorge | L'amour des langues
+? Quelle est la position finale de l'auteur ? | Il assume son accent | Il prend des cours pour l'effacer | Il ne parle plus | Il a honte de Salta
+?v D'après le texte, l'accent est toujours perçu comme neutre. | F
+?v L'auteur associe son accent à la voix de sa mère. | V
+
+## c1-l3 | Lettre de motivation | Carta de presentación | lettre formelle
+> Madame, Monsieur, | De mi mayor consideración:
+> Votre annonce pour un poste d'accueil bilingue à l'office de tourisme d'Annecy a retenu toute mon attention. | Su aviso para un puesto de recepción bilingüe en la oficina de turismo de Annecy me llamó mucho la atención.
+> Titulaire d'un diplôme de tourisme de l'université de Salta, j'ai accompagné pendant quatre ans des groupes de voyageurs francophones. | Con un título en turismo de la universidad de Salta, acompañé durante cuatro años a grupos de viajeros francófonos.
+> Cette expérience m'a appris à garder mon calme lorsque rien ne se passe comme prévu, ce qui, en montagne, arrive plus souvent qu'on ne le croit. | Esa experiencia me enseñó a mantener la calma cuando nada sale como estaba previsto, cosa que en la montaña pasa más seguido de lo que se cree.
+> Outre l'espagnol, ma langue maternelle, je parle couramment français et anglais. | Además del español, mi lengua materna, hablo con fluidez francés e inglés.
+> Disponible dès le premier avril, je serais heureuse de vous exposer mes motivations au cours d'un entretien. | Con disponibilidad a partir del primero de abril, me encantaría exponerle mis motivaciones en una entrevista.
+> Vous trouverez ci-joint mon curriculum vitæ ainsi que deux lettres de recommandation. | Adjunto mi currículum y dos cartas de recomendación.
+> Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées. | Saludo a usted atentamente.
+? Quel poste est proposé ? | Accueil bilingue à l'office de tourisme | Guide de haute montagne | Professeure d'espagnol | Directrice d'hôtel
+? Quelle qualité met-elle en avant ? | Le calme face aux imprévus | La rapidité | La force physique | La discrétion
+? À partir de quand est-elle libre ? | Le 1er avril | Le 1er mai | Immédiatement | L'année prochaine
+? Que joint-elle à sa lettre ? | Un CV et deux recommandations | Une photo | Son passeport | Un diplôme traduit
+?v « Outre l'espagnol » signifie « sauf l'espagnol ». | F
+?v La candidate a déjà travaillé avec des francophones. | V
+
+## c2-l1 | Le Paris qui n'existe pas | El París que no existe | essai
+> Il est des villes que l'on a tant rêvées qu'on ne les visite jamais tout à fait. | Hay ciudades que uno soñó tanto que nunca las visita del todo.
+> Paris est de celles-là : le voyageur débarque gare du Nord avec, dans ses bagages, une autre ville, faite de films, de chansons et de cartes postales. | París es una de ellas: el viajero baja en la Gare du Nord llevando en las valijas otra ciudad, hecha de películas, canciones y postales.
+> Que la vraie soit bruyante, chère et parfois revêche, il le découvre dès le premier couloir de métro. | Que la verdadera sea ruidosa, cara y a veces arisca, lo descubre en el primer pasillo del subte.
+> Les uns s'en offusquent ; d'autres, plus sages, laissent les deux villes se superposer. | Unos se ofenden; otros, más sabios, dejan que las dos ciudades se superpongan.
+> Car il suffit d'une pluie fine sur les toits de zinc, d'un accordéon qui n'aurait pas dû se trouver là, pour que l'imaginaire reprenne ses droits. | Porque alcanza con una llovizna sobre los techos de zinc, con un acordeón que no tendría que estar ahí, para que la imaginación recupere lo suyo.
+> Les Parisiens, eux, feignent de l'ignorer, tout en prenant, le soir, le pont qui rallonge. | Los parisinos, por su parte, fingen no saberlo, mientras toman, a la noche, el puente que queda más lejos.
+> Ce détour de cinq minutes, que nul n'avoue, en dit plus long que tous les guides. | Ese desvío de cinco minutos, que nadie confiesa, dice más que todas las guías.
+> On n'habite pas une ville ; on négocie, chaque jour, avec le rêve qu'on en avait. | Uno no habita una ciudad; negocia, cada día, con el sueño que tenía de ella.
+? Que transporte le voyageur « dans ses bagages » ? | Une image rêvée de Paris | Trop de vêtements | Des livres de cuisine | Une carte du métro
+? Que font les voyageurs « plus sages » ? | Ils acceptent que rêve et réalité coexistent | Ils repartent aussitôt | Ils se plaignent | Ils n'utilisent que les guides
+? Que révèle le détour des Parisiens ? | Un attachement qu'ils n'avouent pas | Leur mauvais sens de l'orientation | Leur goût du sport | La fermeture d'un pont
+? Quelle est la thèse finale ? | Vivre dans une ville, c'est composer avec l'idée qu'on s'en faisait | Paris est une ville décevante | Il faut éviter les capitales | Les guides mentent
+?v « Il est des villes » équivaut à « il y a des villes », dans un registre soutenu. | V
+?v L'auteur conseille de renoncer au Paris imaginaire. | F
+
+## c2-l2 | La fenêtre d'en face | La ventana de enfrente | fiction
+> Ce soir-là, comme tous les soirs, la lumière s'alluma chez la voisine à huit heures moins dix. | Esa noche, como todas las noches, la luz se encendió en lo de la vecina a las ocho menos diez.
+> Marc posa son livre ; il eût été bien incapable de dire ce qu'il venait de lire. | Marc apoyó el libro; habría sido incapaz de decir qué acababa de leer.
+> Elle mit la table pour deux, ainsi qu'elle le faisait depuis l'automne, et personne ne vint. | Ella puso la mesa para dos, como hacía desde el otoño, y no vino nadie.
+> Il se surprit à compter les minutes, à en vouloir à cet inconnu qui ne sonnait pas. | Se sorprendió contando los minutos, enojado con ese desconocido que no tocaba el timbre.
+> Puis elle leva les yeux, non vers la porte, mais vers lui, et, d'un geste tranquille, désigna la seconde chaise. | Entonces ella levantó los ojos, no hacia la puerta sino hacia él, y con un gesto tranquilo señaló la segunda silla.
+> Il recula d'un pas, éteignit la lampe, comme si l'obscurité pouvait encore le protéger. | Él dio un paso atrás, apagó la lámpara, como si la oscuridad todavía pudiera protegerlo.
+> Dans la vitre noire, il ne vit plus que son propre reflet, une serviette à la main. | En el vidrio negro solo vio su propio reflejo, con una servilleta en la mano.
+> En bas, quelqu'un traversait déjà la rue. | Abajo, alguien ya estaba cruzando la calle.
+? Que fait la voisine depuis l'automne ? | Elle met la table pour deux | Elle part en voyage | Elle ferme les volets | Elle lit à la fenêtre
+? À qui la seconde chaise est-elle destinée ? | À Marc | À un frère | À un inconnu en retard | À personne
+? Que ressent Marc quand elle le regarde ? | De la peur d'être découvert | De la colère | De l'indifférence | De l'ennui
+? Que suggère la dernière phrase ? | Que Marc est peut-être en train d'y aller | Que la voisine déménage | Qu'il pleut | Que la rue est vide
+?v « Il eût été incapable » équivaut à « il aurait été incapable ». | V
+?v Marc a retenu l'essentiel de sa lecture. | F
+
+## c2-l3 | Faut-il brûler l'orthographe ? | ¿Hay que quemar la ortografía? | débat
+> Tous les dix ans, la France se déchire pour un accent circonflexe. | Cada diez años, Francia se desgarra por un acento circunflejo.
+> Les partisans d'une réforme font valoir que l'orthographe actuelle doit davantage au hasard des imprimeurs qu'à la logique. | Los partidarios de una reforma sostienen que la ortografía actual le debe más al azar de los impresores que a la lógica.
+> Leurs adversaires rétorquent qu'on ne simplifie pas une cathédrale parce qu'elle a trop de marches. | Sus adversarios replican que no se simplifica una catedral porque tenga demasiados escalones.
+> L'image est belle ; elle est aussi commode, car elle dispense de répondre. | La imagen es linda; también es cómoda, porque evita contestar.
+> On oublie que Voltaire écrivait autrement que Molière, et que nul n'en est mort. | Se olvida que Voltaire escribía distinto que Molière, y que nadie se murió por eso.
+> On oublie surtout que la dictée, sous couvert d'égalité, a longtemps servi à trier les enfants. | Se olvida sobre todo que el dictado, con el pretexto de la igualdad, sirvió durante mucho tiempo para separar a los chicos.
+> Faut-il pour autant tout jeter ? Certes non. | ¿Hay que tirar todo por eso? Claro que no.
+> Mais une langue qui n'ose plus bouger ressemble moins à un monument qu'à un gisant. | Pero una lengua que ya no se anima a moverse se parece menos a un monumento que a una estatua yacente.
+? Quel est l'argument des réformateurs ? | L'orthographe actuelle n'est pas si logique | L'orthographe est sacrée | Il faut écrire en anglais | Les imprimeurs coûtent cher
+? Que reproche l'auteur à l'image de la cathédrale ? | D'éviter le vrai débat | D'être laide | D'être trop religieuse | D'être mal écrite
+? Quel rôle social a joué la dictée ? | Elle a servi à sélectionner les enfants | Elle a rendu tout le monde égal | Elle a disparu au XIXe siècle | Elle a aidé les imprimeurs
+? Quelle est la position de l'auteur ? | Favorable à une évolution mesurée | Favorable à tout supprimer | Opposé à tout changement | Indifférent
+?v « Sous couvert de » signifie « sous prétexte de ». | V
+?v Pour l'auteur, Voltaire et Molière écrivaient de la même manière. | F

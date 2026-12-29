@@ -110,3 +110,19 @@ Les audios sont enregistrés gratuitement par GitHub avec la voix Piper `es_AR-d
 ## Licences
 
 Polices Alegreya et Alegreya Sans (Huerta Tipográfica) : SIL Open Font License, voir `assets/fonts/OFL.txt`.
+
+## La deuxième app : le français pour un Argentin (dossier `frances/`)
+
+**Adresse :** https://hcw47y7jzs-maker.github.io/espanol-latino/frances/
+
+Même moteur, progression séparée sur le téléphone, interface en espagnol d'Argentine, voyage de 24 villes de Lille à Paris.
+
+- `frances/core` et `frances/modules` sont **fabriqués** à partir de `core/` et `modules/` : ne jamais les modifier à la main.
+- `i18n/es.json` : traductions de l'interface ; `i18n/es.config.json` : adaptations ; `i18n/*.fr.js` : diagnostic de prononciation, consignes de correction et paysage propres au français.
+- `frances/packs/fr-FR` : le contenu. Dans ses données, `es` désigne la langue apprise (le français) et `fr` la langue de l'élève (l'espagnol).
+- Tout reconstruire : `sh tools/fr/build_all.sh` (il faut `acorn`, voir `ACORN_FROM` dans `tools/build_lang_app.mjs`, et les données Lexique et Lefff indiquées en haut de `tools/fr/*.py`).
+- Nouvelle version : `python3 tools/release.py frances`.
+- Voix : workflow « Audios français » (Piper, voix Siwis, CC BY 4.0).
+- Sources : Lexique 3.83 (CC BY-SA 4.0) pour les fréquences et la prononciation, Lefff pour les conjugaisons, Natural Earth pour la carte.
+
+Pour une autre langue : écrire un pack, une traduction d'interface dans `i18n/`, puis lancer `node tools/build_lang_app.mjs i18n/<langue>.config.json`.

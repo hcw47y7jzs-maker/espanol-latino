@@ -1,0 +1,309 @@
+# Preguntas de los textos retomados de la aplicación de español (Salta contada en francés). Mismo orden, buena respuesta primero.
+## a1-l2
+? ¿Qué día están en el mercado? | El domingo | El sábado | El lunes | El viernes
+? ¿Qué compra Martín? | Tomates y paltas | Queso y pan | Empanadas | Frutas secas
+? ¿Para qué compra empanadas el padre? | Para el almuerzo | Para la cena | Para una fiesta | Para su mamá
+? ¿Cuánto sale todo? | 8 000 pesos | 800 pesos | 18 000 pesos | 80 000 pesos
+?v Está lloviendo. | F
+?v Martín va al mercado con su papá. | V
+## a1-l5
+? ¿A qué hora cierra la biblioteca los martes? | A las 20 | A las 13 | A las 18 | A las 22
+? ¿Abre los domingos? | No | Sí, a la mañana | Sí, todo el día | Solo a la tarde
+? ¿Qué hace falta para llevarse libros? | Un documento | Plata | Una computadora | Una foto
+? ¿Qué hay en la sala de lectura? | Internet gratis | Un café | Juegos | Un comedor
+?v Los sábados abre a las 9. | V
+?v Internet se paga. | F
+## a1-l6
+? ¿Qué toma en el desayuno? | Mate y tostadas | Café y medialunas | Jugo de naranja | Nada
+? ¿Cómo va a la escuela? | En bicicleta | En colectivo | A pie | En auto
+? ¿De qué trabaja? | Es maestra | Es enfermera | Es estudiante | Es cocinera
+? ¿Qué hace a la noche? | Cena y mira una serie | Corrige cuadernos | Duerme la siesta | Va al cine
+?v Duerme la siesta al mediodía. | V
+?v Come en el comedor de la escuela. | F
+## a1-l7
+? ¿Cuándo es verano en Salta? | De diciembre a marzo | De junio a septiembre | En octubre | Todo el año
+? ¿Cómo es el invierno? | Seco y con sol | Lluvioso | Muy caluroso | Con nieve en la ciudad
+? ¿Dónde nieva a veces? | En la puna | En la ciudad | A la orilla del mar | En el parque
+? ¿Cuál es la mejor época para viajar? | Octubre | Enero | Julio | Marzo
+?v En verano llueve a la tarde. | V
+?v Las noches de invierno son cálidas. | F
+## a2-l1
+? ¿Cómo se corta la carne? | A cuchillo, en cubitos | Con la picadora | En rebanadas grandes | No se corta
+? ¿Qué condimentos se usan? | Comino, pimentón y sal | Pimienta y tomillo | Canela | Solo orégano
+? ¿Cuándo se agregan la papa y el huevo? | Cuando el relleno está frío | Al principio | Después del horno | Nunca
+? ¿Cuánto tiempo van al horno? | 15 minutos | 5 minutos | 45 minutos | 1 hora
+?v Las empanadas se cocinan al horno. | V
+?v Se comen frías con cerveza. | F
+## a2-l2
+? ¿Con quién fue Nico a Cafayate? | Con su novia | Con Mateo | Con sus padres | Solo
+? ¿Qué visitaron? | Dos bodegas | Un museo | Una iglesia | Una escuela
+? ¿Qué vieron en la Quebrada de las Conchas? | Formaciones rojas | Lagos azules | Nieve | Animales salvajes
+? ¿Qué le ofrece Nico a Mateo? | Una cama en su casa | Un viaje a Europa | Un trabajo | Vino
+?v Hace frío en Salta. | F
+?v Nico invita a Mateo a ir a Salta. | V
+## a2-l3
+? ¿Hasta qué altura sube el tren? | Más de 4 000 m | 1 000 m | 2 000 m | 8 000 m
+? ¿Qué es La Polvorilla? | Un viaducto | Un pueblo | Una montaña | Una estación
+? ¿Qué aconsejan contra el mal de altura? | Tomar mucha agua y comer poco | Correr | Dormir en el tren | Tomar vino
+? ¿Qué se ve durante el viaje? | Llamas y cardones | El mar | Bosques | Rascacielos
+?v En vacaciones se puede comprar el pasaje a último momento sin problema. | F
+?v Algunos pasajeros se sienten mal por la altura. | V
+## a2-l6
+? ¿Quién ceba el mate en una ronda? | Una sola persona | Cada uno para sí | El más joven | Nadie
+? ¿Qué hay que hacer cuando te dan el mate? | Tomarlo entero y devolverlo | Tomar la mitad | Pasarlo al de al lado | Dejarlo en la mesa
+? ¿Por qué no hay que mover la bombilla? | El mate se tapa | Quema | Es mala educación hablar | Se rompe
+? ¿Qué quiere decir « gracias » en una ronda? | Que no querés más | Que querés otro | Que está riquísimo | Que está muy caliente
+?v En el norte, algunos toman el mate con yuyos. | V
+?v El mate se toma solo, sin compartir. | F
+## b1-l2
+? Pourquoi Lucía s'est-elle installée à Cachi ? | Pour le silence, l'air et le paysage | Pour un nouveau travail dans un bureau | Pour sa famille | Parce que les loyers étaient élevés à Cachi
+? Quel problème a-t-elle parfois ? | Internet se coupe | Il n'y a pas d'eau | Le bar est fermé | Elle n'a pas d'ordinateur
+? Pourquoi certains habitants sont-ils inquiets ? | Les jeunes ne peuvent pas se payer une maison | Il y a trop de touristes au bar | La mairie a fermé l'école | Il ne pleut pas
+? Que fait Lucía pour aider ? | Elle participe à une association | Elle retourne à Buenos Aires | Elle achète des maisons | Elle ouvre un hôtel
+?v Lucía vit à Cachi depuis deux ans. | V
+?v Les loyers ont baissé dans le village. | F
+## b1-l4
+? Que se passe-t-il entre une heure et cinq heures ? | Beaucoup de magasins ferment | Les banques ouvrent | Les cours commencent | Il y a plus de circulation
+? Que pense l'auteur de la sieste ? | Elle a du sens à cause de la chaleur | Il faut la supprimer | Elle est réservée aux enfants | C'est une coutume européenne
+? Que disent plusieurs études ? | Une courte pause améliore la concentration | Dormir le jour est mauvais | La sieste fait grossir | Les touristes dorment plus
+? Que propose l'auteur ? | Que quelques commerces ouvrent à l'heure de la sieste | Que tout ferme toute la journée | De copier les horaires d'Europe | D'interdire le tourisme
+?v L'auteur veut copier les horaires de Buenos Aires. | F
+?v En été, il peut faire plus de trente-cinq degrés à Salta. | V
+## b1-l6
+? Qu'étudie Sofía ? | La médecine | Le droit | La cuisine | L'agronomie
+? Qu'est-ce qui lui manquait au début ? | Les plats de sa grand-mère et le silence | Les cours | Ses camarades | La ville de Córdoba
+? Avec qui vit-elle maintenant ? | Avec deux filles de Tucumán | Avec sa grand-mère | Seule | Avec son copain
+? Que veut-elle faire en juillet ? | Apprendre à faire le locro | Travailler dans un hôpital | Partir à Tucumán | Rester à Córdoba
+?v Elle trouve les cours faciles. | F
+?v Sofía demande à sa grand-mère de ne pas trop travailler. | V
+## b1-l7
+? Combien de temps la coupure a-t-elle duré ? | Trois jours | Trois heures | Une semaine | Un mois
+? Pourquoi l'eau a-t-elle été coupée ? | Un tuyau s'est cassé pendant des travaux | Il y a eu une sécheresse | L'entreprise n'a pas payé | Il y a eu un tremblement de terre
+? De quoi les habitants se sont-ils plaints ? | Du manque d'information claire | Du prix de l'eau | Des camions | Des écoles
+? Qu'a recommandé l'entreprise ? | De laisser couler l'eau avant de la boire | De faire bouillir l'eau une heure | De ne pas boire d'eau | D'acheter de l'eau minérale
+?v Les camions-citernes ont apporté de l'eau aux écoles et aux centres de santé. | V
+?v L'entreprise a dit que la réparation était très facile. | F
+## b2-l1
+? Quel effet l'altitude a-t-elle sur le raisin ? | Il développe une peau plus épaisse | Il mûrit plus vite sans couleur | Il perd son parfum | Il ne pousse pas
+? Comment est le torrontés ? | Un blanc très parfumé | Un rouge très doux | Un vin mousseux | Un vin de dessert
+? Quel est l'avantage du climat sec ? | Il réduit les maladies de la vigne | Il y a beaucoup d'eau | Les nuits sont chaudes | Le raisin est plus gros
+? D'où viennent certaines pratiques d'irrigation ? | Des peuples autochtones | De France | De l'université | De Buenos Aires
+?v L'écart de température entre le jour et la nuit peut dépasser vingt degrés. | V
+?v Dans les vallées Calchaquíes, l'eau est abondante. | F
+## b2-l2
+? Qui a appris à tisser à doña Rosa ? | Sa mère | Sa grand-mère | Une école | Un touriste
+? Qu'est-ce qui prend plus de temps que de tisser le poncho ? | Filer et teindre la laine | Le vendre | Acheter le métier à tisser | Le laver
+? Quelle couleur donne la cochenille ? | Le rouge | Le marron | Le bleu | Le jaune
+? Qu'est-ce qui la gêne chez certains touristes ? | Qu'ils demandent un rabais | Qu'ils prennent des photos | Qu'ils ne parlent pas espagnol | Qu'ils arrivent en retard
+?v Le métier à tisser de doña Rosa appartenait à sa grand-mère. | V
+?v Doña Rosa dit que tisser rapporte beaucoup. | F
+## b2-l5
+? Où les corps ont-ils été trouvés ? | Au sommet d'un volcan | Dans une grotte de la ville | Dans le désert d'Atacama | Dans le lit d'une rivière
+? Pourquoi se sont-ils si bien conservés ? | Grâce au froid et à l'air sec | Grâce à un traitement chimique | Parce qu'ils étaient enterrés dans le sel | Parce qu'ils étaient récents
+? Comment sont-ils exposés aujourd'hui ? | Un à la fois, dans des conditions spéciales | Les trois ensemble en plein air | Dans un musée de Lima | Ils ne sont pas exposés
+? Que pensent certaines communautés autochtones ? | Que les enfants devraient retourner à la montagne | Que le musée devrait être plus grand | Qu'il faut faire plus de fouilles | Que la cérémonie n'a pas existé
+?v Les enfants ont vécu il y a environ cinq cents ans. | V
+?v Leur exposition ne fait l'objet d'aucune polémique. | F
+## b2-l7
+? Pourquoi Ramiro est-il arrivé en retard ? | Il était resté tard au bureau | Il s'était endormi | Il était à une fête | Il s'était perdu
+? Quel autre problème avait-il ? | Son téléphone était déchargé | Il avait perdu son portefeuille | Il était malade | Il n'avait pas de parapluie
+? Que lui a proposé l'homme ? | De le conduire dans sa camionnette | De lui prêter son téléphone | Un parapluie | Un maté pour la route
+? De quoi ont-ils parlé pendant le trajet ? | De football, des prix et de la pluie | De politique internationale | De la famille de Ramiro | De rien
+?v Ramiro a attrapé le dernier bus. | F
+?v La fin de la nouvelle a quelque chose de mystérieux. | V
+## c1-l1
+? Pourquoi Salta a-t-elle été fondée à cet endroit ? | Pour servir d'étape entre le Haut-Pérou et le Río de la Plata | Parce qu'il y avait de l'or dans la vallée | Pour protéger le port de Buenos Aires | Parce que Hernando de Lerma y vivait
+? Pourquoi les foires aux mules étaient-elles importantes ? | Les mules étaient indispensables aux mines de Potosí | Les mules étaient exportées en Europe | Elles servaient aux guerres d'indépendance | C'étaient des animaux sacrés
+? D'après le texte, qu'est-ce qui a favorisé la conservation de l'architecture coloniale ? | Un relatif isolement économique | Une loi de protection de 1582 | La richesse du port | L'arrivée d'urbanistes européens
+? Que craignent certains face aux nouveaux pôles urbains ? | Que le centre ancien se vide de sa vie | Que le prix des mules augmente | Qu'on détruise les balcons | Qu'il vienne trop de touristes
+?v L'indépendance a accru le poids économique de Salta. | F
+?v Le patrimoine colonial limite l'expansion du centre historique. | V
+## c1-l3
+? Que signifie « danser en couple séparé » ? | Les danseurs ne se touchent pas | On danse sans partenaire | Chacun choisit sa musique | On change de partenaire
+? Que représente la chorégraphie ? | Une cour amoureuse | Une bataille | Le travail des champs | Une procession religieuse
+? Qui étaient Leguizamón et Castilla ? | Un compositeur et un poète | Deux danseurs | Deux hommes politiques | Deux gauchos de Güemes
+? D'après le texte, qu'est-ce qui est le plus difficile dans la zamba ? | Transmettre l'émotion sans en faire trop | Apprendre les pas | Trouver un mouchoir | Danser vite
+?v La zamba a un rythme plus rapide que la chacarera. | F
+?v Selon l'auteur, la technique n'est pas le plus important. | V
+## c1-l4
+? Qu'est-ce qui surprend les étrangers ? | Que personne ne quitte la table à la fin du repas | Qu'on mange si tard | Qu'il n'y ait pas de dessert | Qu'on parle de football
+? Quelle thèse défend l'auteur ? | La sobremesa n'est pas une perte de temps | Il faut supprimer la sobremesa | La sobremesa ne sert qu'à parler politique | Les enfants ne devraient pas y participer
+? Selon l'auteur, qu'apprennent les enfants pendant la sobremesa ? | À argumenter et à perdre une discussion sans perdre l'affection | À cuisiner | À se servir du téléphone | À toujours gagner
+? Que veut dire « sans écrans entre les gens » ? | Sans téléphones ni télévision | Sans fenêtres | Sans lumière | Sans table
+?v L'auteur considère que la sobremesa résout vraiment les problèmes du pays. | F
+?v D'après le texte, beaucoup de décisions familiales se prennent après le dessert. | V
+## c1-l6
+? Quel est le motif principal de la réclamation ? | Le manque d'information après l'annulation | Le prix du billet | Le repas dans l'avion | Un bagage perdu
+? Comment est-il finalement arrivé à Salta ? | En bus | Par un autre vol | Dans la voiture d'un ami | Il n'est pas arrivé
+? Que demande l'auteur ? | Le remboursement du billet et des frais supplémentaires | Un vol gratuit | Des excuses publiques | Une réduction sur son prochain voyage
+? À quoi sert l'expression « Si je comprends bien que… » dans ce courriel ? | À introduire une concession | À exprimer une condition | À donner un ordre | À exprimer une conséquence
+?v Le vol a été annulé plusieurs jours à l'avance. | F
+?v L'auteur joint des justificatifs de ses dépenses. | V
+## c2-l2
+? Qu'est-ce que traduire, selon l'auteur ? | Transporter une manière de regarder le monde | Remplacer un mot par un autre | Chercher dans le dictionnaire | Expliquer le texte
+? Pourquoi le « bueno » de Salta est-il mentionné ? | Pour montrer que le sens dépend du ton et du contexte | Pour critiquer le parler de Salta | Pour donner une traduction exacte | Pour expliquer une règle de grammaire
+? Quel est le dilemme du traducteur ? | Expliciter l'implicite ou garder l'ambiguïté | Traduire vite ou bien | Se faire payer plus ou moins | Prendre un dictionnaire ou un autre
+? D'après le texte, qu'est-ce qui distingue le bon traducteur ? | La lucidité pour choisir ce qu'il perd | Ne rien perdre de l'original | Connaître tous les dialectes | Employer toujours les mêmes solutions
+?v L'auteur croit qu'il existe des recettes universelles pour traduire. | F
+?v Les dictionnaires n'enregistrent pas certaines finesses que le lecteur perçoit. | V
+## c2-l4
+? Que critique l'auteur ? | Le fait de tout mesurer selon son utilité immédiate | L'étude de la technique | La philosophie | Le travail des ingénieurs
+? Selon l'auteur, à quoi servent les activités « inutiles » ? | À penser le sens de celles qui sont utiles | À gagner de l'argent | À rien du tout | Seulement à se reposer du travail
+? Quel rapport propose-t-il entre l'art et la technique ? | Ils ont besoin l'un de l'autre | L'art est supérieur | La technique est supérieure | Ils n'ont aucun rapport
+? Qu'illustre l'exemple de l'ingénieur ? | Que même le productif a besoin de contemplation | Que les ponts sont inutiles | Que les ingénieurs ne travaillent pas | Qu'il faut construire plus de ponts
+?v L'auteur propose de remplacer la technique par l'art. | F
+?v La dernière phrase repose autrement la question du début. | V
+## c2-l6
+? Que signifie « touristification » dans le texte ? | Organiser un lieu pour les visiteurs avant ses habitants | Augmenter le nombre de touristes | Construire de nouveaux hôtels | Enseigner le tourisme à l'école
+? Lequel de ces faits est un symptôme de touristification ? | Des loyers inaccessibles | Plus d'épiceries de quartier | Des fêtes plus religieuses | Moins de salons de thé
+? Que montrent les expériences de tourisme communautaire ? | Qu'on peut accueillir des visiteurs sans perdre le contrôle | Que le tourisme est toujours négatif | Que la puna n'a pas de touristes | Qu'il faut interdire le tourisme
+? Quelle est « la question de fond » selon l'auteur ? | Quel genre d'endroit nous voulons continuer à être | Combien de touristes accueillir | Combien doivent coûter les hôtels | S'il faut faire payer l'entrée des villages
+?v L'auteur nie que le tourisme ait créé des emplois. | F
+?v Les initiatives de tourisme communautaire sont encore minoritaires. | V
+## c2-l7
+? Quelle ambiance décrit le premier paragraphe ? | Un village immobile et silencieux à l'heure de la sieste | Une fête de carnaval | Un orage violent | Une ville bruyante
+? Comment Clara sait-elle qui lui écrit ? | À la façon d'écrire son nom | Elle a lu l'expéditeur | Le facteur le lui a dit | Elle a ouvert la lettre
+? Que suggère l'idée qu'elle « se l'était dit tant de fois » ? | Qu'au fond elle n'a jamais cessé de l'attendre | Qu'elle ne l'a jamais connu | Que la lettre est de sa mère | Qu'elle l'a oublié
+? Que comprend Clara à la fin ? | Qu'elle avait déjà pris une décision | Que la lettre était vide | Que le vent a emporté l'enveloppe | Qu'elle ne sait pas lire
+?v Clara ouvre la lettre au début de l'extrait. | F
+?v Ne pas ouvrir la lettre serait aussi, d'après le texte, une façon de décider. | V
+## a1-e2
+? ¿Qué busca la turista? | La plaza 9 de Julio | La catedral | La estación | Un hotel
+? ¿Cuántas cuadras derecho? | Tres | Dos | Cinco | Nueve
+? ¿Para dónde hay que doblar después? | A la izquierda | A la derecha | No se dobla | En la rotonda
+? ¿Cuánto tarda a pie? | Cinco minutos | Tres minutos | Quince minutos | Una hora
+?v La plaza está enfrente de la catedral. | V
+?v Queda demasiado lejos para ir caminando. | F
+## a1-e4
+? ¿Cuántas papas compra? | Un kilo | Medio kilo | Dos kilos | Ninguna
+? ¿Qué fruta aconseja el verdulero? | Las frutillas | Las manzanas | Las bananas | Las naranjas
+? ¿Cuánto sale el kilo de frutillas? | 4 000 pesos | 400 pesos | 14 000 pesos | 2 000 pesos
+? ¿Qué hace el verdulero al final? | Agrega unas frutillas de regalo | Hace un descuento | Se niega | Regala cebollas
+?v Compra un kilo de frutillas. | F
+?v Compra cebollas. | V
+## a1-e5
+? ¿De dónde es Diego? | De Tucumán | De Salta | De Buenos Aires | De Jujuy
+? ¿Qué estudia Diego? | Turismo | Medicina | Idiomas | Derecho
+? ¿Qué idiomas habla Ana? | Inglés y un poco de francés | Solo español | Italiano | Quechua
+? ¿Qué propone Diego? | Tomar un café después | Estudiar juntos esta noche | Ir al cine | Irse de viaje
+?v Ana es de Salta. | V
+?v A Diego no le gustan los idiomas. | F
+## a1-e7
+? ¿Para qué día es la reserva? | El sábado | El viernes | El domingo | El lunes
+? ¿Para cuántas personas? | Cuatro | Dos | Seis | Tres
+? ¿A qué hora? | 21:30 | 20:30 | 22:00 | 19:00
+? ¿Cómo se llama la clienta? | Paula Ríos | Paula Ruiz | Laura Ríos | Clara Ríos
+?v La reserva es para el mediodía. | F
+?v El mozo confirma la reserva. | V
+## a2-e1
+? ¿Adónde van el sábado? | A San Lorenzo | A Cafayate | Al cine | A la pileta
+? ¿Por qué salen temprano? | Porque después hace mucho calor | Porque el colectivo sale temprano | Porque después trabajan | Porque va a llover
+? ¿Qué piensa Nacho de la hora? | Le parece temprano, pero acepta | Se niega | Prefiere más temprano todavía | Le da igual
+? ¿Qué tiene que llevar Nacho? | Agua y comida | El mate | Nada | Una carpa
+?v Las chicas llevan el mate. | V
+?v Nacho ya tenía planes importantes. | F
+## a2-e2
+? ¿Desde cuándo tiene tos? | Desde hace dos días | Desde hace una semana | Desde hace tres días | Desde ayer
+? ¿Cuánta fiebre tenía? | 37,5 °C | 39 °C | 38,5 °C | No tenía
+? ¿Cuántas veces por día hay que tomar el jarabe? | Tres | Dos | Una | Cuatro
+? ¿Qué tiene que hacer si no mejora? | Ir al médico | Volver a la farmacia | Tomar el doble | Quedarse en cama una semana
+?v Hay que tomar el jarabe antes de comer. | F
+?v La farmacéutica da pastillas para la garganta. | V
+## a2-e4
+? ¿En qué barrio está el departamento? | Tres Cerritos | El centro | Grand Bourg | San Lorenzo
+? ¿Cuánto sale el alquiler? | 300 000 pesos más las expensas | 300 000 pesos con todo incluido | 30 000 pesos | 3 000 pesos
+? ¿Qué piensa Mariela? | Es un poco caro | Es barato | Es muy chico | Es perfecto
+? ¿Cuándo va a verlo? | Mañana a las 17 | Hoy a las 17 | Mañana a las 15 | El sábado a la mañana
+?v El departamento tiene cochera. | F
+?v Se puede estacionar en la calle. | V
+## a2-e6
+? ¿Cuántas noches se queda? | Tres | Dos | Una | Cuatro
+? ¿Qué documento le piden? | El pasaporte | El registro de conducir | Una tarjeta de crédito | Un pasaje de avión
+? ¿Dónde se sirve el desayuno? | En el primer piso | En la habitación | En la planta baja | En el restaurante de enfrente
+? ¿Qué número tiene la habitación? | 214 | 204 | 240 | 114
+?v El desayuno no está incluido. | F
+?v La clave del wifi está en la tarjeta de la llave. | V
+## b1-e1
+? Où Javier a-t-il travaillé pendant trois ans ? | Dans un hôtel de Cafayate | Au Train des nuages | Dans une agence de Salta | Dans un restaurant
+? Pourquoi a-t-il quitté ce travail ? | Il a déménagé à Salta pour finir ses études | On l'a licencié | Il voulait gagner plus | Il n'aimait pas le tourisme
+? Qu'est-ce qui lui est un peu difficile en anglais ? | Écrire | Parler | Comprendre les touristes | Lire
+? Que pense-t-il des horaires de nuit ? | Ils lui conviennent car il peut étudier le jour | Il les refuse | Ils lui font peur | Il préfère travailler seulement le jour
+?v Il ne reste à Javier que son mémoire à terminer. | V
+?v Le poste ne demande pas d'anglais. | F
+## b1-e2
+? Quel est le problème du client ? | Internet se coupe souvent | Il n'a pas de téléphone | La facture est trop élevée | Son ordinateur est cassé
+? Que lui suggère d'abord l'opératrice ? | De redémarrer la box | De changer d'entreprise | D'acheter une autre box | D'attendre un mois
+? Pourquoi le client est-il si fâché ? | Il travaille chez lui et personne n'est venu | On l'a fait payer deux fois | L'opératrice a été grossière | Il a perdu des fichiers
+? Que lui offre l'entreprise en plus du technicien ? | De déduire les jours sans service | Une box neuve gratuite | Un mois gratuit | Un autre forfait
+?v Le technicien passera jeudi matin. | V
+?v Le client n'avait jamais appelé auparavant. | F
+## b1-e4
+? Quels symptômes a le patient ? | Mal à la tête et insomnie | Fièvre et toux | Mal au ventre | Mal au dos
+? Pourquoi a-t-il le mal des montagnes ? | Il est monté trop vite en altitude | Il a trop mangé | Il a pris froid | Il a trop marché
+? Que lui recommande la docteure ? | Se reposer, boire et manger léger | Faire du sport | Prendre des antibiotiques | Monter plus haut
+? Que doit-il faire si ça ne va pas mieux ? | Descendre à une altitude plus basse | Revenir dans une semaine | Boire plus de thé | Dormir le jour
+?v San Antonio de los Cobres est à presque quatre mille mètres. | V
+?v Le patient est arrivé il y a une semaine. | F
+## b1-e6
+? Pourquoi Meli est-elle fâchée ? | Fede a encore laissé la vaisselle sale | Fede n'a pas payé le loyer | Fede fait du bruit la nuit | Fede a invité des amis
+? Qu'est-ce que Fede n'a pas fait non plus ? | Sortir la poubelle | Acheter à manger | Payer l'électricité | Nettoyer la salle de bains
+? Que propose Fede ? | Un tableau avec les tâches de chacun | D'embaucher quelqu'un | De déménager | De manger dehors
+? Que vont-ils faire le samedi ? | Nettoyer ensemble et boire du maté | Faire des achats | Aller danser | Rendre visite à leurs familles
+?v Meli préfère cuisiner. | V
+?v Fede se fâche et refuse les critiques. | F
+## b2-e1
+? Que propose la conseillère municipale ? | Que seuls circulent les transports publics, les vélos et les riverains | D'interdire les bus | De construire plus de parkings dans le centre | De fermer les magasins
+? Que craint le commerçant ? | Que les gens ne viennent plus acheter | Que les loyers augmentent | Qu'il y ait plus de bruit | Qu'il vienne plus de touristes
+? Quel argument utilise la conseillère ? | Les rues piétonnes attirent plus de passants et d'acheteurs | Les voitures coûtent cher | Les commerçants sont d'accord | Le centre est laid
+? À quelle condition le commerçant accepterait-il de discuter ? | Qu'on améliore les transports avant d'interdire | Qu'on lui verse une compensation | Que ce soit seulement le dimanche | Aucune
+?v Le commerçant trouve les bus de Salta efficaces. | F
+?v Le projet prévoit des parkings autour du centre. | V
+## b2-e4
+? Pourquoi Hugo a-t-il commencé à fabriquer des charangos ? | Il ne pouvait pas se payer un bon instrument | Son père était luthier | Il a étudié la musique à l'université | Un touriste lui a passé commande
+? En quoi faisait-on autrefois la caisse ? | En carapace de tatou | En métal | En cuir de vache | En calebasse
+? Quelle est l'étape la plus délicate ? | Le séchage du bois | Le choix des cordes | La peinture | La vente
+? Qui sont de plus en plus ses clients ? | Des étrangers qui découvrent le folklore sur internet | Des écoles publiques | Des collectionneurs d'antiquités | Des touristes à l'aéroport
+?v Aujourd'hui, il est permis d'utiliser la carapace de tatou. | F
+?v Fabriquer un charango lui prend deux à trois semaines. | V
+## b2-e6
+? Que veut faire le propriétaire ? | Faire partir Silvia avant la fin du bail | Augmenter le loyer | Vendre l'appartement à Silvia | Renouveler le bail
+? Quelle raison donne-t-il ? | Il a besoin de l'appartement pour sa fille | Silvia ne paie pas | Il va faire des travaux | Il veut le vendre
+? Qu'a trouvé l'avocat dans le contrat ? | Aucune clause qui permette de le rompre | Une clause en faveur du propriétaire | Une erreur de date | Une amende
+? Que lui conseille-t-il ? | De ne rien signer et de répondre par écrit | De partir au plus vite | De ne plus payer | De parler avec la fille
+?v Selon l'avocat, si Silvia respecte le contrat, le propriétaire doit respecter la durée. | V
+?v Silvia a oublié d'apporter le contrat. | F
+## b2-e7
+? Pourquoi Matías a-t-il quitté son village ? | Il croyait que l'avenir était en ville | Sa famille a déménagé | Il n'y avait pas d'école | Pour un travail au Chili
+? Qu'est-ce qui l'a fait revenir ? | Voir que le village se vidait de ses jeunes | Il a perdu son travail | Il est tombé malade | Il s'est marié
+? Quel a été son projet ? | Installer des panneaux solaires dans des maisons sans électricité | Ouvrir un hôtel | Construire une école | Planter des vignes
+? Quelle idée défend-il à la fin ? | Que partir ne devrait pas être la seule option | Que tous doivent revenir au village | Que la ville est mieux | Que les jeunes ne doivent pas étudier
+?v Au début, les habitants ont tout de suite cru au projet. | F
+?v Aujourd'hui, la coopérative compte quinze membres. | V
+## c1-e1
+? Que craint Carolina si le folklore ne se renouvelle pas ? | Que les jeunes s'en éloignent | Que les festivals disparaissent | Que les musiciens gagnent moins | Que les paroles se perdent
+? Quelle distinction propose Ernesto ? | Entre renouveler et diluer | Entre musique urbaine et rurale | Entre zamba et chacarera | Entre artistes jeunes et vieux
+? Selon Ernesto, qui décide des mélanges qui valent la peine ? | Le temps | Les organisateurs | Les critiques | Le public des festivals
+? Sur quoi finissent-ils par s'accorder ? | Les organisateurs doivent ouvrir des espaces sans en fermer d'autres | Il faut interdire les mélanges | Le folklore n'intéresse plus personne | Les puristes ont raison
+?v Ernesto rejette totalement les mélanges. | F
+?v Carolina regrette que certains artistes ne puissent pas jouer dans les festivals. | V
+## c1-e3
+? Qu'est-il arrivé à la voiture d'Andrés ? | On l'a heurtée à l'arrêt et le conducteur a fui | On la lui a volée | Le moteur a cassé | Il a eu un accident sur la route
+? Qu'a apporté le voisin ? | Il a tout vu et noté une partie de la plaque | Il a payé la réparation | Il a appelé l'assurance | Il a pris le conducteur en photo
+? Que signifie la franchise dans ce cas ? | Si la réparation coûte moins, c'est Andrés qui paie | L'assurance paie le double | Andrés n'est pas couvert | C'est une réduction
+? Quand Andrés récupérerait-il la franchise ? | Si le responsable est identifié | Jamais | S'il paie une amende | À la fin de l'année
+?v Andrés n'a pas encore porté plainte. | F
+?v Il doit envoyer des photos des dégâts. | V
+## c1-e5
+? Quelle est la plus grande difficulté, selon la docteure ? | Les distances | Le manque de médicaments | La langue | Le froid dans le dispensaire
+? Qui sont les agents de santé ? | Des gens des communautés qui vont de maison en maison | Des médecins de la ville | Des infirmiers étrangers | Des policiers
+? Qu'a-t-elle appris sur la médecine traditionnelle ? | Que la respecter crée plus de confiance | Qu'il faut l'interdire | Qu'elle est plus efficace que la sienne | Qu'elle n'existe pas sur la puna
+? Que veut dire « il ne s'agit pas de rivaliser, mais de se compléter » ? | Les deux médecines peuvent s'aider | Une médecine doit l'emporter | Il faut n'en choisir qu'une | Les médecins ne doivent pas travailler ensemble
+?v La docteure travaille sur la puna depuis cinq ans. | F
+?v Sans les agents de santé, le système ne marcherait pas. | V
+## c1-e7
+? Qui était le Lutin, d'après la mère ? | Un petit homme qui emportait les enfants désobéissants | Un chien de la ferme | Un voisin | Un grand oiseau
+? Pourquoi Julio est-il sorti dans la cour ? | Pour chercher des figues | Pour jouer au ballon | Pour voir le Lutin | Pour chercher sa mère
+? Comment Julio est-il revenu ? | Pâle et incapable de parler | Content et avec des figues | Blessé | En courant et en riant
+? Que pense la grand-mère du Lutin ? | Que c'était une invention des mères pour dormir tranquilles | Qu'il existe vraiment | Que c'était Julio déguisé | Elle n'a pas d'avis
+?v Devenu grand, Julio a dit qu'il avait bien vu le Lutin. | F
+?v Par précaution, la grand-mère ne sort pas non plus à l'heure de la sieste. | V

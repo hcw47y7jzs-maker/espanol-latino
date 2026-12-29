@@ -10,6 +10,8 @@ export function plain(s) {
   return (s || "")
     .normalize("NFC")
     .toLowerCase()
+    .replace(/[’‘ʼ]/g, "'")
+    .replace(/œ/g, "oe")
     .replace(/[¡!¿?.,;:«»"“”—–\-…()]/g, " ")
     .replace(/\s+/g, " ")
     .trim();

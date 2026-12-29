@@ -38,7 +38,7 @@ export function register({ ctx, route }) {
 
 export function summary() {
   const n = Object.keys(reviewed()).length;
-  return n ? `${n} point${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : "Empezar";
+  return n ? `${n} punto${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : "Empezar";
 }
 
 const remember = (label) => C.store.set("nav/last", { path: current(), label });
@@ -72,7 +72,7 @@ function lessonsTab() {
     const pts = D.points.filter((p) => p.level === lvl);
     if (!pts.length) continue;
     const done = pts.filter((p) => rev[p.id]).length;
-    out.push(h("h2", { class: "section-title level-title" }, levelChip(lvl), h("span", {}, ` ${done ? `${done} de ${pts.length} repasados` : `${pts.length} point${pts.length > 1 ? "s" : ""}`}`)));
+    out.push(h("h2", { class: "section-title level-title" }, levelChip(lvl), h("span", {}, ` ${done ? `${done} de ${pts.length} repasados` : `${pts.length} punto${pts.length > 1 ? "s" : ""}`}`)));
     out.push(
       h(
         "div",
@@ -133,7 +133,7 @@ async function lesson(id) {
         toast(on ? "Este punto va a entrar en tus pruebas." : "Marca quitada.");
       },
     },
-    rev[id] ? `Repasado el ${fmtDate(rev[id])}, retirer` : "Marcar como repasado"
+    rev[id] ? `Repasado el ${fmtDate(rev[id])}, quitar` : "Marcar como repasado"
   );
   const idx = D.points.findIndex((x) => x.id === id);
   const next = D.points[idx + 1];
@@ -232,7 +232,7 @@ function testTab() {
   const history = C.store.get(K.tests(), []);
   return [
     h("p", { class: "lead" }, "Una prueba son 10 preguntas de los puntos que marcaste. La corrección llega al final, con una explicación para cada error."),
-    n ? h("p", { class: "small muted" }, `${n} point${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}. Las preguntas erradas vuelven más seguido.`) : h("p", { class: "empty" }, "Primero marcá puntos repasados en la pestaña Lecciones."),
+    n ? h("p", { class: "small muted" }, `${n} punto${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}. Las preguntas erradas vuelven más seguido.`) : h("p", { class: "empty" }, "Primero marcá puntos repasados en la pestaña Lecciones."),
     h("div", { class: "actions" }, n ? h("button", { class: "btn", type: "button", onclick: startTest }, "Empezar una prueba") : h("a", { class: "btn", href: "#/grammar/lecons" }, "Ver las lecciones")),
     history.length ? h("h2", { class: "section-title" }, "Pruebas hechas") : null,
     history.length
@@ -304,7 +304,7 @@ function sessionView() {
     const answerText = (r) => (r.item.t === "Q" ? r.item.o[Number(r.answer)] : r.item.t === "V" ? (r.answer === "true" ? "Verdadero" : "Falso") : r.answer) || "(vide)";
     fill(
       stage,
-      h("p", { class: "result-line" }, `${ok} bonne${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
+      h("p", { class: "result-line" }, `${ok} buena${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
       h("p", { class: "small muted" }, wrong.length ? (test ? "Esta es la corrección completa." : "Para repasar:") : "Ningún error en esta serie."),
       h(
         "div",

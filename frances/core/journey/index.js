@@ -108,10 +108,10 @@ function home() {
       t.next == null ? "Te voilà à Paris !" : `Rumbo a ${town(t.next)}`,
       t.next == null ? "El viaje terminó, seguí por placer" : `Faltan ${nf(t.left)} puntos de ruta`,
       front(h("div", { class: "j-stats" },
-        h("a", { class: "j-stat red", href: "#/progres", "aria-label": `Racha de ${s} jour${s > 1 ? "s" : ""}` }, ic("flame"), s),
+        h("a", { class: "j-stat red", href: "#/progres", "aria-label": `Racha de ${s} día${s > 1 ? "s" : ""}` }, ic("flame"), s),
         h("a", { class: "j-stat", href: "#/progres", "aria-label": `${g.pts} puntos` }, ic("star"), nf(g.pts)),
         h("a", { class: "j-stat end", href: "#/reglages", "aria-label": "Ajustes" }, ic("gear")))),
-      a ? h("a", { class: "j-go sun j-next", href: `#/etape/${a.m.id}/${a.st.cur}` }, h("span", {}, h("small", {}, es(a.m.title), ", environ 5 minutes"), h("b", {}, a.st.steps[a.st.cur].title)), ic("play")) : null
+      a ? h("a", { class: "j-go sun j-next", href: `#/etape/${a.m.id}/${a.st.cur}` }, h("span", {}, h("small", {}, es(a.m.title), ", unos 5 minutos"), h("b", {}, a.st.steps[a.st.cur].title)), ic("play")) : null
     ),
     h("section", { "aria-label": "Tus módulos" }, C.pack.modules.map((m, k) => {
       const st = status(m.id);
@@ -224,7 +224,7 @@ function endView() {
       h("div", { style: { "--band-ink": m.color, "--track": "#E9ECF4" } }, h("b", {}, `${m.title}, nivel ${st.lvl}: ${st.n} etapas de ${st.of}`), meter(st.n / st.of)),
       h("div", { class: "j-end-go" },
         nx ? h("a", { class: "j-go sun", href: `#/etape/${nx.m.id}/${nx.st.cur}` }, `Etapa siguiente: ${nx.m.title}`) : null,
-        h("div", { class: "j-pairbtn" }, st.finished ? null : h("a", { class: "j-tx", href: `#/etape/${r.id}/${st.cur}` }, `Faltan ${m.title}`), h("a", { class: "j-tx", href: "#/" }, "Inicio")))));
+        h("div", { class: "j-pairbtn" }, st.finished ? null : h("a", { class: "j-tx", href: `#/etape/${r.id}/${st.cur}` }, `Más ${m.title}`), h("a", { class: "j-tx", href: "#/" }, "Inicio")))));
   requestAnimationFrame(() => drive(view, a.frac, arrived ? 1 : b.frac));
   return view;
 }
@@ -254,7 +254,7 @@ function tripView() {
       h("h2", {}, l.title, h("span", {}, l.lvl)),
       h("ol", {}, J.stops.slice(k * 4, k * 4 + 4).map((s, j) => {
         const i = k * 4 + j;
-        return h("li", { class: i > reached ? "no" : "" }, ic(i < reached ? "check" : i === reached ? "pin" : "lock"), i <= reached ? h("button", { type: "button", onclick: () => sheet([h("h2", {}, s.name), localWord(i)], { color: l.color, ink: l.lvl === "B1" ? "#1F2347" : "#fff", dark: "rgba(0,0,0,.4)" }) }, s.name) : h("span", {}, s.name, i === t.next ? h("small", {}, `, encore ${nf(t.left)} puntos`) : null));
+        return h("li", { class: i > reached ? "no" : "" }, ic(i < reached ? "check" : i === reached ? "pin" : "lock"), i <= reached ? h("button", { type: "button", onclick: () => sheet([h("h2", {}, s.name), localWord(i)], { color: l.color, ink: l.lvl === "B1" ? "#1F2347" : "#fff", dark: "rgba(0,0,0,.4)" }) }, s.name) : h("span", {}, s.name, i === t.next ? h("small", {}, `, faltan ${nf(t.left)} puntos`) : null));
       })))),
     nav("/voyage"));
 }
@@ -266,7 +266,7 @@ function progressView() {
   const names = ["L", "M", "M", "J", "V", "S", "D"], today = dayKey(), min = timer.minutesToday();
   return h("main", { class: "j-pro" },
     h("section", { class: "j-lv" }, h("h1", {}, `Viajero nivel ${L.n}`), meter(L.have / L.need), h("p", {}, `Faltan ${nf(L.need - L.have)} puntos para el nivel ${L.n + 1}`)),
-    h("section", {}, h("h2", {}, s ? `Tu racha: ${s} jour${s > 1 ? "s" : ""}` : "Tu racha empieza hoy"), dayDots(), h("p", { class: "j-soft" }, "Dos días de descanso por semana no cortan la racha.")),
+    h("section", {}, h("h2", {}, s ? `Tu racha: ${s} día${s > 1 ? "s" : ""}` : "Tu racha empieza hoy"), dayDots(), h("p", { class: "j-soft" }, "Dos días de descanso por semana no cortan la racha.")),
     h("section", {}, h("h2", {}, "Puntos de la semana"), h("div", { class: "j-wk" }, wk.map((d, i) => h("div", { class: d.key === today ? "t" : "" }, d.pts ? nf(d.pts) : "", h("i", { style: { height: `${(d.pts / mx) * 100}px` } }), names[i]))), h("p", { class: "j-soft" }, min >= 30 ? `${min} minutos hoy: ya hiciste tus 30 minutos.` : `${min} minute${min > 1 ? "s" : ""} hoy, de los 30 de tu objetivo.`)),
     h("section", {}, h("h2", {}, "Cómo venís"), C.pack.modules.map((m) => { const st = status(m.id); return h("a", { class: "j-md", href: `#/chemin/${m.id}`, style: { "--band-ink": m.color } }, h("span", {}, es(m.title)), meter(st.n / st.of), h("span", {}, `${st.lvl}, ${Math.round((st.n / st.of) * 100)} %`)); })),
     h("a", { class: "j-tx", href: "#/reglages" }, "Ajustes y copia de seguridad"),

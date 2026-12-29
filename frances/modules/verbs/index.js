@@ -43,7 +43,7 @@ export function register({ ctx, route }) {
 
 export function summary() {
   const n = new Set(Object.keys(reviewed()).map((k) => k.split("|")[0])).size;
-  return n ? `${n} verbe${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : "Empezar";
+  return n ? `${n} verbo${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : "Empezar";
 }
 
 const remember = (label) => C.store.set("nav/last", { path: current(), label });
@@ -98,7 +98,7 @@ function lessonsTab() {
         return row(
           t.id,
           t.es,
-          `${t.fr}${n ? `, ${n} verbe${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : ""}`,
+          `${t.fr}${n ? `, ${n} verbo${n > 1 ? "s" : ""} repasado${n > 1 ? "s" : ""}` : ""}`,
           [levelChip(t.level), read[t.id] ? h("span", { class: "muted small" }, "Leída") : null]
         );
       })
@@ -180,7 +180,7 @@ function verbsTab(q = {}) {
       ...vs.map((v) => {
         const dots = h(
           "span",
-          { class: "dots", "aria-label": `Tiempos repasados: ${E.tenses.filter((t) => rev[pairKey(v.inf, t.id)]).map((t) => t.fr).join(", ") || "aucun"}` },
+          { class: "dots", "aria-label": `Tiempos repasados: ${E.tenses.filter((t) => rev[pairKey(v.inf, t.id)]).map((t) => t.fr).join(", ") || "ninguno"}` },
           E.tenses.map((t) => h("span", { class: `dot${rev[pairKey(v.inf, t.id)] ? " on" : ""}${state.mark === t.id ? " focus" : ""}`, title: t.fr }))
         );
         const link = h(
@@ -291,7 +291,7 @@ function verbPage(inf, tenseParam) {
           draw();
         },
       },
-      on ? `Repasado el ${fmtDate(rev[pairKey(inf, t)])}, retirer` : "Marcar este tiempo como repasado"
+      on ? `Repasado el ${fmtDate(rev[pairKey(inf, t)])}, quitar` : "Marcar este tiempo como repasado"
     );
     fill(tableWrap, 
       h(
@@ -439,7 +439,7 @@ function testTab() {
   return [
     h("p", { class: "lead" }, "Una prueba son 10 verbos elegidos entre los que marcaste como repasados, en todos los tiempos. Ves las correcciones al final."),
     n
-      ? h("p", { class: "small muted" }, `${verbsN} verbe${verbsN > 1 ? "s" : ""} repasado${verbsN > 1 ? "s" : ""}, ${n} tiempos en total. Las formas que errás vuelven más seguido.`)
+      ? h("p", { class: "small muted" }, `${verbsN} verbo${verbsN > 1 ? "s" : ""} repasado${verbsN > 1 ? "s" : ""}, ${n} tiempos en total. Las formas que errás vuelven más seguido.`)
       : h("p", { class: "empty" }, "Para empezar una prueba, primero marcá verbos como repasados: pestaña Verbos, después «Marcar como repasado»."),
     h(
       "div",
@@ -579,7 +579,7 @@ function sessionView() {
               opts.dataset.done = "1";
               const correct = item.options.find((x) => x.ok);
               const ct = E.tenseById[correct.tense].fr.toLowerCase();
-              const res = { ok: o.ok, correct: item.shown, html: o.ok ? null : `<p><i lang="fr">${item.shown}</i> está en ${ct}, personne <i lang="fr">${E.label(correct.tense, correct.i)}</i>.</p><p><a href="#/verbs/lecon/${correct.tense}">Repasar la lección: ${ct}</a></p>` };
+              const res = { ok: o.ok, correct: item.shown, html: o.ok ? null : `<p><i lang="fr">${item.shown}</i> está en ${ct}, persona <i lang="fr">${E.label(correct.tense, correct.i)}</i>.</p><p><a href="#/verbs/lecon/${correct.tense}">Repasar la lección: ${ct}</a></p>` };
               e.currentTarget.classList.add(o.ok ? "is-ok" : "is-ko");
               opts.querySelectorAll(".option").forEach((b, k) => item.options[k].ok && b.classList.add("is-ok"));
               S.results.push({ item, answer: o.text, res });
@@ -682,7 +682,7 @@ function sessionView() {
     );
     const redo = wrong.filter((r) => r.item.type !== "table").map((r) => ({ ...r.item }));
     fill(stage, 
-      h("p", { class: "result-line" }, `${ok} bonne${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
+      h("p", { class: "result-line" }, `${ok} buena${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`),
       h("p", { class: "small muted" }, wrong.length ? (S.mode === "test" ? "Esta es la corrección completa. Las formas erradas van a volver más seguido en las próximas pruebas." : "Las formas para repasar:") : "Ningún error en esta serie."),
       recap,
       h(

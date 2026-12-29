@@ -583,7 +583,8 @@
       "first": "ar",
       "last": [
         "mundo"
-      ]
+      ],
+      "merge": true
     }
   },
   "articles": {

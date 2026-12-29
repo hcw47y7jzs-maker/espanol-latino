@@ -12,18 +12,25 @@ export async function createPath(C) {
   const groups = {};
   const rank = (g) => (cfg.last.includes(g.id) ? 2 : g.half === cfg.first ? 0 : 1);
   const ordered = [...D.groups].sort((a, b) => rank(a) - rank(b));
-  const steps = LEVELS.flatMap((lvl) =>
-    ordered.flatMap((g) => {
-      // Les expressions des autres pays sont à reconnaître : elles arrivent en dernier, au niveau C2.
-      const away = cfg.last.includes(g.id);
-      const list = g.ids.map((id) => E.byId[id]).filter((e) => (away ? "C2" : e.lvl) === lvl);
+  const steps = LEVELS.flatMap((lvl) => {
+    // Les expressions des autres pays sont à reconnaître : elles arrivent en dernier, au niveau C2.
+    let parts = ordered.map((g) => ({ g, away: cfg.last.includes(g.id), list: g.ids.map((id) => E.byId[id]).filter((e) => (cfg.last.includes(g.id) ? "C2" : e.lvl) === lvl) }));
+    // Un groupe trop petit rejoint son voisin (seulement si le pack le demande).
+    if (cfg.merge) {
+      parts = parts.filter((p) => p.list.length);
+      for (let k = 0; k < parts.length; ) {
+        const near = parts[k + 1] && !parts[k + 1].away ? parts[k + 1] : parts[k - 1];
+        if (parts[k].list.length < 3 && near) { near.list.push(...parts[k].list); parts.splice(k, 1); } else k++;
+      }
+    }
+    return parts.flatMap(({ g, list }) => {
       return chunk(list, 5, 3).map((es, i, all) => {
         const id = `${lvl}/${g.id}/${i + 1}`;
         groups[id] = { es, g };
         return { id, lvl, title: es.slice(0, 2).map((e) => e.main).join(" · "), sub: all.length > 1 ? `${g.title}, ${i + 1}` : g.title };
       });
-    })
-  );
+    });
+  });
   const rec = (it) => ({ ...it, rec: [statsKey, it.id] });
   const card = (e) => ({ k: "card", h: `Pour dire « ${e.fr} »${e.reg === "noa" ? ", à Salta" : ""}`, ex: highlight(e.ex, e.span), fr: e.exFr, n: e.note || (e.reg === "ar" ? "Se dit partout en Argentine." : ""), say: e.ex });
 

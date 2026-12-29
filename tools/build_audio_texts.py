@@ -52,6 +52,8 @@ for v in verbs:
 # ---- Leçons : tous les passages en espagnol (*…*) ----
 for md in sorted((PACK / "lessons").rglob("*.md")):
     body = md.read_text(encoding="utf-8")
+    if FR:
+        body = body.replace("**", "")  # negrita dentro de la cursiva
     body = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", body)
     for m in re.finditer(r"\*\*\*([^*]+)\*\*\*|(?<!\*)\*([^*]+)\*(?!\*)", body):
         add(m.group(1) or m.group(2), md.name)

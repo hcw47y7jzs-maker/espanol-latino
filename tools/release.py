@@ -3,13 +3,17 @@
 Usage : python3 tools/release.py
 Après un push sur GitHub, l'app propose « Mettre à jour » au prochain lancement.
 """
-import datetime, json, pathlib
+import datetime, json, pathlib, sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", ".github", "tools", "tests", "source", "src", "vocab_src", "expr_src", "practica_src", "cards_src", "pron_src", "node_modules"}
+# « python3 tools/release.py frances » prépare l'app de français (dossier frances/), sans toucher à l'autre.
+REPO = pathlib.Path(__file__).resolve().parent.parent
+ROOT = REPO / sys.argv[1] if len(sys.argv) > 1 else REPO
+SKIP_DIRS = {".git", ".github", "tools", "tests", "source", "src", "vocab_src", "expr_src", "practica_src", "cards_src", "pron_src", "node_modules", "i18n", "frances"}
 SKIP_FILES = {"package.json", "README.md", ".gitignore", "sw.js", ".nojekyll"}
 
 files = ["./"]
+if ROOT != REPO:  # les polices sont partagées avec l'app d'espagnol
+    files += ["../assets/fonts/" + f.name for f in sorted((REPO / "assets/fonts").glob("*.woff2"))]
 for p in sorted(ROOT.rglob("*")):
     rel = p.relative_to(ROOT)
     if p.is_dir() or any(part in SKIP_DIRS for part in rel.parts) or rel.name in SKIP_FILES or rel.name.startswith("."):

@@ -55,7 +55,7 @@ export function summary() {
   const rev = Object.values(reviewed());
   if (!rev.length) return "Empezar";
   const n = rev.reduce((a, r) => a + (r.n || 0), 0);
-  return `${n} expression${n > 1 ? "s" : ""} repasada${n > 1 ? "s" : ""}`;
+  return `${n} ${n > 1 ? "expresiones" : "expresión"} repasada${n > 1 ? "s" : ""}`;
 }
 
 const remember = (label) => C.store.set("nav/last", { path: current(), label });
@@ -106,7 +106,7 @@ function listTab() {
       const gs = D.groups.filter((g) => g.half === half.id);
       const n = gs.reduce((a, g) => a + g.n, 0);
       return [
-        h("h2", { class: `section-title half-title half-${half.id}` }, half.title, h("span", { class: "half-count" }, ` ${n} expressions`)),
+        h("h2", { class: `section-title half-title half-${half.id}` }, half.title, h("span", { class: "half-count" }, ` ${n} expresiones`)),
         h("p", { class: "small muted level-text" }, half.text),
         h(
           "div",
@@ -151,8 +151,8 @@ function groupPage(id) {
   if (!g) return tabs("liste");
   const list = groupItems(id);
   const rev = reviewed();
-  remember(`${g.title}, expressions`);
-  const label = (r) => (r ? `Repasado el ${fmtDate(r.ts)}, retirer` : "Marcar el grupo como repasado");
+  remember(`${g.title}, expresiones`);
+  const label = (r) => (r ? `Repasado el ${fmtDate(r.ts)}, quitar` : "Marcar el grupo como repasado");
   const btn = h(
     "button",
     {
@@ -171,7 +171,7 @@ function groupPage(id) {
   const idx = D.groups.findIndex((x) => x.id === id);
   const next = D.groups[idx + 1];
   return screen(
-    bar({ title: g.title, subtitle: `${list.length} expresiones, nivel${g.lvl[0] === g.lvl[1] ? "" : "x"} ${levelRange(g)}`, back: "#/expressions/liste", lang: "fr" }),
+    bar({ title: g.title, subtitle: `${list.length} expresiones, nivel${g.lvl[0] === g.lvl[1] ? "" : "es"} ${levelRange(g)}`, back: "#/expressions/liste", lang: "fr" }),
     h(
       "section",
       { class: "sheet" },
@@ -365,7 +365,7 @@ function sessionView() {
         const html = res.self ? item.why : res.ok ? res.html : `${res.html}${res.html.includes(item.why) ? "" : item.why}`;
         const draw = () => {
           const override = !result.res.ok && item.selfGrade && !result.res.accentOnly
-            ? h("button", { class: "btn ghost", type: "button", onclick: () => { result.res = { ...result.res, ok: true, html: `<p>Contada como correcta.</p>${item.why}` }; record(item.id, true, true); draw(); } }, "J'avais juste, compter comme bon")
+            ? h("button", { class: "btn ghost", type: "button", onclick: () => { result.res = { ...result.res, ok: true, html: `<p>Contada como correcta.</p>${item.why}` }; record(item.id, true, true); draw(); } }, "Yo tenía razón, contala como buena")
             : null;
           fill(out, EX.feedback(item, { ...result.res, html: result.res.ok && !res.ok ? result.res.html : html }, speak), h("div", { class: "actions" }, nextBtn, override));
         };
@@ -387,7 +387,7 @@ function sessionView() {
     }
     const updateSaved = () => test && C.store.update(K.tests(), [], (l) => l.map((t) => (t.ts === S.saved ? { ...t, score: score() } : t)));
     const scoreLine = h("p", { class: "result-line" });
-    const drawScore = () => { const ok = score(); scoreLine.textContent = `${ok} bonne${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`; };
+    const drawScore = () => { const ok = score(); scoreLine.textContent = `${ok} buena${ok > 1 ? "s" : ""} respuesta${ok > 1 ? "s" : ""} de ${total}`; };
     drawScore();
     const wrong = S.results.filter((r) => !r.res.ok);
     const shown = test ? S.results : wrong;
@@ -408,7 +408,7 @@ function sessionView() {
               h("span", { class: "row-title" }, es(e.main), h("span", { class: "muted" }, `: ${e.fr}`)),
               h("span", { class: "row-sub" }, `${TYPE_LABELS[r.item.type]}. `, r.res.ok ? (r.res.self ? "Correcta, según vos." : "Correcta.") : ["Tu respuesta: ", h("span", { lang: r.item.t === "W" ? r.item.lang : "fr" }, answerText(r))]),
               r.item.t === "S" ? h("span", { class: "row-sub" }, `Traducción propuesta: ${r.item.ref}`) : null,
-              canFix ? h("button", { class: "btn ghost small-btn", type: "button", onclick: () => { r.res = { ...r.res, ok: true }; record(r.item.id, true, true); updateSaved(); drawScore(); draw(); } }, "J'avais juste, compter comme bon") : null
+              canFix ? h("button", { class: "btn ghost small-btn", type: "button", onclick: () => { r.res = { ...r.res, ok: true }; record(r.item.id, true, true); updateSaved(); drawScore(); draw(); } }, "Yo tenía razón, contala como buena") : null
             ),
             h("span", { class: "row-end" }, say(e.main))
           )

@@ -1,0 +1,401 @@
+# Frases para traducir: punto (o -:NIVEL) | español | francés (variantes después de « || »)
+a1-genre | El problema es muy simple. | Le problème est très simple.
+a1-genre | Las canciones de Salta son lindas. | Les chansons de Salta sont belles.
+a1-genre | Tengo dos lápices y una goma. | J'ai deux crayons et une gomme.
+a1-genre | La mano de mi abuela es chiquita. | La main de ma grand-mère est petite.
+a1-genre | Los días son largos en verano. | Les jours sont longs en été.
+a1-genre | El tema de la lección es fácil. | Le thème de la leçon est facile.
+a1-genre | Las ciudades del norte son antiguas. | Les villes du nord sont anciennes.
+a1-genre | La leche está fría. | Le lait est froid.
+a1-articles | Los domingos voy al mercado. | Le dimanche, je vais au marché.
+a1-articles | Me gusta el mate. | J'aime le maté.
+a1-articles | Mi hermana es médica. | Ma sœur est médecin.
+a1-articles | Son las tres. | Il est trois heures.
+a1-articles | Hay un perro en la calle. | Il y a un chien dans la rue.
+a1-articles | Voy a la escuela a pie. | Je vais à l'école à pied.
+a1-articles | El agua del río está fría. | L'eau de la rivière est froide.
+a1-articles | El señor Pérez no está. | Monsieur Pérez n'est pas là.
+a1-adjectifs | Tengo una casa blanca y grande. | J'ai une grande maison blanche.
+a1-adjectifs | Son buenos amigos. | Ce sont de bons amis.
+a1-adjectifs | Los cerros de Salta son muy altos. | Les montagnes de Salta sont très hautes.
+a1-adjectifs | Es un gran hombre. | C'est un grand homme.
+a1-adjectifs | Mi auto es viejo pero rápido. | Ma voiture est vieille mais rapide.
+a1-adjectifs | Las chicas están contentas. | Les filles sont contentes.
+a1-adjectifs | Compré zapatos rojos. | J'ai acheté des chaussures rouges.
+a1-adjectifs | Es el primer día del año. | C'est le premier jour de l'année.
+a1-etre-avoir | Soy francés y estoy en Salta. | Je suis français et je suis à Salta.
+a1-etre-avoir | El café está caliente. | Le café est chaud.
+a1-etre-avoir | Mi mamá es profesora. | Ma mère est professeure.
+a1-etre-avoir | Hoy estoy cansado. | Aujourd'hui je suis fatigué.
+a1-etre-avoir | La fiesta es en lo de Juan. | La fête est chez Juan.
+a1-etre-avoir | ¿Dónde está la terminal de ómnibus? | Où est la gare routière ?
+a1-etre-avoir | Sos muy simpático. | Tu es très sympathique.
+a1-etre-avoir | La puerta está abierta. | La porte est ouverte.
+a1-cest-ilya | Hay mucha gente en la plaza. | Il y a beaucoup de gens sur la place.
+a1-cest-ilya | ¿Dónde está la farmacia? | Où est la pharmacie ?
+a1-cest-ilya | ¿Hay una farmacia cerca de acá? | Il y a une pharmacie près d'ici ?
+a1-cest-ilya | Las llaves están en la mesa. | Les clés sont sur la table.
+a1-cest-ilya | No hay pan. | Il n'y a pas de pain.
+a1-cest-ilya | Hay dos camas en la habitación. | Il y a deux lits dans la chambre.
+a1-cest-ilya | Mi hermano está en casa. | Mon frère est à la maison.
+a1-cest-ilya | Hay empanadas para todos. | Il y a des empanadas pour tout le monde.
+a1-questions | ¿Cómo te llamás? | Comment tu t'appelles ?
+a1-questions | ¿Dónde vivís? | Où habites-tu ?
+a1-questions | No hablo bien español. | Je ne parle pas bien espagnol.
+a1-questions | ¿Cuánto cuesta este poncho? | Combien coûte ce poncho ?
+a1-questions | ¿Por qué no venís? | Pourquoi tu ne viens pas ?
+a1-questions | Nunca como carne. | Je ne mange jamais de viande.
+a1-questions | ¿Cuándo sale el micro? | Quand est-ce que le car part ?
+a1-questions | ¿Quién es esa mujer? | Qui est cette femme ?
+a1-possessifs | Mi papá trabaja en Cafayate. | Mon père travaille à Cafayate.
+a1-possessifs | Nuestros hijos están en la escuela. | Nos enfants sont à l'école.
+a1-possessifs | ¿Es tu libro? | C'est ton livre ?
+a1-possessifs | Esta mochila es mía. | Ce sac est à moi.
+a1-possessifs | Sus amigos son argentinos. | Leurs amis sont argentins.
+a1-possessifs | Su casa es muy linda, señora. | Votre maison est très jolie, madame.
+a1-possessifs | Un amigo mío vive en Jujuy. | Un ami à moi vit à Jujuy.
+a1-possessifs | Mis hermanas se llaman Ana y Sol. | Mes sœurs s'appellent Ana et Sol.
+a1-demonstratifs | Esta camisa es muy grande. | Cette chemise-ci est trop grande.
+a1-demonstratifs | ¿Ves aquel cerro? | Tu vois cette montagne là-bas ?
+a1-demonstratifs | ¿Ese libro es tuyo? | Ce livre-là est à toi ?
+a1-demonstratifs | Estas empanadas están riquísimas. | Ces empanadas sont délicieuses.
+a1-demonstratifs | ¿Qué es eso? | Qu'est-ce que c'est que ça ?
+a1-demonstratifs | Este año voy a la Argentina. | Cette année, je vais en Argentine.
+a1-demonstratifs | Aquel día llovía. | Ce jour-là, il pleuvait.
+a1-demonstratifs | Esto es para vos. | Ceci est pour toi.
+-:A1 | Me gusta mucho la música folclórica. | J'aime beaucoup la musique folklorique.
+-:A1 | A mis papás les gustan los viajes. | Mes parents aiment les voyages.
+-:A1 | Me duele la cabeza. | J'ai mal à la tête.
+-:A1 | ¿Te gusta bailar? | Est-ce que tu aimes danser ?
+-:A1 | A ella le encantan las empanadas. | Elle adore les empanadas.
+-:A1 | Me faltan dos euros. | Il me manque deux euros.
+-:A1 | Me interesa ese profesor. | Ce professeur m'intéresse.
+-:A1 | No nos gusta el frío. | Nous n'aimons pas le froid.
+a2-cod | Busco mis llaves y no las encuentro. | Je cherche mes clés et je ne les trouve pas.
+a2-cod | ¿El mate? Lo tomo todas las mañanas. | Le maté ? Je le bois tous les matins.
+a2-cod | ¿Conocés a Lucía? Sí, la conozco. | Tu connais Lucía ? Oui, je la connais.
+a2-cod | Compré frutas y las comí. | J'ai acheté des fruits et je les ai mangés.
+a2-cod | Te llamo mañana. | Je t'appelle demain.
+a2-cod | Nos invita a la fiesta. | Il nous invite à la fête.
+a2-cod | No lo sé. | Je ne le sais pas.
+a2-cod | Este poncho me lo llevo. | Ce poncho, je le prends.
+a2-coi | Le escribí una carta. | Je lui ai écrit une lettre.
+a2-coi | Se la di ayer. | Je la lui ai donnée hier.
+a2-coi | ¿Me prestás tu lapicera? | Tu me prêtes ton stylo ?
+a2-coi | Les dijimos la verdad. | Nous leur avons dit la vérité.
+a2-coi | Te lo mando esta noche. | Je te l'envoie ce soir.
+a2-coi | Me regaló un libro. | Elle m'a offert un livre.
+a2-coi | No nos explicó nada. | Il ne nous a rien expliqué.
+a2-coi | ¿Las llaves? Se las devuelvo mañana. | Les clés ? Je les lui rends demain.
+-:A2 | Lo voy a comprar mañana. | Je vais l'acheter demain.
+-:A2 | ¡Decímelo! | Dis-le-moi !
+-:A2 | No se lo digas a nadie. | Ne le dis à personne.
+-:A2 | Lo estoy leyendo. | Je suis en train de le lire.
+-:A2 | Sentate acá. | Assieds-toi ici.
+-:A2 | Te quiero ver. | Je veux te voir.
+-:A2 | No te preocupes. | Ne t'inquiète pas.
+-:A2 | Explicanoslo, por favor. | Explique-le-nous, s'il te plaît.
+a2-reflechis | Me levanto a las siete. | Je me lève à sept heures.
+a2-reflechis | Nos conocimos en Salta. | Nous nous sommes rencontrés à Salta.
+a2-reflechis | ¿Cómo te llamás? | Tu t'appelles comment ?
+a2-reflechis | Se durmió frente a la tele. | Il s'est endormi devant la télé.
+a2-reflechis | Se visten para la fiesta. | Elles s'habillent pour la fête.
+a2-reflechis | Me voy mañana. | Je m'en vais demain.
+a2-reflechis | Lavate las manos. | Lave-toi les mains.
+a2-reflechis | Se casaron en marzo. | Ils se sont mariés en mars.
+a2-cod | Veo a Pedro todos los días. | Je vois Pedro tous les jours.
+a2-cod | Buscamos un guía para la caminata. | Nous cherchons un guide pour la randonnée.
+a2-cod | Quiero mucho a mi abuela. | J'aime beaucoup ma grand-mère.
+a2-cod | ¿Conocés a alguien en Cachi? | Tu connais quelqu'un à Cachi ?
+a2-cod | Llamé al médico. | J'ai appelé le médecin.
+a2-cod | No conozco a nadie acá. | Je ne connais personne ici.
+a2-cod | Invitaron a todos sus amigos. | Ils ont invité tous leurs amis.
+a2-cod | Tengo tres hermanos. | J'ai trois frères.
+a2-comparatifs | Salta es más chica que Buenos Aires. | Salta est plus petite que Buenos Aires.
+a2-comparatifs | Mi hermano es mayor que yo. | Mon frère est plus âgé que moi.
+a2-comparatifs | Es la mejor empanada de la ciudad. | C'est la meilleure empanada de la ville.
+a2-comparatifs | Hace tanto calor como ayer. | Il fait aussi chaud qu'hier.
+a2-comparatifs | Tengo menos plata que vos. | J'ai moins d'argent que toi.
+a2-comparatifs | Este vino es buenísimo. | Ce vin est très très bon.
+a2-comparatifs | Ella habla español mejor que yo. | Elle parle mieux espagnol que moi.
+a2-comparatifs | Tiene más de cien libros. | Il a plus de cent livres.
+a2-futur-proche | Voy a viajar en enero. | Je vais voyager en janvier.
+a2-futur-proche | Hay que reservar el hotel. | Il faut réserver l'hôtel.
+a2-futur-proche | Tengo que trabajar el sábado. | Je dois travailler samedi.
+a2-futur-proche | ¿Qué estás haciendo? | Qu'est-ce que tu es en train de faire ?
+a2-futur-proche | Acabamos de llegar. | Nous venons d'arriver.
+a2-futur-proche | Va a llover esta tarde. | Il va pleuvoir cet après-midi.
+a2-futur-proche | Estoy cocinando. | Je suis en train de cuisiner.
+a2-futur-proche | Tenés que descansar. | Tu dois te reposer.
+-:A2 | No vino nadie. | Personne n'est venu.
+-:A2 | ¿Querés algo? | Tu veux quelque chose ?
+-:A2 | No comí nada. | Je n'ai rien mangé.
+-:A2 | No hay ningún problema. | Il n'y a aucun problème.
+-:A2 | ¿Alguien tiene un mapa? | Quelqu'un a une carte ?
+-:A2 | Nunca fui. | Je n'y suis jamais allé.
+-:A2 | Vinieron algunos amigos. | Quelques amis sont venus.
+-:A2 | Ninguna de mis hermanas habla francés. | Aucune de mes sœurs ne parle français.
+-:A2 | Este regalo es para vos. | Ce cadeau est pour toi.
+-:A2 | Gracias por todo. | Merci pour tout.
+-:A2 | Paseo por el centro. | Je me promène dans le centre.
+-:A2 | Estudio para hablar con mis amigos. | J'étudie pour parler avec mes amis.
+-:A2 | Se fue por la lluvia. | Il est parti à cause de la pluie.
+-:A2 | Lo compré por diez mil pesos. | Je l'ai acheté pour dix mille pesos.
+-:A2 | El micro sale para Jujuy. | Le car part pour Jujuy.
+-:A2 | Te llamo por la mañana. | Je t'appelle le matin.
+-:A2 | Vivo en Argentina desde hace tres meses. | Je vis en Argentine depuis trois mois.
+-:A2 | Llegué hace dos días. | Je suis arrivé il y a deux jours.
+-:A2 | Vamos a Cafayate en auto. | Nous allons à Cafayate en voiture.
+-:A2 | El negocio abre de nueve a doce. | Le magasin ouvre de neuf heures à midi.
+-:A2 | Te espero hasta las ocho. | Je t'attends jusqu'à huit heures.
+-:A2 | El libro está debajo de la mesa. | Le livre est sous la table.
+-:A2 | Viene de Tucumán. | Elle vient de Tucumán.
+-:A2 | Nos vemos en una hora. | On se voit dans une heure.
+b1-subj-obligation | Es necesario que vengas mañana. | Il faut que tu viennes demain.
+b1-subj-obligation | Espero que haga buen tiempo. | J'espère qu'il fera beau.
+b1-subj-obligation | Quiero que estén contentos. | Je veux que vous soyez contents.
+b1-subj-obligation | Es posible que vaya a Cachi. | Il est possible qu'elle aille à Cachi.
+b1-subj-obligation | ¡Ojalá haya lugar! | Pourvu qu'il y ait des places !
+b1-subj-obligation | No creo que sepa la verdad. | Je ne crois pas qu'il sache la vérité.
+b1-subj-obligation | Hace falta que salgamos temprano. | Il faut que nous partions tôt.
+b1-subj-obligation | Espero que me digas algo. | J'attends que tu me dises quelque chose.
+b1-subj-obligation | Te pido que me ayudes. | Je te demande de m'aider.
+b1-subj-obligation | Mi médico me aconseja que camine más. | Mon médecin me conseille de marcher plus.
+b1-subj-obligation | Quieren que nos quedemos a cenar. | Ils veulent que nous restions dîner.
+b1-subj-obligation | Prefiero que no fumes acá. | Je préfère que tu ne fumes pas ici.
+b1-subj-obligation | Decile que me llame. | Dis-lui qu'il m'appelle.
+b1-subj-obligation | Deseo que todo salga bien. | Je souhaite que tout se passe bien.
+b1-subj-obligation | Mi mamá no quiere que viaje solo. | Ma mère ne veut pas que je voyage seul.
+b1-subj-obligation | Les recomendamos que reserven con anticipación. | Nous vous recommandons de réserver à l'avance.
+b1-subj-doute | Me alegra que estés acá. | Je suis content que tu sois là.
+b1-subj-doute | Es una lástima que llueva. | C'est dommage qu'il pleuve.
+b1-subj-doute | Me molesta que llegue tarde. | Ça m'énerve qu'il arrive en retard.
+b1-subj-doute | Es normal que estés cansado. | C'est normal que tu sois fatigué.
+b1-subj-doute | Tengo miedo de que no venga. | J'ai peur qu'il ne vienne pas.
+b1-subj-doute | Es importante que duermas bien. | Il est important que tu dormes bien.
+b1-subj-doute | Me sorprende que no conteste. | Ça me surprend qu'elle ne réponde pas.
+b1-subj-doute | Le gusta que hablemos español. | Ça lui plaît que nous parlions espagnol.
+b1-subj-doute | Creo que está en su casa. | Je crois qu'il est chez lui.
+b1-subj-doute | No creo que sea caro. | Je ne pense pas que ce soit cher.
+b1-subj-doute | Quizás venga mañana. | Peut-être qu'il viendra demain.
+b1-subj-doute | Es evidente que tenés razón. | Il est évident que tu as raison.
+b1-subj-doute | Dudo que haya gente. | Je doute qu'il y ait du monde.
+b1-subj-doute | Es probable que nieve en la puna. | Il est probable qu'il neige sur la puna.
+b1-subj-doute | Me parece que está cerrado. | Il me semble que c'est fermé.
+b1-subj-doute | No es verdad que los argentinos coman solo carne. | Il n'est pas vrai que les Argentins mangent seulement de la viande.
+-:B1 | Cuando llegue, te llamo. | Quand j'arriverai, je t'appellerai.
+-:B1 | Cuando llego, tomo un mate. | Quand j'arrive, je bois un maté.
+-:B1 | Te lo digo para que lo sepas. | Je te le dis pour que tu le saches.
+-:B1 | Volvé antes de que oscurezca. | Rentre avant qu'il fasse nuit.
+-:B1 | En cuanto tengas tiempo, escribime. | Dès que tu auras le temps, écris-moi.
+-:B1 | Vamos a esperar hasta que llegue. | Nous attendrons jusqu'à ce qu'il arrive.
+-:B1 | Después de que te vayas, cierro. | Après que tu seras parti, je fermerai.
+-:B1 | Me voy a ir sin que lo sepa. | Je partirai sans qu'il le sache.
+b1-relatifs | La mujer que canta es mi tía. | La femme qui chante est ma tante.
+b1-relatifs | Es el pueblo donde nací. | C'est le village où je suis né.
+b1-relatifs | Lo que decís es verdad. | Ce que tu dis est vrai.
+b1-relatifs | El amigo con quien viajo es chileno. | L'ami avec qui je voyage est chilien.
+b1-relatifs | El libro que me prestaste es genial. | Le livre que tu m'as prêté est génial.
+b1-relatifs | No entiendo lo que pasa. | Je ne comprends pas ce qui se passe.
+b1-relatifs | La casa de la que te hablo está en venta. | La maison dont je te parle est à vendre.
+b1-relatifs | Los que quieran venir son bienvenidos. | Ceux qui veulent venir sont les bienvenus.
+-:B1 | Ese chico es muy despierto. | Ce garçon est très éveillé.
+-:B1 | Estoy despierto desde las cinco. | Je suis réveillé depuis cinq heures.
+-:B1 | La sopa está lista. | La soupe est prête.
+-:B1 | Tu hermano es muy listo. | Ton frère est très intelligent.
+-:B1 | Estas bananas todavía están verdes. | Ces bananes ne sont pas encore mûres.
+-:B1 | Mi abuelo está enfermo. | Mon grand-père est malade.
+-:B1 | Esta película es aburrida. | Ce film est ennuyeux.
+-:B1 | Estoy aburrido en casa. | Je m'ennuie à la maison.
+-:B1 | Nunca vi la nieve. | Je n'ai jamais vu la neige.
+-:B1 | Ayer fui al mercado. | Hier, je suis allé au marché.
+-:B1 | Cuando llegué, el micro ya había salido. | Quand je suis arrivé, le car était déjà parti.
+-:B1 | ¿Ya comiste locro? | Tu as déjà mangé du locro ?
+-:B1 | Me dijo que había perdido las llaves. | Elle m'a dit qu'elle avait perdu ses clés.
+-:B1 | Esta semana trabajé mucho. | Cette semaine, j'ai beaucoup travaillé.
+-:B1 | Ya habíamos cenado. | Nous avions déjà dîné.
+-:B1 | Nunca lo había escuchado cantar. | Je ne l'avais jamais entendu chanter.
+b1-discours | Me dijo que estaba cansado. | Il m'a dit qu'il était fatigué.
+b1-discours | Dijo que vendría mañana. | Elle a dit qu'elle viendrait demain.
+b1-discours | Me preguntaron dónde vivía. | Ils m'ont demandé où j'habitais.
+b1-discours | Me pidió que lo esperara. | Il m'a demandé de l'attendre.
+b1-discours | Mi mamá dice que hace frío en Salta. | Ma mère dit qu'il fait froid à Salta.
+b1-discours | Dijo que había ido a Jujuy. | Il a dit qu'il était allé à Jujuy.
+b1-discours | Le pregunté si quería bailar. | Je lui ai demandé si elle voulait danser.
+b1-discours | El guía nos dijo que no tocáramos las piedras. | Le guide nous a dit de ne pas toucher les pierres.
+-:B1 | Acá se habla español. | Ici, on parle espagnol.
+-:B1 | Se venden casas. | On vend des maisons.
+-:B1 | En Salta se come muy bien. | On mange très bien à Salta.
+-:B1 | ¿Cómo se escribe? | Comment ça s'écrit ?
+-:B1 | No se puede fumar acá. | On ne peut pas fumer ici.
+-:B1 | La catedral se construyó en el siglo XIX. | On a construit la cathédrale au XIXe siècle.
+-:B1 | Se dice que el invierno va a ser frío. | On dit que l'hiver sera froid.
+-:B1 | Se busca mozo. | On cherche un serveur.
+-:B2 | Quería que vinieras conmigo. | Je voulais que tu viennes avec moi.
+-:B2 | Me pidió que lo ayudara. | Il m'a demandé que je l'aide.
+-:B2 | Fue una lástima que no pudiera venir. | C'était dommage qu'il ne puisse pas venir.
+-:B2 | Hablaba como si supiera todo. | Elle parlait comme si elle savait tout.
+-:B2 | Me gustaría que fueras más paciente. | J'aimerais que tu sois plus patient.
+-:B2 | No creí que dijera la verdad. | Je n'ai pas cru qu'il dise la vérité.
+-:B2 | Se fueron antes de que llegáramos. | Ils sont partis avant que nous arrivions.
+-:B2 | ¡Ojalá tuviera más tiempo! | Si seulement j'avais plus de temps !
+b2-cond-passe | Si tengo tiempo, voy a ir. | Si j'ai le temps, je viendrai.
+b2-cond-passe | Si tuviera plata, viajaría a la Patagonia. | Si j'avais de l'argent, je voyagerais en Patagonie.
+b2-cond-passe | Si hubieras venido, te habrías divertido. | Si tu étais venu, tu te serais amusé.
+b2-cond-passe | Si querés, podemos ir a la peña. | Si tu veux, on peut aller à la peña.
+b2-cond-passe | ¿Qué harías en mi lugar? | Que ferais-tu à ma place ?
+b2-cond-passe | Si llueve, nos quedamos en casa. | S'il pleut, nous resterons à la maison.
+b2-cond-passe | Si lo hubiera sabido, no habría venido. | Si je l'avais su, je ne serais pas venu.
+b2-cond-passe | Iría con vos si pudiera. | J'irais avec toi si je pouvais.
+-:B2 | Busco un departamento que tenga terraza. | Je cherche un appartement qui ait une terrasse.
+-:B2 | Tengo un departamento que tiene terraza. | J'ai un appartement qui a une terrasse.
+-:B2 | No hay nadie que sepa hacerlo. | Il n'y a personne qui sache le faire.
+-:B2 | Hacé lo que quieras. | Fais ce que tu veux.
+-:B2 | ¿Conocés a alguien que hable quechua? | Connais-tu quelqu'un qui parle quechua ?
+-:B2 | El que llegue primero elige. | Celui qui arrivera le premier choisira.
+-:B2 | Necesitamos un guía que conozca la puna. | Nous avons besoin d'un guide qui connaisse la puna.
+-:B2 | Vayas donde vayas, te voy a seguir. | Où que tu ailles, je te suivrai.
+b2-subj-conjonctions | Aunque es tarde, te voy a llamar. | Bien qu'il soit tard, je vais t'appeler.
+b2-subj-conjonctions | Aunque llueva mañana, vamos a ir. | Même s'il pleut demain, nous irons.
+b2-subj-conjonctions | Aunque hacía frío, no llevó abrigo. | Bien qu'il fasse froid, il n'a pas pris de manteau.
+b2-subj-conjonctions | Aunque me lo pidieras, no lo haría. | Même si tu me le demandais, je ne le ferais pas.
+b2-subj-conjonctions | A pesar del cansancio, seguimos. | Malgré la fatigue, nous avons continué.
+b2-subj-conjonctions | Salió aunque estaba enfermo. | Il est sorti même s'il était malade.
+b2-subj-conjonctions | Hagas lo que hagas, hacelo bien. | Quoi que tu fasses, fais-le bien.
+b2-subj-conjonctions | Aunque lo leí dos veces, no lo entendí. | Bien que je l'aie lu deux fois, je ne l'ai pas compris.
+-:B2 | Volví a estudiar piano. | J'ai recommencé à étudier le piano.
+-:B2 | Dejó de fumar el año pasado. | Elle a arrêté de fumer l'an dernier.
+-:B2 | Se puso a llover. | Il s'est mis à pleuvoir.
+-:B2 | Sigo trabajando los sábados. | Je continue à travailler le samedi.
+-:B2 | Llevo dos años aprendiendo español. | Cela fait deux ans que j'apprends l'espagnol.
+-:B2 | Acabo de terminar. | Je viens tout juste de finir.
+-:B2 | Terminó aceptando. | Il a fini par accepter.
+-:B2 | Dejamos de vernos. | Nous avons cessé de nous voir.
+-:B2 | Se puso rojo. | Il est devenu tout rouge.
+-:B2 | Se hizo médica. | Elle est devenue médecin.
+-:B2 | Se volvió loco. | Il est devenu fou.
+-:B2 | El cielo se puso gris. | Le ciel est devenu gris.
+-:B2 | Con el tiempo se volvió más tranquilo. | Avec le temps, il est devenu plus calme.
+-:B2 | Mi hijo se puso muy alto. | Mon fils est devenu très grand.
+-:B2 | Me enojé. | Je me suis mis en colère.
+-:B2 | Se hicieron amigos. | Ils sont devenus amis.
+b2-passif | La ciudad fue fundada en 1582. | La ville a été fondée en 1582.
+b2-passif | El puente fue construido por los ingleses. | Le pont a été construit par les Anglais.
+b2-passif | Los resultados serán publicados mañana. | Les résultats seront publiés demain.
+b2-passif | El ladrón fue detenido por la policía. | Le voleur a été arrêté par la police.
+b2-passif | Esta canción fue escrita por un salteño. | Cette chanson a été écrite par un salteño.
+b2-passif | Las entradas se venden por internet. | Les billets sont vendus en ligne.
+b2-passif | La ruta está cerrada por la nieve. | La route est fermée à cause de la neige.
+b2-passif | El museo fue renovado el año pasado. | Le musée a été rénové l'an dernier.
+-:B2 | Se me olvidaron las llaves. | J'ai oublié mes clés.
+-:B2 | Se me cayó el celular. | Mon téléphone est tombé.
+-:B2 | Se rompió el vaso. | Le verre s'est cassé.
+-:B2 | Se nos fue el colectivo. | Le bus nous est passé sous le nez.
+-:B2 | Se me perdió la billetera. | J'ai perdu mon portefeuille.
+-:B2 | Se le rompieron los anteojos. | Il a cassé ses lunettes sans le faire exprès.
+-:B2 | Se me ocurrió una idea. | Il m'est venu une idée.
+-:B2 | Se te acabó la batería. | La batterie de ton téléphone est morte.
+-:B2 | Pienso mucho en vos. | Je pense souvent à toi.
+-:B2 | Se casó con un salteño. | Elle s'est mariée avec un salteño.
+-:B2 | No me acuerdo de su nombre. | Je ne me souviens pas de son nom.
+-:B2 | Soñamos con la montaña. | Nous avons rêvé de la montagne.
+-:B2 | Depende de vos. | Ça dépend de toi.
+-:B2 | Se acostumbró al clima. | Il s'est habitué au climat.
+-:B2 | Decidí aprender guitarra. | J'ai décidé d'apprendre la guitare.
+-:B2 | Se enamoró de él. | Elle est tombée amoureuse de lui.
+-:B2 | Para ser extranjero, habla muy bien. | Pour un étranger, il parle très bien.
+-:B2 | El trabajo tiene que estar listo para el lunes. | Le travail doit être fini pour lundi.
+-:B2 | Lo hice por vos. | Je l'ai fait pour toi, à ta place.
+-:B2 | Está por salir. | Il est sur le point de partir.
+-:B2 | El informe está por hacer. | Le rapport reste à faire.
+-:B2 | Para mí, es la mejor peña de Salta. | Pour moi, c'est la meilleure peña de Salta.
+-:B2 | Me enteré por un amigo. | Je l'ai appris par un ami.
+-:B2 | Pasamos por Humahuaca. | Nous sommes passés par Humahuaca.
+-:C1 | Le dije que me esperara. | Je lui ai dit de m'attendre.
+-:C1 | Querría que lo ayudáramos. | Il voudrait que nous l'aidions.
+-:C1 | Dudaba que hubiera entendido. | Je doutais qu'elle ait compris.
+-:C1 | Le sorprendió que no hubiera venido nadie. | Il a été surpris que personne ne soit venu.
+-:C1 | No pensé que viniera. | Je ne pensais pas qu'il viendrait.
+-:C1 | Nos aconsejaron que saliéramos antes del amanecer. | Ils nous ont conseillé de partir avant l'aube.
+-:C1 | Estaba contenta de que hubiéramos ganado. | Elle était contente que nous ayons gagné.
+-:C1 | Hacía falta que lo supieras. | Il fallait que tu le saches.
+-:C1 | Que yo sepa, todavía no llegó. | Que je sache, il n'est pas encore arrivé.
+-:C1 | El hecho de que llegue tarde no me sorprende. | Le fait qu'il soit en retard ne m'étonne pas.
+-:C1 | Por más que insista, no voy a ceder. | Il a beau insister, je ne céderai pas.
+-:C1 | No es que no quiera, es que no puede. | Ce n'est pas qu'il ne veuille pas, c'est qu'il ne peut pas.
+-:C1 | Como quieras. | Comme tu voudras.
+-:C1 | Se fue sin que nadie se diera cuenta. | Il est parti sans que personne ne s'en rende compte.
+-:C1 | Por lo que sé, la ruta está abierta. | Pour autant que je sache, la route est ouverte.
+-:C1 | Que venga quien quiera. | Vienne qui voudra.
+-:C1 | Lo mejor es el paisaje. | Le meilleur, c'est le paysage.
+-:C1 | No sabés lo difícil que es. | Tu ne sais pas à quel point c'est difficile.
+-:C1 | Lo del auto me preocupa. | L'histoire de la voiture m'inquiète.
+-:C1 | Lo importante es participar. | Ce qui est important, c'est de participer.
+-:C1 | No entendí lo que quería. | Je n'ai pas compris ce qu'il voulait.
+-:C1 | ¿Viste lo bien que canta? | Tu as vu comme elle chante bien ?
+-:C1 | Lo más gracioso es que no se dio cuenta. | Le plus drôle, c'est qu'il ne s'en est pas rendu compte.
+-:C1 | Te doy todo lo que tengo. | Je te donne tout ce que j'ai.
+-:C1 | El mate lo preparo yo. | Le maté, je le prépare moi-même.
+-:C1 | A mi hermana le conté todo. | À ma sœur, je lui ai tout raconté.
+-:C1 | Esos libros los leí en Argentina. | Ces livres, je les ai lus en Argentine.
+-:C1 | A mí el fútbol no me interesa. | Moi, le foot, ça ne m'intéresse pas.
+-:C1 | Lo vi a él, pero no a ella. | Je l'ai vu, lui, mais pas elle.
+-:C1 | Las llaves las tiene Juan. | Les clés, c'est Juan qui les a.
+-:C1 | Es a vos a quien hablo. | C'est à toi que je parle.
+-:C1 | Lo que me gusta es la música del norte. | Ce que j'aime, c'est la musique du Nord.
+-:C1 | Llegó corriendo. | Il est arrivé en courant.
+-:C1 | Estudiando todos los días, vas a mejorar. | En étudiant tous les jours, tu progresseras.
+-:C1 | Lo vi cruzando la calle. | Je l'ai vu traverser la rue.
+-:C1 | Pasamos la tarde tocando la guitarra. | Nous avons passé l'après-midi à jouer de la guitare.
+-:C1 | Aprendió español mirando series. | Elle a appris l'espagnol en regardant des séries.
+-:C1 | Salió dando un portazo. | Il est sorti en claquant la porte.
+-:C1 | Recibí una caja que contenía libros. | J'ai reçu une boîte contenant des livres.
+-:C1 | Voy mejorando. | Je vais de mieux en mieux.
+-:C1 | Hacía frío; sin embargo, salimos. | Il faisait froid ; cependant, nous sommes sortis.
+-:C1 | No había más micros; por lo tanto, dormimos allá. | Il n'y avait plus de bus ; par conséquent, nous avons dormi là-bas.
+-:C1 | En cuanto al precio, lo hablamos mañana. | Quant au prix, nous en parlerons demain.
+-:C1 | Dado que llueve, el recital se suspende. | Étant donné qu'il pleut, le concert est annulé.
+-:C1 | Por un lado es caro y, por otro, queda lejos. | D'une part c'est cher, d'autre part c'est loin.
+-:C1 | A fin de cuentas, todo salió bien. | En fin de compte, tout s'est bien passé.
+-:C1 | No solo canta, sino que también baila. | Non seulement il chante, mais en plus il danse.
+-:C1 | Es decir, no tenemos opción. | Autrement dit, nous n'avons pas le choix.
+-:C2 | Aunque es rico, vive con sencillez. | Bien qu'il soit riche, il vit simplement.
+-:C2 | Aunque fuera rico, viviría con sencillez. | Même s'il était riche, il vivrait simplement.
+-:C2 | Busco el libro que habla de Güemes. | Je cherche le livre qui parle de Güemes.
+-:C2 | Busco un libro que hable de Güemes. | Je cherche un livre qui parle de Güemes.
+-:C2 | Me dijo que viniera. | Il m'a dit de venir.
+-:C2 | Me dijo que venía. | Il m'a dit qu'il venait.
+-:C2 | No digo que no tengas razón. | Je ne dis pas que tu as tort.
+-:C2 | Entiendo que estés enojado. | Je comprends que tu sois fâché.
+-:C2 | Serán las tres. | Il doit être à peu près trois heures.
+-:C2 | Se habrá olvidado de la cita. | Il aura oublié le rendez-vous.
+-:C2 | Tendría veinte años en esa época. | Elle devait avoir vingt ans à l'époque.
+-:C2 | ¿Dónde estará mi celular? | Où peut bien être mon téléphone ?
+-:C2 | Habrá tenido algún problema. | Il a sûrement eu un problème.
+-:C2 | ¿Quién sería? | Qui cela pouvait-il bien être ?
+-:C2 | El que infringiere la ley será castigado. | Quiconque enfreindra la loi sera puni.
+-:C2 | Supongo que estará cansado. | Je suppose qu'il est fatigué.
+-:C2 | Esperame un minutito. | Attends-moi une petite minute.
+-:C2 | Viven en una casita. | Ils vivent dans une toute petite maison.
+-:C2 | ¡Qué perrazo! | Quel énorme chien !
+-:C2 | Recibió un codazo. | Il s'est pris un grand coup de coude.
+-:C2 | Mi nieto todavía es chiquitito. | Mon petit-fils est encore tout petit.
+-:C2 | Vení ahorita, mi amorcito. | Viens tout de suite, mon chou.
+-:C2 | Había un gentío. | Il y avait une foule de gens.
+-:C2 | Este pueblito es encantador. | Ce petit village est charmant.
+-:C2 | ¿Están listos, chicos? | Vous êtes prêts, les amis ?
+-:C2 | ¿Querés un mate? | Tu veux un maté ?
+-:C2 | Tomá el colectivo hasta el centro. | Prends le bus jusqu'au centre.
+-:C2 | La guagua está durmiendo. | Le petit est en train de dormir.
+-:C2 | ¡Vení para acá, chango! | Viens ici, gamin !
+-:C2 | Estacioné el auto frente a la casa. | J'ai garé la voiture devant la maison.
+-:C2 | Se puso la campera porque hacía frío. | Il a mis sa veste parce qu'il faisait froid.
+-:C2 | Este buzo es re lindo. | Ce pull est vraiment joli.
+-:C2 | Me di cuenta de que era tarde. | Je me suis rendu compte qu'il était tard.
+-:C2 | Estoy seguro de que va a venir. | Je suis sûr qu'il viendra.
+-:C2 | Había mucha gente. | Il y avait beaucoup de gens.
+-:C2 | Si hubiera sabido, habría venido. | Si j'avais su, je serais venu.
+-:C2 | Piensa que tiene razón. | Il pense qu'il a raison.
+-:C2 | Llegó ayer y se fue hoy. | Il est arrivé hier et il est reparti aujourd'hui.
+-:C2 | Me acuerdo de que bailamos toda la noche. | Je me souviens que nous avons dansé toute la nuit.
+-:C2 | Díganles que vengan. | Dites-leur de venir.

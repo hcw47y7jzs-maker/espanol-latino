@@ -11,8 +11,8 @@ import lexique as L
 PACK = pathlib.Path(__file__).resolve().parents[2] / "frances/packs/fr-FR"
 CONJ = json.load(open(os.environ.get("CONJ", "/home/claude/fr/conj.json")))
 vocab = json.loads((PACK / "vocab.json").read_text(encoding="utf-8"))["words"]
-ETRE = set("aller venir devenir revenir arriver partir repartir rester tomber naître mourir entrer rentrer sortir monter remonter descendre retourner parvenir".split())
-SKIP = {"pleuvoir", "falloir", "foutre", "chier"}
+ETRE = set("aller venir devenir revenir arriver partir repartir rester tomber naître mourir entrer rentrer sortir monter remonter descendre retourner parvenir apparaître".split())
+SKIP = {"enfuir", "moquer", "dépêcher", "importer", "pleuvoir", "falloir", "foutre", "chier"}
 ES = {"être": "ser, estar", "avoir": "tener, haber", "rendre": "devolver", "tenir": "sostener, tener agarrado", "servir": "servir", "sentir": "sentir, oler", "mettre": "poner", "valoir": "valer", "suffire": "alcanzar, bastar", "plaire": "gustar"}
 AV = {"ms": 0, "mp": 1, "fs": 2, "fp": 3}
 

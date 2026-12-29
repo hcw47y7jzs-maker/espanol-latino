@@ -1,0 +1,79 @@
+# Temas de expresión escrita
+# nivel | consigna (las {a|b|c} dan variantes) | palabras min-max | género | puntos de gramática (opcional)
+
+A1 | Escribile un mensaje a {un amigo francés|tu nueva vecina|tu profesor de francés} para presentarte: tu nombre, tu edad, tu ciudad, tu trabajo y {dos cosas que te gustan|tu familia|un día normal}. | 30-60 | message | a1-etre-avoir,a1-articles
+A1 | Describí {tu casa|tu pieza|tu barrio}: cómo es, qué hay y qué te gusta {más|menos|hacer ahí}. | 30-60 | description | a1-cest-ilya,a1-adjectifs
+A1 | Describí a {tu mejor amigo|alguien de tu familia|tu vecino}: su aspecto, su carácter y {qué le gusta|su trabajo|qué hacen juntos}. | 30-60 | description | a1-adjectifs,a1-possessifs
+A1 | Contá tu día {del lunes|del sábado|ideal}: a qué hora te levantás, qué comés, {adónde vas|qué hacés a la noche|con quién hablás}. | 40-70 | récit | a2-reflechis
+A1 | Escribí una lista de compras comentada para {un asado con amigos franceses|un desayuno a la francesa|un picnic} y explicá {para quién es|cuánto sale más o menos|qué preferís}. | 30-60 | liste | a1-partitifs
+A1 | Escribí un mensaje para {proponer un café|invitar a un amigo al cine|proponer un paseo} {el sábado a la tarde|el domingo a la mañana|esta noche}: lugar, hora y qué hay que llevar. | 30-50 | message | a1-questions
+A1 | Describí {tu ciudad|París según lo que sabés|tu pueblo ideal}: {el clima|los lugares importantes|qué se puede hacer}. | 40-70 | description | a1-cest-ilya
+A1 | Decí qué te gusta y qué no te gusta de {la comida|la música|el deporte} y {por qué|con quién lo compartís|desde cuándo}. | 30-60 | opinion | a1-articles,a1-negation
+A1 | Escribile una postal a {tu mamá|un amigo francés|tu abuela} desde {París|Marsella|el Mont-Saint-Michel}: dónde estás, qué tiempo hace, qué ves. | 30-60 | carte postale | a1-cest-ilya
+A1 | Escribí un diálogo corto {en la panadería|en el café|en el subte}: pedís algo, preguntás el precio y {pagás|pedís una bolsa|agradecés}. | 40-70 | dialogue | a1-questions,a1-partitifs
+A1 | Escribí preguntas para {conocer a un compañero nuevo|entrevistar a un músico|conocer a tu compañera de departamento}: por lo menos {seis|ocho|siete}, variadas. | 30-60 | questions | a1-questions
+A1 | Presentá {tu mascota|tu comida preferida|tu objeto preferido}: cómo es y {por qué te gusta|de dónde viene|qué hacés con eso}. | 30-60 | description | a1-adjectifs
+A2 | Contá {tu último fin de semana|tus últimas vacaciones|una fiesta}: adónde fuiste, con quién, qué hiciste y {qué fue lo mejor|qué salió mal|qué comiste}. | 60-100 | récit | a2-auxiliaire
+A2 | Escribile un mail a {un hotel de Lyon|un camping de Bretaña|una pensión de Niza} para reservar: fechas, cantidad de personas y {una pregunta sobre el desayuno|una pregunta sobre el transporte|un pedido especial}. | 60-100 | mail | a2-temps,a2-lieux
+A2 | Explicale a un amigo francés cómo se {prepara el mate|hacen las empanadas salteñas|hace un asado}: ingredientes, pasos y {un consejo|un error que hay que evitar|con qué se acompaña}. | 60-100 | recette | a2-quantite
+A2 | Compará {Salta y París|la vida en el campo y en la ciudad|la comida argentina y la francesa}: {el ritmo|los precios|la gente}, y decí qué preferís. | 60-100 | comparaison | a2-comparatifs
+A2 | Contá qué vas a hacer {el año que viene|en tus próximas vacaciones|cuando llegues a Francia}: tres planes y {por qué|con quién|cuánto va a costar}. | 60-100 | projet | a2-futur-proche
+A2 | Dejale una nota a {tu compañero de departamento|tu vecina|tu jefe} para explicarle {que vas a llegar tarde|que se rompió algo|que te vas unos días} y pedirle un favor. | 50-90 | message | a2-coi,a2-cod
+A2 | Describí una costumbre {de tu familia|de Salta|de tu escuela}: cuándo es, qué se hace y {qué se come|qué te gusta|quién participa}. | 60-100 | description | a2-reflechis
+A2 | Escribí un aviso para {alquilar una pieza|vender tu bicicleta|buscar un intercambio de idiomas}: datos, precio u horario y {condiciones|cómo contactarte|por qué es una buena oferta}. | 50-90 | annonce | a2-contractes
+A2 | Contale al médico {un dolor de espalda|un resfrío|un accidente en bicicleta}: desde cuándo, qué sentís y {qué tomaste|qué estabas haciendo|qué no podés hacer}. | 50-90 | dialogue | a2-temps
+A2 | Contá {tu primer día de trabajo|tu primer viaje en avión|tu primer día de francés} y {cómo te sentías|a quién conociste|qué aprendiste}. | 60-100 | récit | a2-auxiliaire
+B1 | Contá {un malentendido por el idioma|una noche inolvidable|un viaje que salió mal} usando el *imparfait* para el decorado y el *passé composé* para los hechos. {Terminá con una lección|Terminá con un chiste|Terminá con una pregunta}. | 100-160 | récit | b1-pc-imparfait
+B1 | Escribile a un amigo francés que {quiere mudarse a Argentina|va a pasar un mes en Salta|quiere aprender español}: consejos, advertencias y {tres lugares|tres costumbres|tres palabras} imprescindibles. | 100-160 | lettre | b1-subj-obligation
+B1 | Dá tu opinión: {¿hay que prohibir los celulares en la escuela?|¿es mejor vivir solo o compartir departamento?|¿trabajar desde casa es una ventaja?} Dos argumentos a favor, uno en contra y {un ejemplo personal|una propuesta|una conclusión clara}. | 100-160 | opinion | b1-connecteurs,b1-subj-doute
+B1 | Escribí una queja a {una empresa de trenes|un negocio por internet|el dueño del departamento}: qué pasó, qué pedís y {para cuándo|qué vas a hacer si no contestan|qué pruebas tenés}. | 100-150 | réclamation | b1-pqp,b1-discours
+B1 | Imaginá: {si ganaras la lotería|si pudieras vivir en otra época|si fueras intendente de tu ciudad}, ¿qué harías? {Explicá por qué|Contá el primer día|Decí qué no harías nunca}. | 100-150 | hypothèse | b1-si
+B1 | Presentá {una película argentina|un libro que te marcó|una canción de folklore} a alguien que no la conoce: de qué trata, qué te gusta y {a quién se la recomendás|qué te hizo sentir|qué cambiarías}. | 100-160 | critique | b1-relatifs
+B1 | Contá una conversación {con un taxista|con tu abuela|con un vecino pesado} en estilo indirecto y {decí qué pensaste|explicá cómo terminó|contá qué no te animaste a decir}. | 100-150 | récit | b1-discours
+B1 | Describí {a una persona que admirás|el trabajo de tus sueños|el lugar donde te sentís bien} con frases relativas y {un recuerdo|una comparación|un deseo}. | 100-150 | portrait | b1-relatifs,b1-y-en
+B1 | Escribí la presentación de {una fiesta salteña|un barrio que conocés|un deporte} para la página de una asociación francesa, con {horarios y consejos|un poco de historia|una invitación a venir}. | 100-150 | présentation | b1-connecteurs
+B1 | Tu amigo {perdió el trabajo|se peleó con su pareja|no se anima a viajar solo}: escribile para darle ánimo y {dos consejos|contarle una experiencia tuya|proponerle un plan}. | 90-140 | lettre | b1-subj-doute
+B2 | Escribí un artículo sobre {la vida sin auto|el turismo de masas|la comida rápida} con un título, una entrada y {dos testimonios inventados|datos y una crítica|una conclusión abierta}. | 160-240 | article | b2-passif,b2-mise-en-relief
+B2 | Escribí una carta al diario para {protestar contra el cierre de una biblioteca|defender las siestas en el trabajo|criticar los precios de los alquileres}: {tono firme|tono irónico|tono conciliador}. | 160-240 | courrier des lecteurs | b2-subj-conjonctions
+B2 | Contá una decisión de la que te arrepentís {en el trabajo|en un viaje|en una amistad}: qué hiciste, qué tendrías que haber hecho y {qué habría cambiado|qué aprendiste|a quién le pedirías perdón}. | 160-230 | récit | b2-cond-passe
+B2 | Hacé la crítica de {un restaurante|una serie|un recital}: contexto, puntos fuertes, puntos débiles y {una recomendación|una comparación|una nota final justificada}. | 150-220 | critique | b2-relatifs-composes
+B2 | Presentá los pros y los contras de {aprender un idioma solo|vivir en el extranjero|estudiar después de los treinta} con conectores variados y {tu posición|una pregunta al lector|un ejemplo concreto}. | 160-240 | essai | b2-subj-conjonctions
+B2 | Escribí un mail profesional para {anunciar un atraso|pedir un aumento|proponer un proyecto}: claro, amable y {con una fecha|con una solución|con dos opciones}. | 130-200 | mail professionnel | b2-verbes-prepositions
+B2 | Escribí el comienzo de un cuento que empieza {en un tren de noche|en un bar vacío|en una casa cerrada hace años} con {un objeto misterioso|una llamada|un reencuentro}. | 160-240 | nouvelle | b2-gerondif
+B2 | Explicá {por qué la gente emigra|cómo cambió el trabajo en diez años|qué perdimos con los celulares} dando {causas y consecuencias|dos puntos de vista|un ejemplo de tu familia}. | 160-240 | exposé | b2-mise-en-relief
+B2 | Resumí para un amigo {una noticia de esta semana|un documental|una charla} y {dá tu opinión|discutí un punto|proponé otra solución}. | 140-210 | résumé | b2-negation
+B2 | Escribí un discurso corto para {un casamiento|una despedida del trabajo|un cumpleaños de ochenta años}: {una anécdota|un chiste|un deseo} y un brindis. | 140-210 | discours | b2-accord-cod
+C1 | Escribí una carta de presentación para {un puesto en un hotel de Annecy|una beca en París|un voluntariado en Marsella} destacando {tu experiencia|tus idiomas|tu capacidad de adaptación}. | 200-300 | lettre formelle | c1-nominalisation
+C1 | Escribí un ensayo: {¿una lengua cambia nuestra manera de pensar?|¿se puede ser de dos lugares a la vez?|¿la nostalgia sirve para algo?} con {una concesión|una cita|un contraejemplo}. | 220-320 | essai | c1-concession,c1-inversion
+C1 | Escribí el editorial de un diario local sobre {el agua|los jóvenes que se van del pueblo|la cultura gratuita}, {en tono firme|en tono mesurado|con ironía}. | 220-300 | éditorial | c1-nominalisation
+C1 | Describí un lugar que ya no existe {de tu infancia|de tu ciudad|que te contaron}, cuidando {los sonidos|la luz|los silencios}. | 200-300 | texte littéraire | c1-ne-expletif
+C1 | Respondé por escrito a una persona que afirma que {viajar no enseña nada|los libros van a desaparecer|el francés es una lengua inútil}: reconocé una parte de razón y {refutá el resto|proponé otra mirada|terminá con una pregunta}. | 200-300 | réponse argumentée | c1-concession
+C1 | Escribí el informe de {una reunión difícil|un proyecto que fracasó|una encuesta en tu barrio} con {recomendaciones|un balance|los próximos pasos}. | 200-300 | rapport | c1-nominalisation,c1-futur-anterieur
+C1 | Escribí el perfil de {un artesano salteño|una enfermera de noche|un chofer de larga distancia} para una revista, con {una escena|una cita|un contraste}. | 220-320 | portrait | c1-ne-expletif
+C1 | Imaginá tu vida dentro de veinte años {en París|en un pueblo de Francia|de vuelta en Salta} usando el *futur antérieur* y {una duda|un arrepentimiento|una certeza}. | 200-280 | projection | c1-futur-anterieur
+C2 | Escribí una escena en *passé simple*: {una despedida en un puerto|un duelo de miradas en un café|la llegada de un extranjero a un pueblo}, {sin decir nunca la emoción|con un narrador poco confiable|con una sola línea de diálogo}. | 250-380 | fiction | c2-passe-simple
+C2 | Contá el mismo hecho dos veces, {un choque de autos|una cena familiar|un robo ridículo}: primero en francés familiar, después {como un informe de policía|como una novela del siglo XIX|como un comunicado oficial}. | 250-380 | exercice de style | c2-registres
+C2 | Escribí un ensayo breve sobre {lo que no se puede traducir|el acento propio|la palabra « dépaysement »}, {con humor|con rigor|en segunda persona}. | 260-380 | essai | c2-registres
+C2 | Escribí una crónica para la radio sobre {el francés de los argentinos|los porteros de París|el arte de quejarse}, {con ritmo oral|con repeticiones buscadas|con un final inesperado}. | 240-360 | chronique | c2-registres
+C2 | Traducí y adaptá, sin calcar, {una zamba que conozcas contada en prosa|un chiste argentino|una receta de tu abuela}, y {justificá dos elecciones|explicá qué se pierde|proponé dos versiones}. | 240-360 | traduction commentée | c2-homophones
+C2 | Escribí una carta que {no se va a mandar|llega veinte años tarde|la persona equivocada va a leer}, en un francés {clásico|seco|poético}. | 250-380 | lettre littéraire | c2-passe-simple
+C2 | Discutí una idea de {la ciudad ideal|la justicia|la pereza} retomando los argumentos contrarios {con ironía|con toda la seriedad posible|en forma de diálogo}. | 260-380 | débat | c2-registres
+
+@défi A1 | Usá por lo menos tres verbos distintos además de *être* y *avoir*.
+@défi A1 | Poné una negación y una pregunta.
+@défi A1 | Usá tres adjetivos y fijate en la concordancia.
+@défi A2 | Usá por lo menos dos pronombres (*le, la, lui, leur, y, en*).
+@défi A2 | Meté dos expresiones del módulo Expressions (*du coup, ça marche, d'accord*).
+@défi A2 | Usá por lo menos cuatro verbos en *passé composé*, uno de ellos con *être*.
+@défi B1 | Usá por lo menos tres subjuntivos en construcciones distintas.
+@défi B1 | Meté una expresión con imagen (*poser un lapin, coûter les yeux de la tête*).
+@défi B1 | Terminá con una pregunta al lector.
+@défi B2 | Usá por lo menos una frase con *si* + *plus-que-parfait*.
+@défi B2 | Usá tres conectores de oposición distintos.
+@défi B2 | Escribí todo de *vous*, de punta a punta.
+@défi C1 | Variá los conectores: ninguno puede aparecer dos veces.
+@défi C1 | Poné por lo menos dos inversiones (*sans doute…, peut-être…*).
+@défi C1 | Transformá tres verbos en sustantivos.
+@défi C2 | Alterná claramente dos registros.
+@défi C2 | Usá por lo menos una frase con *ne* que no niega.
+@défi C2 | Ninguna frase puede pasar de veinte palabras.

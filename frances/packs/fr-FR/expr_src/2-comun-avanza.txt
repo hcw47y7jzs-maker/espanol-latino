@@ -1,0 +1,113 @@
+# nivel | registro | francés | español | ejemplo | traducción | nota
+
+## sentir | Decir lo que sentís | Alegría, cansancio, bronca, cariño.
+A2 | latam | J'en ai envie | Tengo ganas | On sort ? [J'en ai envie] ! | ¿Salimos? ¡Tengo ganas! |
+A2 | latam | Ça me plaît | Me gusta | [Ça me plaît], cette idée. | Me gusta esa idea. |
+A2 | ar | J'adore ! | ¡Me encanta! | Ta veste, [j'adore] ! | Tu campera, ¡me encanta! |
+A2 | latam | Tu me manques | Te extraño | [Tu me manques], reviens vite. | Te extraño, volvé pronto. | Al revés que en español.
+A2 | latam | Je suis crevé / Je suis crevée | Estoy muerto de cansancio / Estoy fundido / Estoy hecho polvo | J'ai travaillé dix heures, [je suis crevé]. | Trabajé diez horas, estoy fundido. | Familiar.
+B1 | ar | J'en ai marre | Estoy harto / Estoy podrido | [J'en ai marre] de la pluie. | Estoy harto de la lluvia. |
+B1 | latam | Ça m'énerve | Me pone nervioso / Me saca / Me da bronca | Il parle trop fort, [ça m'énerve]. | Habla muy fuerte, me saca. |
+B1 | latam | Avoir le cafard | Estar depre / Estar bajoneado / Andar triste | Le dimanche soir, j'[ai le cafard]. | Los domingos a la noche ando bajoneado. | *Un cafard* es una cucaracha.
+B1 | latam | Être de bonne humeur | Estar de buen humor | Elle [est de bonne humeur] ce matin. | Está de buen humor esta mañana. |
+B1 | latam | Se sentir chez soi | Sentirse como en casa | Ici, je [me sens chez moi]. | Acá me siento como en casa. |
+B1 | latam | Avoir peur | Tener miedo | N'[aie pas peur], il est gentil. | No tengas miedo, es bueno. |
+B1 | latam | Avoir honte | Tener vergüenza | J'[ai honte] de mon accent. | Tengo vergüenza de mi acento. |
+B1 | latam | Se faire du souci | Preocuparse | Ne [te fais pas de souci] pour moi. | No te preocupes por mí. |
+B2 | latam | Avoir le mal du pays | Extrañar su país / Tener nostalgia de su tierra | Parfois, j'[ai le mal du pays]. | A veces extraño mi tierra. | La nostalgia del que vive lejos.
+B2 | latam | Avoir le coup de foudre | Enamorarse a primera vista / Tener un flechazo | On [a eu le coup de foudre] à Marseille. | Tuvimos un flechazo en Marsella. | *La foudre* es el rayo.
+B2 | latam | Être aux anges | Estar en la gloria / Estar feliz | Depuis la naissance, il [est aux anges]. | Desde el nacimiento está en la gloria. |
+B2 | latam | Avoir la chair de poule | Tener la piel de gallina | Cette chanson me [donne la chair de poule]. | Esta canción me pone la piel de gallina. | También *donner la chair de poule*.
+B2 | latam | Être de mauvaise foi | Ser de mala fe | Arrête, tu [es de mauvaise foi]. | Basta, sos de mala fe. |
+
+## tiempo | Hablar del tiempo y del reloj | El clima y las horas, tema favorito.
+A1 | latam | Il fait beau | Hace lindo / Está lindo | [Il fait beau] aujourd'hui. | Hoy está lindo. |
+A1 | latam | Il fait froid | Hace frío | En janvier, [il fait froid]. | En enero hace frío. | Enero es invierno en Francia.
+A1 | latam | Il pleut | Llueve / Está lloviendo | Prends un parapluie, [il pleut]. | Llevá paraguas, llueve. |
+A1 | latam | Quelle heure est-il ? / Il est quelle heure ? | ¿Qué hora es? | Pardon, [quelle heure est-il] ? | Perdón, ¿qué hora es? |
+A2 | latam | Tout de suite | Enseguida / Ahora mismo / Ya mismo | J'arrive [tout de suite]. | Voy enseguida. |
+A2 | latam | Tout à l'heure | Hace un rato / En un rato | On se voit [tout à l'heure]. | Nos vemos en un rato. | Sirve para el pasado y para el futuro cercano.
+A2 | latam | Être en retard | Llegar tarde / Estar atrasado | Vite, on [est en retard] ! | ¡Rápido, llegamos tarde! |
+A2 | latam | Faire la grasse matinée | Dormir hasta tarde | Le dimanche, je [fais la grasse matinée]. | Los domingos duermo hasta tarde. |
+A2 | latam | De temps en temps | De vez en cuando | Je vais au théâtre [de temps en temps]. | Voy al teatro de vez en cuando. |
+B1 | latam | Il pleut des cordes | Llueve a cántaros | On reste ici, [il pleut des cordes]. | Nos quedamos acá, llueve a cántaros. | « Llueven sogas ».
+B1 | latam | Un froid de canard | Un frío bárbaro / Un frío de locos | Mets ton bonnet, il fait [un froid de canard]. | Ponete el gorro, hace un frío bárbaro. |
+B1 | latam | Prendre son temps | Tomarse su tiempo | [Prends ton temps], on n'est pas pressés. | Tomate tu tiempo, no estamos apurados. |
+B1 | latam | Du jour au lendemain | De un día para el otro | Il est parti [du jour au lendemain]. | Se fue de un día para el otro. |
+B1 | latam | Ces derniers temps | Últimamente | [Ces derniers temps], je dors mal. | Últimamente duermo mal. |
+B2 | latam | Tôt ou tard | Tarde o temprano | [Tôt ou tard], il comprendra. | Tarde o temprano va a entender. |
+B2 | latam | Tous les trente-six du mois | Nunca / Una vez cada muerte de obispo | Il m'appelle [tous les trente-six du mois]. | Me llama una vez cada muerte de obispo. |
+B2 | latam | À la Saint-Glinglin | El día del arquero / Nunca | Il te remboursera [à la Saint-Glinglin]. | Te lo va a devolver el día del arquero. |
+
+## animales | Imágenes con animales | Como en español, pero con otros bichos.
+B1 | latam | Avoir un chat dans la gorge | Tener carraspera / Estar ronco | Pardon, j'[ai un chat dans la gorge]. | Perdón, tengo carraspera. |
+B1 | latam | Avoir une faim de loup | Tener un hambre bárbara / Morirse de hambre | J'[ai une faim de loup] ! | ¡Me muero de hambre! | *Loup*: lobo.
+B1 | latam | Poser un lapin | Dejar plantado | Il m'[a posé un lapin] hier soir. | Anoche me dejó plantada. |
+B1 | latam | Quand les poules auront des dents | Cuando las vacas vuelen | Il rangera sa chambre [quand les poules auront des dents]. | Va a ordenar su pieza cuando las vacas vuelen. |
+B2 | latam | Donner sa langue au chat | Rendirse / Darse por vencido | Je ne trouve pas, je [donne ma langue au chat]. | No lo adivino, me rindo. | En una adivinanza.
+B2 | latam | Il n'y a pas un chat | No hay ni un alma / No hay nadie | Le lundi, [il n'y a pas un chat] dans la rue. | Los lunes no hay ni un alma en la calle. |
+B2 | latam | Avoir d'autres chats à fouetter | Tener cosas más importantes que hacer | Laisse-moi, j'[ai d'autres chats à fouetter]. | Dejame, tengo cosas más importantes que hacer. |
+B2 | latam | Prendre le taureau par les cornes | Agarrar el toro por las astas | Il faut [prendre le taureau par les cornes]. | Hay que agarrar el toro por las astas. |
+B2 | latam | Être têtu comme une mule | Ser terco como una mula | Mon père [est têtu comme une mule]. | Mi papá es terco como una mula. |
+B2 | latam | Revenir à nos moutons | Volver al tema | Bon, [revenons à nos moutons]. | Bueno, volvamos al tema. | « Volvamos a nuestras ovejas ».
+B2 | latam | Avoir une mémoire d'éléphant | Tener memoria de elefante | Elle n'oublie rien, elle [a une mémoire d'éléphant]. | No se olvida de nada, tiene memoria de elefante. |
+C1 | latam | Ménager la chèvre et le chou | Quedar bien con Dios y con el diablo | Il essaie de [ménager la chèvre et le chou]. | Trata de quedar bien con Dios y con el diablo. |
+C1 | latam | Vendre la peau de l'ours avant de l'avoir tué | Vender la piel del oso antes de cazarlo / Cantar victoria antes de tiempo | Attends les résultats, ne [vends pas la peau de l'ours avant de l'avoir tué]. | Esperá los resultados, no cantes victoria antes de tiempo. |
+
+## cuerpo-mesa | El cuerpo y la mesa | Imágenes de todos los días.
+B1 | latam | Coûter les yeux de la tête | Costar un ojo de la cara / Costar un huevo | Cet appartement [coûte les yeux de la tête]. | Este departamento cuesta un ojo de la cara. |
+B1 | latam | Donner un coup de main | Dar una mano | Tu peux me [donner un coup de main] ? | ¿Me podés dar una mano? |
+B1 | latam | Jeter un coup d'œil | Echar una mirada / Pegar una ojeada | [Jette un coup d'œil] à ce texte. | Pegale una ojeada a este texto. |
+B1 | latam | Avoir la tête dans les nuages | Estar en las nubes | Il [a la tête dans les nuages]. | Está en las nubes. |
+B1 | latam | Se lever du pied gauche | Levantarse con el pie izquierdo | Il s'est [levé du pied gauche]. | Se levantó con el pie izquierdo. |
+B1 | latam | C'est du gâteau | Es pan comido / Es una papa | L'examen ? [C'est du gâteau] ! | ¿El examen? ¡Es pan comido! |
+B1 | latam | Raconter des salades | Hacer el cuento / Mentir / Mandar fruta | Arrête de [raconter des salades]. | Dejá de mandar fruta. |
+B1 | latam | Tomber dans les pommes | Desmayarse | Il a vu le sang et il est [tombé dans les pommes]. | Vio la sangre y se desmayó. |
+B2 | latam | Mettre les pieds dans le plat | Meter la pata | J'[ai mis les pieds dans le plat] avec sa mère. | Metí la pata con su mamá. |
+B2 | latam | Avoir le bras long | Tener contactos / Tener palanca | Son oncle [a le bras long]. | Su tío tiene palanca. |
+B2 | latam | Casser les pieds | Hinchar / Romper la paciencia | Tu me [casses les pieds] avec tes histoires. | Me estás hinchando con tus historias. | Familiar, sin ser grosero.
+B2 | latam | Mettre de l'eau dans son vin | Bajar un cambio / Ceder un poco | Il faudra [mettre de l'eau dans ton vin]. | Vas a tener que ceder un poco. |
+B2 | latam | En faire tout un fromage | Hacer un drama / Hacer una montaña de un grano de arena | N'[en fais pas tout un fromage] ! | ¡No hagas un drama! |
+B2 | latam | La cerise sur le gâteau | La frutilla del postre | Et [la cerise sur le gâteau], c'est gratuit. | Y la frutilla del postre: es gratis. |
+B2 | latam | Avoir un poil dans la main | Ser un vago | Il [a un poil dans la main], celui-là. | Ese es un vago. | « Tener un pelo en la mano ».
+B2 | latam | Mettre la main à la pâte | Poner manos a la obra / Meter mano | Tout le monde [met la main à la pâte]. | Todos ponen manos a la obra. |
+C1 | latam | Mettre du beurre dans les épinards | Mejorar la situación / Sumar unos pesos | Ce petit boulot [met du beurre dans les épinards]. | Esa changuita suma unos pesos. |
+C1 | latam | Couper la poire en deux | Partir la diferencia | On [coupe la poire en deux] : vingt euros. | Partimos la diferencia: veinte euros. |
+C1 | latam | Avoir les yeux plus gros que le ventre | Tener los ojos más grandes que la panza | J'[ai eu les yeux plus gros que le ventre]. | Tuve los ojos más grandes que la panza. |
+C1 | latam | Se mettre le doigt dans l'œil | Estar muy equivocado / Pifiarla | Il [se met le doigt dans l'œil]. | La está pifiando feo. |
+
+## mundo-escrito | En el trabajo y por escrito | Mails, reuniones, trámites.
+B1 | latam | Prendre rendez-vous | Sacar turno / Pedir turno | Je voudrais [prendre rendez-vous] avec le docteur. | Quisiera sacar un turno con el doctor. |
+B1 | latam | Être au courant | Estar enterado / Estar al tanto | Tu [es au courant] pour la réunion ? | ¿Estás enterado de la reunión? |
+B1 | latam | Se mettre au travail | Ponerse a trabajar | Allez, on [se met au travail]. | Vamos, nos ponemos a trabajar. |
+B1 | latam | Dans l'attente de votre réponse | A la espera de su respuesta | [Dans l'attente de votre réponse], je vous remercie. | A la espera de su respuesta, le agradezco. | Al final de un mail formal.
+B1 | latam | Bien cordialement | Cordialmente / Saludos cordiales | [Bien cordialement], Lucía Gómez | Saludos cordiales, Lucía Gómez |
+B2 | latam | Suite à notre conversation | A raíz de nuestra conversación / Según lo conversado | [Suite à notre conversation], voici le devis. | Según lo conversado, le paso el presupuesto. |
+B2 | latam | Ci-joint | Adjunto | Vous trouverez [ci-joint] mon CV. | Adjunto mi CV. |
+B2 | latam | Tenir au courant | Mantener al tanto / Avisar | Je te [tiens au courant] demain. | Mañana te aviso. |
+B2 | latam | Faire le point | Hacer un balance / Repasar la situación | On [fait le point] lundi ? | ¿Repasamos la situación el lunes? |
+B2 | latam | Être débordé / Être débordée | Estar tapado de trabajo | Je [suis débordé] cette semaine. | Esta semana estoy tapado de trabajo. |
+B2 | latam | Remettre à plus tard | Dejar para después / Postergar | Arrête de tout [remettre à plus tard]. | Dejá de postergar todo. |
+C1 | latam | Je me permets de vous relancer | Me permito insistir / Le escribo de nuevo | [Je me permets de vous relancer] au sujet de ma demande. | Me permito insistir sobre mi pedido. | Muy útil con la administración.
+C1 | latam | Prendre acte de | Tomar nota de | Nous [prenons acte de] votre décision. | Tomamos nota de su decisión. |
+C1 | latam | Il va sans dire que | Demás está decir que / Ni hace falta decir que | [Il va sans dire que] ce document est confidentiel. | Demás está decir que este documento es confidencial. |
+C2 | latam | Veuillez agréer mes salutations distinguées | Saludo a usted atentamente | [Veuillez agréer mes salutations distinguées]. | Saludo a usted atentamente. | Cierre clásico de una carta.
+C2 | latam | Nul n'est censé ignorer la loi | Nadie puede alegar el desconocimiento de la ley / La ley se presume conocida | [Nul n'est censé ignorer la loi], dit le juge. | Nadie puede alegar desconocer la ley, dice el juez. |
+
+## refranes | Refranes | La sabiduría de los abuelos.
+B1 | latam | Petit à petit, l'oiseau fait son nid | Poco a poco se llega lejos / Paso a paso | [Petit à petit, l'oiseau fait son nid] : tu parleras bien. | Poco a poco se llega lejos: vas a hablar bien. |
+B2 | latam | Mieux vaut tard que jamais | Más vale tarde que nunca | Tu es enfin là ! [Mieux vaut tard que jamais]. | ¡Por fin llegaste! Más vale tarde que nunca. |
+B2 | latam | Qui ne tente rien n'a rien | El que no arriesga no gana | Demande-lui ! [Qui ne tente rien n'a rien]. | ¡Preguntale! El que no arriesga no gana. |
+B2 | latam | L'habit ne fait pas le moine | El hábito no hace al monje | Il a l'air sérieux, mais [l'habit ne fait pas le moine]. | Parece serio, pero el hábito no hace al monje. |
+B2 | latam | Après la pluie, le beau temps | Después de la tormenta sale el sol | Courage : [après la pluie, le beau temps]. | Ánimo: después de la tormenta sale el sol. |
+B2 | latam | Un tiens vaut mieux que deux tu l'auras | Más vale pájaro en mano que cien volando | Accepte ce travail : [un tiens vaut mieux que deux tu l'auras]. | Aceptá ese trabajo: más vale pájaro en mano que cien volando. |
+C1 | latam | Tel père, tel fils | De tal palo, tal astilla | Ils sont tous les deux musiciens : [tel père, tel fils]. | Los dos son músicos: de tal palo, tal astilla. |
+C1 | latam | Il n'y a pas de fumée sans feu | Cuando el río suena, agua trae | On en parle beaucoup : [il n'y a pas de fumée sans feu]. | Se habla mucho del tema: cuando el río suena, agua trae. |
+C1 | latam | À cheval donné, on ne regarde pas les dents | A caballo regalado no se le miran los dientes | Ne te plains pas : [à cheval donné, on ne regarde pas les dents]. | No te quejes: a caballo regalado no se le miran los dientes. |
+C1 | latam | Les cordonniers sont les plus mal chaussés | En casa de herrero, cuchillo de palo | Il est plombier et ça fuit chez lui : [les cordonniers sont les plus mal chaussés]. | Es plomero y en su casa hay goteras: en casa de herrero, cuchillo de palo. |
+C1 | latam | Qui se ressemble s'assemble | Dios los cría y ellos se juntan | Ils sont pareils : [qui se ressemble s'assemble]. | Son iguales: Dios los cría y ellos se juntan. |
+C1 | latam | Loin des yeux, loin du cœur | Ojos que no ven, corazón que no siente | Il l'a oubliée : [loin des yeux, loin du cœur]. | La olvidó: ojos que no ven, corazón que no siente. |
+C2 | latam | Pierre qui roule n'amasse pas mousse | Piedra que rueda no junta musgo | Il change toujours de métier : [pierre qui roule n'amasse pas mousse]. | Siempre cambia de oficio: piedra que rueda no junta musgo. |
+C2 | latam | Chat échaudé craint l'eau froide | El que se quemó con leche, ve una vaca y llora | Il ne prête plus d'argent : [chat échaudé craint l'eau froide]. | Ya no presta plata: el que se quemó con leche ve una vaca y llora. |
+C2 | latam | Tout vient à point à qui sait attendre | Todo llega para el que sabe esperar | Patience, [tout vient à point à qui sait attendre]. | Paciencia, todo llega para el que sabe esperar. |
+C2 | latam | L'enfer est pavé de bonnes intentions | El camino al infierno está lleno de buenas intenciones | Il voulait aider, mais [l'enfer est pavé de bonnes intentions]. | Quería ayudar, pero el camino al infierno está lleno de buenas intenciones. |

@@ -35,8 +35,8 @@ export function createVocabEngine(data) {
 
   function why(w) {
     const parts = [];
-    if (w.g === "m") parts.push("nom masculin");
-    if (w.g === "f") parts.push("sustantivo femenino");
+    if (w.g === "m") parts.push("masculino");
+    if (w.g === "f") parts.push("femenino");
     const meaning = `<i lang="fr">${display(w)}</i>${parts.length ? ` (${parts.join(", ")})` : ""}: ${w.frFull}.`;
     const note = w.note ? ` ${w.note.replace(/\*([^*]+)\*/g, "<i lang=\"fr\">$1</i>")}` : "";
     return meaning + note;
