@@ -30,7 +30,7 @@ export async function createPath(C) {
       return { id, lvl, title: `${t.fr} : ${s.vs.slice(0, 3).map((v) => v.inf).join(", ")}`, sub: t.es, lesson: t.lesson ? `/verbs/lecon/${s.tense}` : null };
     });
   });
-  info.personas = { tense: "presente", vs: ["ser", "estar", "tener", "hablar", "ir", "querer"].map((i) => E.byInf[i]), i: 0, intro: true };
+  info.personas = { tense: "presente", vs: (cfg.intro || ["ser", "estar", "tener", "hablar", "ir", "querer"]).map((i) => E.byInf[i]), i: 0, intro: true };
   steps.unshift({ id: "personas", lvl: "A1", title: C.pack.verbs.introLesson.fr, sub: C.pack.verbs.introLesson.es, lesson: "/verbs/lecon/personas" });
 
   // Les cartes d'un temps se répartissent sur ses premières étapes (deux par étape).
@@ -44,15 +44,21 @@ export async function createPath(C) {
 
   const slotsOf = (v, t) => E.slots(v, t, C.prefs());
   const withPerson = (slot) => (slot.label.includes("/") && slot.key !== "vos" ? pick(subject[slot.key]) : slot.label.split(" / ")[0]);
+  const gap = (who, slot) => E.join(who, "___", form(slot.form));
   /** Phrase à compléter pour un verbe, un temps, une personne. */
+  const polish = C.lang.polish || ((s) => s); // élisions entre mots (« qu'il »)
   function frame(v, tense, slot) {
+    const f = rawFrame(v, tense, slot);
+    return { ...f, q: polish(f.q) };
+  }
+  function rawFrame(v, tense, slot) {
     const who = withPerson(slot);
     if (tense === "imperativo") return { q: `¡___ (${v.inf}), por favor!`, ctx: `Tu parles ${C.pack.persons.imperativeAddressees[slot.key]}.` };
-    if (cfg.auxFrames[tense]) return { q: `${pick(cfg.auxFrames[tense])} ${who} ___ (${v.inf}).`, ctx: E.tenseById[tense].fr };
-    return { q: `${cap(pick(E.tenseById[tense].markers))} ${who} ___ (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    if (cfg.auxFrames[tense]) return { q: `${pick(cfg.auxFrames[tense])} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    return { q: `${cap(pick(E.tenseById[tense].markers))} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
   }
   const form = (f) => f.split("|")[0];
-  const say = (tense, slot) => (tense === "imperativo" ? form(slot.form) : `${slot.label === "vos" ? C.pack.persons.speech.vos : C.pack.persons.speech[slot.key]} ${form(slot.form)}`);
+  const say = (tense, slot) => (tense === "imperativo" ? form(slot.form) : E.join(slot.label === "vos" ? C.pack.persons.speech.vos : C.pack.persons.speech[slot.key], form(slot.form), form(slot.form)));
   const common = (v, tense, slot) => ({ rec: [statsKey, `${v.inf}|${tense}`], full: say(tense, slot), sayText: form(slot.form) });
 
   function typed(v, tense, slot) {
@@ -66,7 +72,7 @@ export async function createPath(C) {
     const pool = [];
     const add = (x) => { const y = x && form(x); if (y && !good.includes(y) && !pool.includes(y)) pool.push(y); };
     // La forme du tú ne sert de piège que face au vos (« quieres » ou « querés »).
-    E.forms(v, tense).forEach((x, j) => (j !== 1 || slot.key === "vos" || C.prefs().tu) && add(x));
+    E.forms(v, tense).forEach((x, j) => (!E.twoYou || j !== 1 || slot.key === "vos" || C.prefs().tu) && add(x));
     const same = shuffle(pool).slice(0, 2);
     pool.length = 0;
     for (const t of shuffle(E.tenses)) if (t.id !== tense) add(E.forms(v, t.id)?.[slot.i]);
@@ -78,7 +84,7 @@ export async function createPath(C) {
   /** « Qui parle ? » : reconnaître la personne à la terminaison. */
   function who(v, tense, slot) {
     const f = E.forms(v, tense);
-    const others = f.map((x, j) => ({ x, j })).filter(({ x, j }) => x && j !== slot.i && j !== 1 && !answers(x).some((a) => answers(slot.form).includes(a)));
+    const others = f.map((x, j) => ({ x, j })).filter(({ x, j }) => x && j !== slot.i && (!E.twoYou || j !== 1) && !answers(x).some((a) => answers(slot.form).includes(a)));
     const label = (j) => (tense === "imperativo" ? C.pack.persons.imperativeLabels : C.pack.persons.labels)[C.pack.persons.order[j]];
     const o = shuffle([label(slot.i), ...shuffle(others).slice(0, 3).map((y) => label(y.j))]);
     if (o.length < 3) return null;
@@ -92,8 +98,9 @@ export async function createPath(C) {
     const slotFor = (v) => { const s = slotsOf(v, tense); const vos = s.find((x) => x.key === "vos" || x.label === "vos"); return vos && Math.random() < 0.45 ? vos : pick(s); };
     const row = (v) => {
       const s = slotsOf(v, tense);
-      const vos = s.find((x) => x.label === "vos") || s[0];
-      const yo = s.find((x) => x.key === "yo");
+      const [a1, a2] = cfg.show || ["yo", "vos"];
+      const vos = s.find((x) => x.label === a2 || x.key === a2) || s[0];
+      const yo = s.find((x) => x.key === a1);
       return { es: v.inf, fr: shortFr(v), say: v.inf, more: [yo && say(tense, yo), vos && say(tense, vos)].filter(Boolean) };
     };
     const [a, b] = [vs.slice(0, Math.ceil(vs.length / 2)), vs.slice(Math.ceil(vs.length / 2))];
@@ -101,7 +108,7 @@ export async function createPath(C) {
     const mix = shuffle(vs), at = (i) => mix[i % mix.length];
     const Q = (i, fn) => { const v = at(i); return fn(v, tense, slotFor(v)); };
     const review = weakIds(C.store.get(statsKey, {}), 2).map((k) => k.split("|")).filter(([i, t]) => E.byInf[i] && t && slotsOf(E.byInf[i], t).length && !vs.includes(E.byInf[i])).map(([i, t]) => ({ ...choose(E.byInf[i], t, pick(slotsOf(E.byInf[i], t))), again: true }));
-    if (intro) return [cardScreens[0], who(E.byInf.ser, tense, slotsOf(E.byInf.ser, tense).find((s) => s.label === "vos") || slotsOf(E.byInf.ser, tense)[1]), cardScreens[1], Q(1, who), cardScreens[2], ...[0, 2, 3, 4, 5].map((i) => Q(i, who)), Q(3, choose), Q(4, choose)].filter(Boolean);
+    if (intro) return [cardScreens[0], who(vs[0], tense, slotsOf(vs[0], tense).find((s) => s.label === "vos") || slotsOf(vs[0], tense)[1]), cardScreens[1], Q(1, who), cardScreens[2], ...[0, 2, 3, 4, 5].map((i) => Q(i, who)), Q(3, choose), Q(4, choose)].filter(Boolean);
     return [
       cardScreens[0],
       { k: "words", h: `${E.tenseById[tense].fr} : ${a.length} verbes`, rows: a.map(row) },

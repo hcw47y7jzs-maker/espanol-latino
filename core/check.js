@@ -8,6 +8,9 @@ export function normalize(s) {
   return (s || "")
     .normalize("NFC")
     .toLowerCase()
+    .replace(/[’‘]/g, "'")
+    .replace(/œ/g, "oe")
+    .replace(/æ/g, "ae")
     .replace(/[¡!¿?.,;:«»"]/g, " ")
     .replace(/\s+/g, " ")
     .trim();
@@ -17,6 +20,9 @@ export function normalize(s) {
 export function dropLeadingWords(s, words) {
   const parts = s.split(" ");
   while (parts.length > 1 && words.includes(parts[0])) parts.shift();
+  // Mot élidé collé au suivant (« j'ai »)
+  const glued = words.find((w) => w.endsWith("'") && parts[0].startsWith(w) && parts[0].length > w.length);
+  if (glued) parts[0] = parts[0].slice(glued.length);
   return parts.join(" ");
 }
 

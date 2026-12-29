@@ -1,0 +1,838 @@
+# Correcciones y agregados al vocabulario francés → español de Argentina.
+# francés | español (respuestas aceptadas /) | nota opcional
+pas | no | *Je ne sais pas*: no sé. También *un pas*: un paso.
+le | el / lo
+la | la
+un | un / uno
+une | una
+des | unos / unas
+les | los / las
+du | del / algo de | *Du pain*: pan, un poco de pan.
+au | al
+aux | a los / a las
+ne | no
+il | él
+on | uno / nosotros / se | En el francés de todos los días, *on* reemplaza a *nous*.
+y | ahí / allí | *J'y vais*: voy (ahí).
+ce | este / ese / esto
+ces | estos / esos
+cet | este / ese | Antes de vocal: *cet homme*.
+avoir | tener / haber
+aller | ir
+devoir | deber / tener que
+lui | él / le
+votre | su | El *su* de usted y de ustedes.
+leur | su / les | El *su* de ellos.
+même | mismo / incluso
+là | ahí / allá
+donc | entonces / así que
+plaire | gustar | *Ça me plaît*: me gusta.
+demain | mañana
+soir | la noche / la tardecita | Desde que termina la tarde hasta acostarse. Después, *la nuit*.
+pardon | perdón
+droit | el derecho / recto
+enlever | sacar / quitar
+avis | la opinión
+patron | el jefe / el dueño
+réaliser | realizar / darse cuenta
+rater | perder / fallar | *Rater le bus*: perder el colectivo.
+régler | arreglar / pagar
+regretter | lamentar / arrepentirse
+attention | la atención / cuidado
+truc | la cosa / el truco | Comodín del francés oral, como *coso*.
+pareil | igual
+rapport | la relación / el informe
+raison | la razón
+malin | vivo / astuto
+entraîner | entrenar
+conduire | manejar / conducir
+chéri | amor / querido
+déranger | molestar
+dessus | encima / arriba
+seconde | el segundo
+nul | malísimo / nulo | *C'est nul !*: ¡es malísimo!
+fille | la chica / la hija
+garçon | el chico / el nene
+temps | el tiempo | También el clima: *il fait quel temps ?*
+souvenir | el recuerdo
+mari | el marido
+pendant | durante / mientras
+tenir | tener agarrado / sostener
+suivre | seguir
+rappeler | recordar / volver a llamar | *Je te rappelle*: te vuelvo a llamar.
+rencontrer | conocer / encontrarse con
+rentrer | volver a casa / entrar
+sortir | salir / sacar
+chaud | caliente / caluroso
+froid | el frío / frío
+marron | marrón
+plat | el plato / plano
+pièce | la habitación / la moneda | También la obra de teatro.
+prune | la ciruela
+tarte | la tarta
+mobile | el móvil / móvil
+pol | -
+mignon | lindo / tierno
+tarder | tardar
+carré | el cuadrado
+grade | el rango
+gronder | retar
+tente | la carpa
+séjour | la estadía
+piger | cazar / entender | Familiar: *j'ai pigé*, ya la cacé.
+chouette | lindo / copado | También la lechuza.
+raccrocher | cortar / colgar
+prénom | el nombre
+nom | el apellido / el nombre
+doubler | pasar / duplicar
+draguer | levantar / coquetear | Familiar.
+couple | la pareja
+partenaire | el compañero / el socio
+gérer | manejar / administrar
+promotion | la oferta / el ascenso
+tournée | la gira / la ronda
+redresser | enderezar
+rang | la fila / el rango
+cour | el patio / la corte
+note | la nota
+monnaie | el vuelto / la moneda | *Tu as de la monnaie ?*: ¿tenés cambio?
+addition | la cuenta / la suma
+météo | el pronóstico / el tiempo
+char | el tanque / la carroza
+bouton | el botón / el grano
+convenir | convenir
+poireau | el puerro
+peler | pelar
+retraite | la jubilación
+infusion | la infusión
+quoi | qué
+falloir | hacer falta / haber que | *Il faut partir*: hay que irse.
+comment | cómo
+très | muy
+est-ce que | - 
+vrai | verdadero / cierto
+faux | falso
+chez | en lo de / en casa de | *Chez moi*: en mi casa. *Chez Julie*: en lo de Julie.
+voilà | ahí está / listo
+quel | qué / cuál
+devenir | volverse / llegar a ser
+hein | ¿no? / ¿eh?
+revoir | volver a ver
+œil | el ojo | Plural: *les yeux*.
+yeux | los ojos
+combien | cuánto
+puis | después / luego
+tous | todos
+quelques | algunos / unos
+madame | la señora
+désolé | perdón / apenado | *Je suis désolé*: lo siento.
+retrouver | reencontrar / encontrar
+longtemps | mucho tiempo
+voici | acá está
+quitter | dejar / irse de
+enfin | por fin / en fin
+celui | el que
+celle | la que
+celui-ci | este
+celui-là | ese / aquel
+cœur | el corazón
+façon | la manera / la forma
+possible | posible
+plutôt | más bien
+amener | traer / llevar
+sœur | la hermana
+ramener | traer de vuelta / llevar a casa
+sinon | si no
+bonsoir | buenas noches
+copain | el amigo / el novio
+copine | la amiga / la novia
+seigneur | el señor / el Señor
+parfois | a veces
+souvent | a menudo / seguido
+surtout | sobre todo
+ressembler | parecerse
+partout | en todas partes
+tôt | temprano
+ailleurs | en otro lado
+reprendre | retomar / volver a tomar
+retard | el retraso | *Je suis en retard*: llego tarde.
+détester | odiar / detestar
+cheveu | el pelo | Casi siempre en plural: *les cheveux*.
+épouser | casarse con
+réfléchir | pensar / reflexionar
+sorte | la clase / el tipo
+dépêcher | apurar | *Dépêche-toi !*: ¡apurate!
+télé | la tele
+salaud | el desgraciado
+dégager | despejar / rajar
+soirée | la fiesta / la velada
+certains | algunos
+appel | la llamada
+mener | llevar / conducir
+rejoindre | encontrarse con / alcanzar
+pourtant | sin embargo
+chacun | cada uno
+debout | de pie / parado
+recommencer | volver a empezar
+sympa | simpático / copado
+prévoir | prever / planear
+bosser | laburar | Familiar.
+arrière | la parte de atrás
+avenir | el futuro
+hors | fuera de
+remonter | volver a subir
+moquer | burlarse | *Se moquer de*: burlarse de.
+dingue | loco / increíble | Familiar.
+secours | el auxilio
+avance | el adelanto
+emporter | llevarse
+tort | la culpa / el error | *Tu as tort*: estás equivocado.
+vacances | las vacaciones
+là-haut | allá arriba
+profiter | aprovechar
+enfuir | escaparse
+tueur | el asesino
+saint | santo
+toilettes | el baño
+justement | justamente
+débarrasser | sacarse de encima / levantar la mesa
+superbe | precioso / buenísimo
+taper | golpear / tipear
+téléphoner | llamar por teléfono
+puisque | ya que
+repartir | volver a irse
+bravo | bravo
+marre | harto | *J'en ai marre*: estoy harto.
+coincer | trabar
+environ | más o menos / alrededor de
+écraser | aplastar
+mêler | mezclar / meterse
+énerver | poner nervioso / enojar
+étonner | sorprender
+envers | hacia / el revés
+moindre | el menor
+piquer | picar / afanar
+souci | la preocupación / el problema | *Pas de souci*: no hay problema.
+lorsque | cuando
+concerner | tener que ver con
+endormir | dormir / dormirse
+rigoler | reírse / joder | Familiar.
+débrouiller | arreglárselas
+malgré | a pesar de
+joindre | contactar / adjuntar
+horreur | el horror
+endosser | asumir
+invité | el invitado
+sort | la suerte / el destino
+abattre | derribar
+pendre | colgar
+bouffer | morfar | Familiar.
+œuvre | la obra
+allonger | acostar / alargar
+autrement | de otra forma / si no
+balancer | tirar / hamacar
+heureusement | por suerte
+château | el castillo
+relever | levantar
+franc | franco / sincero
+œuf | el huevo | El *f* suena en singular, no en plural: *des œufs*.
+coffre | el baúl / el cofre
+sérieusement | en serio
+désormais | de ahora en más
+manque | la falta
+minuit | la medianoche
+veiller | velar / cuidar
+rattraper | alcanzar / recuperar
+prudent | prudente
+prof | el profe
+affreux | horrible
+venger | vengar
+brave | valiente / buenazo
+préféré | preferido
+saisir | agarrar / captar
+lors de | durante
+champagne | el champán
+vélo | la bicicleta / la bici
+malheureusement | por desgracia / lamentablemente
+franchement | francamente
+soudain | de repente
+aise | la comodidad
+glisser | resbalar / deslizar
+gaffe | la metida de pata | *Fais gaffe !*: ¡tené cuidado!
+apercevoir | divisar / darse cuenta
+durant | durante
+trembler | temblar
+embêter | molestar
+cible | el blanco
+lunettes | los anteojos
+canon | el cañón
+foutu | arruinado
+paradis | el paraíso
+hurler | aullar / gritar
+débile | tonto / estúpido
+choc | el golpe / el choque
+pis | peor | *Tant pis*: mala suerte.
+échange | el intercambio
+prière | la oración
+émission | el programa / la emisión
+plonger | zambullirse
+promis | prometido
+port | el puerto
+médical | médico
+meurtrier | el asesino
+cimetière | el cementerio
+emprunter | pedir prestado | ≠ *prêter*: prestar.
+verser | verter / pagar
+allô | hola | Solo por teléfono.
+ordure | la basura
+immeuble | el edificio
+mince | flaco / delgado | También: ¡uh, qué macana!
+adresser | dirigir
+vider | vaciar
+recevoir | recibir
+reçu | el recibo
+autoriser | autorizar
+auprès de | al lado de / junto a
+subir | sufrir / aguantar | ≠ subir: *monter*.
+nerf | el nervio
+hésiter | dudar
+crâne | el cráneo
+souffrance | el sufrimiento
+chou | el repollo
+chut | shh
+bagages | el equipaje
+fac | la facu
+davantage | más
+ménage | la limpieza de la casa
+véritable | verdadero
+lendemain | el día siguiente
+rassurer | tranquilizar
+centaine | la centena
+masque | la máscara / el barbijo
+rond | redondo
+croix | la cruz
+fuite | la fuga / la pérdida de agua
+croiser | cruzar / cruzarse con
+envoler | salir volando
+moche | feo
+sourd | sordo
+vœu | el deseo
+raser | afeitar
+raisonnable | razonable
+môme | el pibe
+approche | el enfoque
+exciter | excitar
+foule | la multitud
+fini | terminado
+rembourser | devolver la plata
+venue | la llegada
+exprès | a propósito
+enterrement | el entierro
+large | ancho | ≠ largo: *long*.
+repérer | ubicar / detectar
+furieux | furioso
+cogner | golpear
+souffle | el aliento / el soplo
+repasser | planchar / volver a pasar
+autrefois | antes / en otra época
+veuf | viudo
+tuyau | el caño
+barrer | tachar / cerrar el paso
+méfier | desconfiar
+demi-heure | la media hora
+maîtresse | la maestra / la amante
+boutique | el negocio / la tienda | ≠ *magasin*, más general.
+embarquer | embarcar
+déchirer | romper / rasgar
+épargner | ahorrar / evitar
+adorable | adorable
+abri | el refugio
+chant | el canto
+raccompagner | acompañar de vuelta
+lampe | la lámpara
+au-delà | más allá
+portrait | el retrato
+pub | la publicidad / el bar
+serviette | la toalla / la servilleta
+net | nítido / neto
+passeport | el pasaporte
+info | la info / la noticia
+pressé | apurado
+épuiser | agotar
+attente | la espera
+décrocher | descolgar / atender
+vilain | feo / malo
+ordinaire | común
+solide | sólido
+boucler | abrochar / terminar
+panne | la avería | *La voiture est en panne*: se rompió el auto.
+songer | pensar / soñar
+boucher | el carnicero / tapar
+boucherie | la carnicería
+remuer | mover / revolver
+clef | la llave
+balader | pasear
+témoigner | declarar / testimoniar
+soulever | levantar
+forcément | por fuerza / obviamente
+hélas | por desgracia
+foot | el fútbol
+incapable | incapaz
+priver | privar
+renverser | volcar / atropellar
+cave | el sótano / la bodega
+bagnole | el auto | Familiar, como *fierro*.
+canard | el pato
+chic | elegante
+foie | el hígado
+geler | helar
+dé | el dado
+éprouver | sentir
+généreux | generoso
+cirque | el circo
+couronne | la corona
+cloche | la campana
+danseur | el bailarín
+achever | terminar
+charme | el encanto
+parvenir | lograr / llegar
+pourri | podrido
+pilule | la pastilla
+repousser | postergar / rechazar
+ceinture | el cinturón
+compliquer | complicar
+rock | el rock
+navire | el barco / el buque
+cabinet | el consultorio / el estudio
+uniquement | únicamente
+cuire | cocinar / cocer
+anneau | el anillo
+cependant | sin embargo
+soulager | aliviar
+immense | inmenso
+relâcher | soltar
+réputation | la fama
+logique | lógico
+règlement | el reglamento
+craquer | aflojar / crujir
+célibataire | soltero
+autorisation | la autorización
+complice | cómplice
+appétit | el apetito
+marin | el marinero
+bijou | la joya | Plural: *des bijoux*.
+diamant | el diamante
+renseigner | informar
+vieillir | envejecer
+répandre | derramar / difundir
+brancher | enchufar
+marchand | el vendedor
+plomb | el plomo
+prime | el premio / la bonificación
+tapis | la alfombra
+abuser | abusar / pasarse
+cabine | la cabina
+blé | el trigo
+collier | el collar
+équipage | la tripulación
+persuader | convencer
+reprocher | reprochar
+semer | sembrar
+poison | el veneno | ≠ *poisson*: pescado.
+veine | la vena / la suerte
+dévorer | devorar
+solitude | la soledad
+opéra | la ópera
+statue | la estatua
+jumeau | mellizo / gemelo
+volontiers | con gusto
+mouiller | mojar
+misérable | miserable
+demi-tour | la media vuelta
+fauteuil | el sillón
+tunnel | el túnel
+déclencher | desencadenar / activar
+drap | la sábana
+scénario | el guion
+profondément | profundamente
+renseignement | el dato / la información
+boucle | la hebilla / el rulo
+misère | la miseria
+mamie | la abuela / la nona
+papi | el abuelo / el nono
+bâtir | construir
+catholique | católico
+dose | la dosis
+réveil | el despertador
+bisou | el beso / el besito
+défaut | el defecto
+loger | alojar
+ouverture | la apertura
+cage | la jaula
+consacrer | dedicar
+invitation | la invitación
+réellement | realmente
+éternité | la eternidad
+culotte | la bombacha
+trait | el rasgo / la línea
+toile | la tela / la lona
+ruine | la ruina
+portefeuille | la billetera
+bonté | la bondad
+dresser | levantar / adiestrar
+angoisse | la angustia
+envier | envidiar
+pension | la pensión
+plaisanterie | la broma
+muet | mudo
+apparence | la apariencia
+musicien | el músico
+bol | el bol / el tazón
+saleté | la mugre
+poing | el puño
+sommet | la cumbre
+ralentir | frenar / ir más lento
+tube | el tubo / el hit
+fondre | derretir
+bloc | el bloque
+invisible | invisible
+cendre | la ceniza
+compliment | el cumplido
+entièrement | enteramente
+plateau | la bandeja
+douloureux | doloroso
+trouble | turbio
+veille | el día anterior
+rocher | la roca
+linge | la ropa para lavar
+cité | la ciudad / el barrio
+guère | apenas
+instinct | el instinto
+absent | ausente
+douceur | la dulzura
+vendeur | el vendedor
+exceptionnel | excepcional
+ski | el esquí
+gonfler | inflar
+issue | la salida
+pâle | pálido
+accoucher | dar a luz
+catastrophe | la catástrofe
+chaussette | la media
+hommage | el homenaje
+bavarder | charlar
+envisager | plantearse / pensar en
+découverte | el descubrimiento
+timide | tímido
+disparition | la desaparición
+médaille | la medalla
+réchauffer | calentar
+sympathique | simpático
+pouce | el pulgar
+tricher | hacer trampa
+nain | el enano
+carton | el cartón / la caja
+tabac | el tabaco
+gras | grasoso / gordo
+cuisinier | el cocinero
+fragile | frágil
+tremper | mojar / remojar
+tendresse | la ternura
+applaudir | aplaudir
+photographe | el fotógrafo
+percer | perforar
+déborder | desbordar
+panier | la canasta
+galerie | la galería
+allumette | el fósforo
+muscle | el músculo
+chirurgien | el cirujano
+brun | morocho
+casque | el casco / los auriculares
+cabane | la cabaña
+éléphant | el elefante
+fée | el hada
+circuler | circular
+tigre | el tigre
+légume | la verdura
+claquer | dar un portazo / golpear
+mépriser | despreciar
+pigeon | la paloma
+tandis que | mientras que
+plaie | la herida
+maigre | flaco
+déguiser | disfrazar
+certes | por cierto
+drame | el drama
+domestique | doméstico
+particulièrement | particularmente
+nuire | perjudicar
+la plupart | la mayoría
+faiblesse | la debilidad
+écart | la diferencia
+imiter | imitar
+effrayant | espantoso
+extrêmement | extremadamente
+orchestre | la orquesta
+tiroir | el cajón
+agiter | agitar
+dignité | la dignidad
+préserver | preservar
+patate | la papa | Familiar. Lo normal: *pomme de terre*.
+pomme de terre | la papa
+consoler | consolar
+aiguille | la aguja
+détourner | desviar
+profit | el provecho / la ganancia
+éclat | el brillo
+coiffeur | el peluquero
+manche | la manga
+griller | asar / tostar
+isoler | aislar
+arroser | regar
+rarement | rara vez
+prétexte | el pretexto
+quai | el andén / el muelle
+atmosphère | el ambiente
+cueillir | cosechar / juntar
+accueil | la recepción / la bienvenida
+clou | el clavo
+tragique | trágico
+bouleverser | conmover / trastornar
+regret | el arrepentimiento
+emménager | mudarse a
+jalousie | los celos
+écriture | la escritura
+désordre | el desorden
+sagesse | la sabiduría
+effectivement | efectivamente
+silencieux | silencioso
+aussitôt | enseguida
+bouquin | el libro | Familiar.
+supprimer | suprimir / borrar
+pneu | la goma / el neumático
+barrage | el dique
+tristesse | la tristeza
+profondeur | la profundidad
+frites | las papas fritas
+angle | el ángulo / la esquina
+tranquillement | tranquilamente
+effondrer | derrumbarse
+carnet | la libreta
+enveloppe | el sobre
+impatient | impaciente
+remarquable | notable
+marine | la marina
+vainqueur | el vencedor
+rajouter | agregar
+siffler | silbar
+chantier | la obra
+foudre | el rayo
+grossier | grosero
+quoique | aunque
+querelle | la pelea
+moustache | el bigote
+procurer | conseguir
+flèche | la flecha
+ancêtre | el antepasado
+rempli | lleno
+doué | talentoso
+découper | recortar / cortar
+matinée | la mañana
+marteau | el martillo
+infini | infinito
+frotter | frotar
+humble | humilde
+baignoire | la bañadera
+rétablir | restablecer
+baisse | la baja
+héritage | la herencia
+mourant | moribundo
+fromager | el quesero
+boulangerie | la panadería
+boulanger | el panadero
+baguette | la baguette / la varita
+croissant | la medialuna
+beurre | la manteca
+confiture | la mermelada
+fourchette | el tenedor
+cuillère | la cuchara
+poivre | la pimienta
+moutarde | la mostaza
+carotte | la zanahoria
+champignon | el hongo
+cerise | la cereza
+poire | la pera
+pêche | el durazno / la pesca
+pastèque | la sandía
+courgette | el zapallito
+yaourt | el yogur
+glace | el helado / el hielo
+goûter | probar / la merienda
+trottinette | el monopatín
+feu rouge | el semáforo en rojo
+rond-point | la rotonda
+carte bancaire | la tarjeta
+caissier | el cajero
+soldes | las rebajas
+moins cher | más barato
+facteur | el cartero
+colis | la encomienda
+timbre | la estampilla
+ordinateur | la computadora
+clavier | el teclado
+écran | la pantalla
+souris | el ratón / el mouse
+mot de passe | la contraseña
+chargeur | el cargador
+prise | el enchufe / la toma
+sécurité sociale | la seguridad social
+carte de séjour | el permiso de residencia
+préfecture | la prefectura
+dossier | el expediente / la carpeta
+propriétaire | el dueño / propietario
+locataire | el inquilino
+colocation | el alquiler compartido
+studio | el monoambiente
+étage | el piso | *Au premier étage*: en el primer piso.
+rez-de-chaussée | la planta baja
+grenier | el altillo
+lave-linge | el lavarropas
+lave-vaisselle | el lavavajillas
+évier | la pileta de cocina
+lavabo | el lavatorio
+robinet | la canilla
+chauffage | la calefacción
+volet | la persiana / el postigo
+écharpe | la bufanda
+pyjama | el piyama
+maillot de bain | la malla
+parapluie | el paraguas
+sac à dos | la mochila
+rhume | el resfrío
+grippe | la gripe
+toux | la tos
+mal de tête | el dolor de cabeza
+rendez-vous | la cita / el turno | Para el médico: *prendre rendez-vous*, sacar turno.
+petit déjeuner | el desayuno
+déjeuner | el almuerzo / almorzar
+apéritif | la picada / el aperitivo
+belle-mère | la suegra
+belle-sœur | la cuñada
+neveu | el sobrino
+nièce | la sobrina
+cousine | la prima
+petite-fille | la nieta
+petits-enfants | los nietos
+flic | el policía / la cana | Familiar.
+fringues | la ropa | Familiar.
+pote | el amigo | Familiar, como *amigazo*.
+taré | loco | Familiar.
+relou | pesado | Familiar, *lourd* al revés.
+ouf | loco / increíble | Familiar, *fou* al revés.
+meuf | la mina | Familiar, *femme* al revés.
+keuf | el policía | Familiar, *flic* al revés.
+kiffer | gustar mucho / copar | Familiar.
+thune | la guita | Familiar.
+pognon | la guita | Familiar.
+fric | la guita | Familiar.
+boulot | el laburo | Familiar.
+mec | el tipo | Familiar.
+nana | la mina | Familiar.
+gosse | el pibe / el chango | Familiar.
+gamin | el pibe / el chango | Familiar.
+clope | el pucho | Familiar.
+bide | la panza | Familiar.
+flemme | la fiaca | Familiar: *j'ai la flemme*.
+galère | el garrón / el problema | Familiar: *quelle galère !*
+bordel | el quilombo | Grosero.
+engueuler | cagar a pedos / retar | Familiar fuerte. Más suave: *gronder*.
+marrer | matarse de risa | Familiar: *on s'est marrés*.
+paumé | perdido | Familiar.
+crevé | muerto de cansancio | Familiar.
+pompette | alegre / medio en pedo | Familiar.
+bourré | borracho / en pedo | Familiar.
+baraque | la casa | Familiar.
+bouffe | la comida / el morfi | Familiar.
+pinard | el vino | Familiar.
+godasse | el zapato | Familiar.
+frigo | la heladera | Familiar, muy usado. Formal: *réfrigérateur*.
+bagarre | la pelea
+costaud | grandote / fuerte | Familiar.
+radin | tacaño / amarrete | Familiar.
+trouille | el cagazo / el miedo | Familiar.
+dégueulasse | asqueroso | Familiar.
+balèze | grandote / groso | Familiar.
+vachement | re / muy | Familiar: *vachement bien*, re bueno.
+machin | el coso | Familiar.
+bosse | el chichón
+truand | el chorro
+taule | la cárcel / la cana | Familiar.
+taffer | laburar | Familiar.
+taf | el laburo | Familiar.
+beau | lindo / hermoso
+petit | chico / pequeño
+vous | usted / ustedes
+tu | vos / tú
+nous | nosotros / nos
+je | yo
+elle | ella
+peut-être | quizás / tal vez
+aimer | querer / amar / gustar | *J'aime le chocolat*: me gusta el chocolate. *Je t'aime*: te quiero.
+tard | tarde
+merci | gracias
+pourquoi | por qué
+vite | rápido
+moi | yo / mí
+toi | vos
+où | dónde / donde
+argent | la plata / el dinero
+salut | hola / chau | Informal, para llegar y para irse.
+bonjour | hola / buen día
+s'il vous plaît | por favor
+s'il te plaît | por favor
+au revoir | chau / hasta luego
+excusez-moi | disculpe / perdón
+cette | esta / esa
+vouloir | querer
+fumée | el humo
+laisser | dejar
+partir | irse / salir
+habiter | vivir
+vivre | vivir
+glacé | helado
+prendre | tomar / agarrar | *Prendre le bus*: tomar el colectivo.
+mettre | poner / ponerse
+rester | quedarse
+appeler | llamar
+jouer | jugar / tocar un instrumento
+finir | terminar
+jusqu'à | hasta
+baskets | las zapatillas
+basket | el básquet
+apprendre | aprender / enseñar
+renvoyer | devolver / despedir
+refaire | rehacer / volver a hacer
+arrêter | parar / detener | *Arrête !*: ¡pará!
+rire | reír / reírse
+sourire | sonreír
+réussir | lograr / aprobar | *Réussir un examen*: aprobar un examen.
+refuser | rechazar / negarse
+tirer | tirar / disparar
+marcher | caminar / funcionar | *Ça marche !*: ¡dale!
+poser | poner / apoyar | *Poser une question*: hacer una pregunta.
+éclater | estallar / reventar
+produire | producir
+couler | hundirse / correr
+garder | guardar / cuidar
+tromper | engañar | *Se tromper*: equivocarse.
+dépasser | pasar / superar
+manquer | faltar / extrañar | *Tu me manques*: te extraño. Al revés que en español.
+supporter | aguantar / bancar
+cesser | dejar de / cesar
+rentrer | volver a casa / entrar
+lever | levantar
+asseoir | sentar
+occuper | ocupar
+arranger | arreglar
+raconter | contar

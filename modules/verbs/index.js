@@ -22,7 +22,7 @@ const K = {
 const reviewed = () => C.store.get(K.reviewed(), {});
 const firstForm = (form) => E.display(form).split(" / ")[0];
 /** Ce que l'on fait entendre pour une ligne de tableau : « yo tengo », ou la forme seule à l'impératif. */
-const rowSpeech = (t, slot) => (t === "imperativo" ? firstForm(slot.form) : `${C.pack.persons.speech[slot.key]} ${firstForm(slot.form)}`);
+const rowSpeech = (t, slot) => (t === "imperativo" ? firstForm(slot.form) : E.join(C.pack.persons.speech[slot.key], firstForm(slot.form), firstForm(slot.form)));
 const pairKey = (inf, t) => `${inf}|${t}`;
 
 async function engine() {

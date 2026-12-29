@@ -8,10 +8,11 @@ import { key } from "./diagnose.js";
 export const TYPES = ["ecoute", "pareil", "syllabe", "tilde", "dictee", "repetir"];
 export const QUIZ_TYPES = ["ecoute", "pareil", "syllabe", "tilde", "dictee"];
 const LV = ["A1", "A2", "B1", "B2", "C1", "C2"];
-const SOUND_TAGS = new Set(["rr", "lly", "ssz", "jg", "bvd", "chnx", "diph", "vos"]);
+const ES_TAGS = ["rr", "lly", "ssz", "jg", "bvd", "chnx", "diph", "vos"];
 const it = (s) => `<i lang="es">${s}</i>`;
 
 export function ruleText(w) {
+  if (w.rule) return w.rule;
   const n = w.syl.length;
   const pos = n - 1 - w.st;
   const shown = w.syl.map((s, i) => (i === w.st ? `<b>${s}</b>` : s)).join("-");
@@ -26,6 +27,8 @@ export function ruleText(w) {
 }
 
 export function createPronEngine(data) {
+  const SOUND_TAGS = new Set(data.soundTags || ES_TAGS);
+  key.init?.(data); // certaines langues ont besoin d'un dictionnaire de prononciation
   const lessons = data.lessons;
   const lessonById = Object.fromEntries(lessons.map((l) => [l.id, l]));
   const words = data.words;
@@ -73,7 +76,11 @@ export function createPronEngine(data) {
     }
     for (const w of ws) {
       const l = lessonOf(w);
-      if (w.syl.length >= 2 && !/[áéíóú]/.test(w.w) && new Set(w.syl).size === w.syl.length)
+      // Langue sans accent tonique mobile : reconnaître le son à la place de la syllabe forte.
+      if (data.sounds) {
+        const s = w.son && data.sounds[w.son];
+        if (s) c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Quelle syllabe est accentuée ?", o: shuffle(s.o, rnd), oLang: "es", ans: s.ans, full: w.w, why: `<p>${ruleText(w)}</p><p>${link(l)}</p>` }) });
+      } else if (w.syl.length >= 2 && !/[áéíóú]/.test(w.w) && new Set(w.syl).size === w.syl.length)
         c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: () => ({ t: "Q", q: w.syl.join(" · "), qLang: "es", fr: "Quelle syllabe est accentuée ?", o: w.syl, oLang: "es", c: w.st, full: w.w, why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
       if (w.alt) c.tilde.push({ id: `ti:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Écoute : comment s'écrit ce mot ?", o: shuffle([w.w, ...w.alt], rnd), oLang: "es", full: w.w, why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
       if (w.w.length >= 3) c.dictee.push({ id: `di:${w.w}`, lvl: w.lvl, make: () => ({ t: "W", lang: "es", listen: w.w, context: "Écris le mot que tu entends :", a: spellings(w), full: w.w, why: `<p>${ruleText(w)}</p>${spellings(w).length > 1 ? `<p>Ces orthographes se prononcent pareil : ${spellings(w).map(it).join(", ")}.</p>` : ""}${l && l.id !== "acento" ? `<p>${link(l)}</p>` : ""}` }) });

@@ -1,0 +1,45 @@
+# Falsos amigos para un hispanohablante: francés | sentido | nota
+attendre | esperar | ≠ atender: *s'occuper de*, *répondre*.
+entendre | oír / escuchar | ≠ entender: *comprendre*.
+demander | pedir / preguntar | ≠ demandar: *poursuivre en justice*.
+rester | quedarse | ≠ restar: *soustraire*. *Je reste*: me quedo.
+subir | sufrir / aguantar | ≠ subir: *monter*.
+sortir | salir | ≠ surtir: *fournir*.
+quitter | dejar / irse de | ≠ quitar: *enlever*.
+large | ancho | ≠ largo: *long*.
+nombre | número / cantidad | ≠ nombre: *prénom*, *nom*.
+nom | apellido | ≠ nombre de pila: *prénom*.
+équipage | tripulación | ≠ equipaje: *bagages*.
+carte | tarjeta / mapa / menú | ≠ carta: *lettre*.
+gâteau | torta | ≠ gato: *chat*.
+constipé | estreñido | ≠ resfriado: *enrhumé*.
+embarrassé | avergonzado / incómodo | ≠ embarazada: *enceinte*.
+bâton | palo / bastón | ≠ batón: *robe de chambre*.
+débile | tonto | ≠ débil: *faible*.
+discuter | charlar / conversar | ≠ discutir peleando: *se disputer*.
+dos | espalda | ≠ dos: *deux*.
+fermer | cerrar | ≠ firmar: *signer*.
+ferme | granja / firme | ≠ firma: *signature*.
+habiller | vestir | ≠ habilitar: *autoriser*.
+jurer | jurar / decir malas palabras | *Ne jure pas !*: ¡no digas malas palabras!
+molester | maltratar | ≠ molestar: *déranger*.
+pourtant | sin embargo | ≠ por lo tanto: *donc*.
+depuis | desde / desde hace | ≠ después: *après*.
+exprimer | expresar | ≠ exprimir: *presser*.
+sol | piso / suelo | ≠ sol: *soleil*.
+sombre | oscuro | ≠ sombra: *ombre*.
+tirer | tirar de / disparar | En las puertas, *tirez*: tire hacia usted.
+crier | gritar | ≠ criar: *élever*.
+salir | ensuciar | ≠ salir: *sortir*.
+roman | novela | ≠ romano: *romain*.
+robe | vestido | ≠ robo: *vol*.
+costume | traje | ≠ costumbre: *habitude*.
+cadre | marco / ejecutivo | ≠ cuadro: *tableau*.
+défendre | defender / prohibir | *Défense de fumer*: prohibido fumar.
+assister à | presenciar / ir a | ≠ asistir a alguien: *aider*.
+contester | cuestionar | ≠ contestar: *répondre*.
+douter | dudar | *Je me doute*: me imagino. ¡Es lo contrario!
+licencier | despedir del trabajo | ≠ licenciarse: *obtenir son diplôme*.
+enfermer | encerrar | ≠ enfermarse: *tomber malade*.
+bourse | beca / bolsa | *Avoir une bourse*: tener una beca.
+concours | concurso / examen de ingreso | Muchos trabajos públicos se ganan por *concours*.

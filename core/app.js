@@ -6,6 +6,7 @@ import * as timer from "./timer.js";
 import * as journey from "./journey/index.js";
 import * as ai from "./ai.js";
 import { route, start } from "./router.js";
+import { setArticles } from "./exercise.js";
 import { h, topbar, toast, segmented } from "./ui.js";
 
 const PACK_ID = "es-419";
@@ -38,6 +39,7 @@ async function main() {
   await store.init();
   const pack = await (await fetch(base + "pack.json")).json();
   const lang = await import(`../packs/${PACK_ID}/lang.js`);
+  if (pack.articles) setArticles(pack.articles);
   await audio.init(base, pack.speechLangs);
   ai.init(store);
   timer.start();
@@ -61,6 +63,7 @@ async function main() {
 
 function settings(ctx) {
   const { store: s } = ctx;
+  const hasVos = ctx.pack.persons.order.includes("vos");
   const toggle = (key, label, hint) => {
     const input = h("input", { type: "checkbox", checked: s.get(key, key !== "settings/tu") });
     input.addEventListener("change", () => {
@@ -123,8 +126,8 @@ function settings(ctx) {
     h(
       "section",
       { class: "sheet" },
-      h("h2", { class: "section-title" }, "Tutoiement"),
-      h("div", { class: "rows" },
+      hasVos ? h("h2", { class: "section-title" }, "Tutoiement") : null,
+      !hasVos ? null : h("div", { class: "rows" },
         toggle("settings/vos", "Travailler le vos", "La forme de Salta et de toute l'Argentine : vos tenés, vos sos."),
         toggle("settings/tu", "Travailler aussi le tú", "La forme du Mexique, du Pérou, de la Colombie : tú tienes. Coupée au départ.")
       ),

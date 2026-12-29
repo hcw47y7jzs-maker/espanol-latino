@@ -12,8 +12,17 @@
 import { h, es, icon, accentBar, answerInput, fill } from "./ui.js";
 import { compare, diffHtml, normalize, shuffle, stripAccents } from "./check.js";
 
-const FR_ARTICLES = ["le", "la", "les", "l'", "un", "une", "des", "se", "s'"];
-const ES_ARTICLES = ["el", "la", "los", "las", "un", "una"];
+// Articles acceptés devant un nom : langue maternelle (tolérante) et langue étudiée (genre exigé).
+// Un pack peut les remplacer (pack.articles) ; gender : genre de chaque article, « any » pour les formes élidées.
+let FR_ARTICLES = ["le", "la", "les", "l'", "un", "une", "des", "se", "s'"];
+let ES_ARTICLES = ["el", "la", "los", "las", "un", "una"];
+let GENDER = null;
+export function setArticles({ target, native, gender }) {
+  ES_ARTICLES = target;
+  FR_ARTICLES = native;
+  GENDER = gender || null;
+}
+const sameArticle = (a, b) => a === b || (GENDER && (GENDER[a] === "any" || GENDER[a] === GENDER[b]));
 
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i, ...Array(b.length).fill(0)]);
@@ -63,7 +72,7 @@ function checkWord(item, answer) {
     const [, bare] = splitArticle(t, ES_ARTICLES);
     if (u0 === t || (!item.art && u === bare)) return { ok: true, correct, html: others };
     if (u === t) {
-      if (art && item.art && art !== item.art)
+      if (art && item.art && !sameArticle(art, item.art))
         return { ok: false, accentOnly: true, correct, html: `<p>Presque : le mot est juste, mais l'article est <b lang="es">${item.art}</b>${item.g === "f" ? " (féminin)" : item.g === "m" ? " (masculin)" : ""}.</p>${why}` };
       return { ok: true, correct, html: "" };
     }

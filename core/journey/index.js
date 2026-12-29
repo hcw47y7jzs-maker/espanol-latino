@@ -45,8 +45,10 @@ export async function init({ ctx, route }) {
     const ok = STATS.reduce((a, k) => a + Object.values(C.store.get(C.key(k), {})).reduce((x, s) => x + (s.ok || 0), 0), 0);
     G.seed(done, ok * POINTS.first);
     // Objectif Argentine : on s'entraîne au vos. Le tú reste disponible dans les Réglages.
-    C.store.set("settings/tu", false);
-    C.store.set("settings/vos", true);
+    if (C.pack.persons.order.includes("vos")) {
+      C.store.set("settings/tu", false);
+      C.store.set("settings/vos", true);
+    }
   }
   route("/", home);
   route("/chemin/:mod", ({ mod: id, q }) => (paths[id] ? pathView(id, q.n) : home()));

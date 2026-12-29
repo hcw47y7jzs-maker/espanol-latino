@@ -1,0 +1,118 @@
+{
+ "out": "frances",
+ "pack": "fr-FR",
+ "target": "fr",
+ "native": "es",
+ "locale": "es-AR",
+ "title": "Apprendre",
+ "name": "Apprendre, francés para argentinos",
+ "description": "Aplicación para aprender francés desde el español de Salta.",
+ "replace": {
+  "modules/pron/diagnose.js": "i18n/diagnose.fr.js",
+  "modules/practica/correct.js": "i18n/correct.fr.js"
+ },
+ "patches": {
+  "core/app.js": [
+   [
+    "const PACK_ID = \"es-419\"",
+    "const PACK_ID = \"fr-FR\""
+   ],
+   [
+    "`aprender-sauvegarde-",
+    "`apprendre-copia-"
+   ],
+   [
+    "data.app !== \"aprender\"",
+    "data.app !== \"apprendre\""
+   ],
+   [
+    "app: \"aprender\"",
+    "app: \"apprendre\""
+   ],
+   [
+    "ctx.pack.voice.origin === \"Argentine\" ? \"argentine\" : ctx.pack.voice.origin",
+    "ctx.pack.voice.origin"
+   ]
+  ],
+  "core/store.js": [
+   [
+    "const DB = \"aprender\"",
+    "const DB = \"apprendre\""
+   ],
+   [
+    "\"kv:\"",
+    "\"kvfr:\""
+   ]
+  ],
+  "core/audio.js": [
+   [
+    "startsWith(\"es\")",
+    "startsWith(\"fr\")"
+   ],
+   [
+    "let langs = [\"es\"]",
+    "let langs = [\"fr\"]"
+   ]
+  ],
+  "core/ai.js": [
+   [
+    "language = \"es\"",
+    "language = \"fr\""
+   ]
+  ],
+  "core/ui.js": [
+   [
+    "    if (v == null || v === false) continue;",
+    "    if (v == null || v === false) continue;\n    // Dans les données, « es » = langue étudiée et « fr » = langue maternelle : ici, français et espagnol.\n    if (k === \"lang\") { el.lang = v === \"es\" ? \"fr\" : \"es\"; continue; }"
+   ]
+  ],
+  "core/journey/sheet.js": [
+   [
+    "md(text, \"es\")",
+    "md(text, \"fr\")"
+   ],
+   [
+    "i[lang=es]",
+    "i[lang=fr]"
+   ]
+  ],
+  "modules/verbs/path.js": [
+   [
+    "`¡___ (",
+    "`___ ("
+   ]
+  ],
+  "modules/verbs/engine.js": [
+   [
+    "before: \"¡\"",
+    "before: \"\""
+   ]
+  ],
+  "modules/verbs/index.js": [
+   [
+    "md(text, \"es\")",
+    "md(text, \"fr\")"
+   ],
+   [
+    "i[lang=es]",
+    "i[lang=fr]"
+   ]
+  ],
+  "modules/grammar/index.js": [
+   [
+    "md(text, \"es\")",
+    "md(text, \"fr\")"
+   ],
+   [
+    "i[lang=es]",
+    "i[lang=fr]"
+   ]
+  ],
+  "modules/pron/index.js": [
+   [
+    "i[lang=es]",
+    "i[lang=fr]"
+   ]
+  ]
+ }
+}

@@ -12,6 +12,10 @@ export function createVerbEngine({ pack, data, lang }) {
   const byInf = Object.fromEntries(verbs.map((v) => [v.inf, v]));
   const ignored = pack.persons.ignoredWords;
   const LEVELS = pack.levels;
+  // L'espagnol a deux formes pour « tu » (tú et vos) ; les autres langues, une ligne par personne.
+  const twoYou = P[1] === "tu" && P[2] === "vos";
+  /** Pronom + forme, avec l'élision propre à la langue (« j'ai »). */
+  const join = lang.join || ((who, form) => `${who} ${form}`);
 
   const forms = (verb, tense) => verb.t[tense] || null;
   const display = (form) => (form || "").split("|").join(" / ");
@@ -27,6 +31,7 @@ export function createVerbEngine({ pack, data, lang }) {
   function slots(verb, tense, prefs = { tu: true, vos: true }) {
     const f = forms(verb, tense);
     if (!f) return [];
+    if (!twoYou) return f.map((form, i) => ({ i, key: P[i], label: label(tense, i), form })).filter((s) => s.form != null);
     const same = f[1] && f[1] === f[2];
     const out = [];
     f.forEach((form, i) => {
@@ -64,9 +69,9 @@ export function createVerbEngine({ pack, data, lang }) {
     for (let j = 0; j < f.length; j++) {
       if (j === i || !f[j]) continue;
       if (answers(f[j]).includes(user)) {
-        if (i === 2 && j === 1)
+        if (twoYou && i === 2 && j === 1)
           return out("tu-vos", `<i lang="es">${user}</i> est la forme de <i lang="es">tú</i>. Avec <i lang="es">vos</i>, on dit <b lang="es">${display(f[i])}</b>.`);
-        if (i === 1 && j === 2)
+        if (twoYou && i === 1 && j === 2)
           return out("tu-vos", `<i lang="es">${user}</i> est la forme de <i lang="es">vos</i>. Avec <i lang="es">tú</i>, on dit <b lang="es">${display(f[i])}</b>.`);
         return out("personne", `<i lang="es">${user}</i> est la forme de <i lang="es">${label(tense, j)}</i>. Pour <i lang="es">${label(tense, i)}</i> : <b lang="es">${display(f[i])}</b>.`);
       }
@@ -109,7 +114,7 @@ export function createVerbEngine({ pack, data, lang }) {
     const marker = pick(t.markers, rnd);
     const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
     // « En tu lugar, yo… » : le marqueur ouvre la phrase.
-    return { before: `${cap(marker)} ${subj} `, after: ` (${verb.inf}).`, context: null };
+    return { before: `${cap(marker)} ${join(subj, "", forms(verb, tense)[slot.i])}`.replace(/([^' ])$/, "$1 "), after: ` (${verb.inf}).`, context: null };
   }
 
   function qcmOptions(verb, tense, i, rnd) {
@@ -227,5 +232,5 @@ export function createVerbEngine({ pack, data, lang }) {
     return out;
   }
 
-  return { verbs, byInf, tenses, tenseById, label, forms, display, slots, check, explain, makeItem, buildSession, buildTest, pairsForScope, qcmOptions, verbLevelOk };
+  return { twoYou, join, verbs, byInf, tenses, tenseById, label, forms, display, slots, check, explain, makeItem, buildSession, buildTest, pairsForScope, qcmOptions, verbLevelOk };
 }
