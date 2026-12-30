@@ -23,14 +23,14 @@ export function match(pairs, max = 5) {
     R.add(y);
     p.push([a, b, say || a]);
   }
-  return p.length >= 3 ? { t: "M", p } : null;
+  return p.length >= 3 ? { t: "M", p, tr: p.map(([a, b]) => `${a}: ${b}`) } : null;
 }
 
 /** Phrase à remettre dans l'ordre, si elle s'y prête (4 à 10 mots, une seule phrase, pas de dialogue). */
 export function order(es, fr, extra = {}) {
   const n = es.split(" ").length;
   if (n < 3 || n > 10 || /[—«»]|[.?!…] \S/.test(es)) return null;
-  return { t: "O", a: [es], fr, full: es, ...extra };
+  return { t: "O", a: [es], fr, tr: fr, full: es, ...extra };
 }
 
 /** Répartit les exercices entre les cartes : une carte, une ou deux questions, une carte… */

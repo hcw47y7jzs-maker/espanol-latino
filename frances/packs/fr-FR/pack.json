@@ -277,6 +277,7 @@
     "origin": "Francia",
     "credit": "Voz Siwis (Piper, datos SIWIS de la Universidad de Edimburgo, licencia CC BY 4.0)"
   },
+  "translations": "translations.json",
   "grammar": {
     "data": "grammar/grammar.json"
   },

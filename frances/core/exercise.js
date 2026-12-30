@@ -9,8 +9,9 @@
 //      en espagnol l'orthographe et le genre (article) sont exigés.
 //  S : traduction libre, auto-évaluée     { t:"S", prompt:"phrase", lang:"fr", ref:"traduction proposée", why }
 //      la personne compare sa traduction à celle proposée et dit si elle était juste.
+//  tr : traduction montrée après la réponse (texte ou liste) ; oTr : traduction de chaque choix d'un Q.
 
-import { h, es, icon, accentBar, answerInput, fill } from "./ui.js";
+import { h, es, icon, accentBar, answerInput, fill, trLine } from "./ui.js";
 import { compare, diffHtml, normalize, shuffle, stripAccents } from "./check.js";
 
 // Articles acceptés devant un nom : langue maternelle (tolérante) et langue étudiée (genre exigé).
@@ -338,7 +339,7 @@ export function render(item, opts) {
 }
 
 /** Bloc de correction affiché après la réponse (hors test). */
-export function feedback(item, res, speak) {
+export function feedback(item, res, speak, answer) {
   const full = item.full || (item.t === "O" ? item.a[0] : null);
   return h(
     "div",
@@ -347,6 +348,10 @@ export function feedback(item, res, speak) {
     full
       ? h("p", { class: "feedback-answer" }, es(full, "sentence"), speak ? h("button", { class: "icon-btn small", type: "button", "aria-label": "Escuchar la frase", onclick: () => speak(full) }, icon("speaker")) : null)
       : h("p", { class: "feedback-answer" }, h("b", {}, res.correct)),
+    item.t === "S" ? null : trLine(item.tr, chosenTr(item, res, answer)),
     res.html ? h("div", { class: "feedback-text", html: res.html }) : null
   );
 }
+
+/** Traduction du mauvais choix, pour voir ce qu'on a confondu. */
+export const chosenTr = (item, res, answer) => (!res.ok && item.t === "Q" && item.oTr ? item.oTr[Number(answer)] : null);

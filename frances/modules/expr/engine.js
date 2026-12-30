@@ -44,26 +44,25 @@ export function createExprEngine(data) {
     return out;
   }
 
-  function why(e) {
-    const region = data.regions[e.reg];
-    const head = `${it(e.es)}: ${e.frText}.`;
-    const reg = e.reg === "latam" ? "" : ` <span class="small">(${region})</span>`;
-    return `<p>${head}${reg}</p>${e.note ? `<p>${md(e.note)}</p>` : ""}<p class="small">${it(e.ex)}<br>${e.exFr}</p>`;
+  // Le sens est donné par la traduction (tr) : ici, la région, la remarque et un exemple traduit.
+  function why(e, withEx = true) {
+    const reg = e.reg === "latam" ? "" : `<p class="small">${data.regions[e.reg]}</p>`;
+    return `${reg}${e.note ? `<p>${md(e.note)}</p>` : ""}${withEx ? `<p class="small">${it(e.ex)}<br>${e.exFr}</p>` : ""}`;
   }
 
   function item(e, type, rnd = Math.random) {
-    const base = { id: `${e.id}:${type}`, eid: e.id, type, full: e.main, why: why(e) };
+    const base = { id: `${e.id}:${type}`, eid: e.id, type, full: e.main, tr: e.frText, why: why(e) };
     if (type === "qes") {
       const opts = shuffle([e, ...distractors(e, 3, rnd)], rnd);
       return { ...base, t: "Q", fr: "¿Qué quiere decir esta expresión?", q: e.es, say: e.main, qLang: "es", o: opts.map((x) => x.fr), oLang: "fr", c: opts.indexOf(e) };
     }
     if (type === "qfr") {
       const opts = shuffle([e, ...distractors(e, 3, rnd)], rnd);
-      return { ...base, t: "Q", fr: "¿Cómo se dice en francés?", q: e.fr, qLang: "fr", o: opts.map((x) => x.main), oLang: "es", c: opts.indexOf(e) };
+      return { ...base, t: "Q", fr: "¿Cómo se dice en francés?", q: e.fr, qLang: "fr", o: opts.map((x) => x.main), oLang: "es", oTr: opts.map((x) => x.fr), c: opts.indexOf(e) };
     }
     if (type === "trou") {
       const opts = shuffle([e, ...distractors(e, 3, rnd)], rnd);
-      return { ...base, t: "Q", full: e.ex, fr: `Completá la frase: «${e.exFr}»`, q: e.exQ, qLang: "es", o: opts.map((x) => x.blank), oLang: "es", c: opts.indexOf(e) };
+      return { ...base, t: "Q", full: e.ex, tr: [e.exFr, `${e.main}: ${e.frText}`], why: why(e, false), fr: `Completá la frase: «${e.exFr}»`, q: e.exQ, qLang: "es", o: opts.map((x) => x.blank), oLang: "es", oTr: opts.map((x) => x.fr), c: opts.indexOf(e) };
     }
     if (type === "vf") {
       const truth = rnd() < 0.5;
@@ -77,7 +76,7 @@ export function createExprEngine(data) {
       return { ...base, t: "W", lang: "es", context: "Escribí la expresión en francés:", prompt: e.fr, a: e.esAll, selfGrade: true, hint: e.reg === "latam" ? null : `(${data.regions[e.reg]})` };
     }
     if (type === "tph") {
-      return { ...base, t: "S", full: e.ex, prompt: e.ex, lang: "fr", ref: e.exFr };
+      return { ...base, t: "S", full: e.ex, tr: e.exFr, why: why(e, false), prompt: e.ex, lang: "fr", ref: e.exFr };
     }
     throw new Error(type);
   }

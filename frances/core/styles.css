@@ -499,3 +499,11 @@ ins { color: var(--ok); text-decoration: none; background: var(--ok-bg); border-
 .spk-A { color: #B83A6C; }
 .spk-B { color: #1B5A80; }
 .recap-row.almost { border-left-color: var(--almost); }
+
+/* Traduction après la réponse */
+.tr-line { background: rgba(255, 255, 255, .72); border-radius: 14px; padding: 9px 13px 10px; margin: 8px 0; width: 100%; }
+.tr-line b { display: block; font-size: 0.86rem; color: var(--soft); }
+.tr-line p { margin: 0; font-weight: 600; line-height: 1.35; }
+.tr-line .tr-mine { font-weight: 400; margin-top: 5px; font-size: 0.95rem; }
+.tr-card .tr-line, .write-result .tr-line, .speak-result .tr-line { background: var(--sky); text-align: left; }
+.tr-sub { font-style: normal; color: var(--ink); }

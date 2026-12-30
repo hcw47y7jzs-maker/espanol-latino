@@ -2,6 +2,7 @@
 // Chemin du module Grammaire : deux étapes par point (découvrir avec des cartes, puis s'exercer).
 
 import { shuffle } from "../../core/check.js";
+import { translator } from "../../core/translate.js";
 import { match, weakIds } from "../../core/journey/util.js";
 
 const EASY = { Q: 0, V: 1, O: 2, T: 3 };
@@ -9,10 +10,11 @@ const EASY = { Q: 0, V: 1, O: 2, T: 3 };
 export async function createPath(C) {
   const D = await C.loadJSON(C.pack.grammar.data);
   const cards = (await C.loadJSON(C.pack.cards.data)).grammar;
+  const T = await translator(C);
   const statsKey = C.key("grammar/stats");
   const all = Object.fromEntries(D.points.flatMap((p) => D.ex[p.id].map((x) => [x.id, { x, p }])));
   const link = (p) => `<a href="#/grammar/lecon/${p.id}">Ver la lección: ${p.fr}</a>`;
-  const rec = (x, p) => ({ ...x, rec: [statsKey, x.id], lessonLink: link(p) });
+  const rec = (x, p) => ({ ...x, tr: T.grammar(x), rec: [statsKey, x.id], lessonLink: link(p) });
   const parts = {};
   const steps = D.points.flatMap((p) => {
     const xs = [...D.ex[p.id]].sort((a, b) => EASY[a.t] - EASY[b.t]);

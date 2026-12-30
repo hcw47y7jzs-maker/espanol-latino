@@ -77,7 +77,7 @@ export function promptVariant(text, v) {
   });
 }
 
-export function createPracticaEngine(data) {
+export function createPracticaEngine(data, T = null) {
   const byLevel = (list, lvl) => list.filter((x) => x.lvl === lvl);
   const lectura = Object.fromEntries(data.lecturas.map((t) => [t.id, t]));
   const escucha = Object.fromEntries(data.escuchas.map((t) => [t.id, t]));
@@ -90,7 +90,12 @@ export function createPracticaEngine(data) {
     return t.q.map((q, k) => {
       const o = q.vf ? q.o : shuffle(q.o);
       const lang = t.lvl < "B1" ? "fr" : "es";
-      return { id: `${t.id}:q${k}`, type: "question", t: "Q", fr: q.vf ? (lang === "fr" ? "¿Verdadero o falso?" : "Vrai ou faux ?") : "", q: q.q, qLang: lang, o, oLang: lang, c: o.indexOf(q.o[q.c]), full: null, listen: listen || undefined, why: "" };
+      // Traduction : la question et la bonne réponse, puis ce que voulait dire le mauvais choix.
+      const [qf, ...of] = lang === "fr" ? [q.q, ...q.o] : T?.question(t.id, k) || [];
+      const names = q.vf ? ["Verdadero", "Falso"] : of;
+      const oTr = qf && !q.vf && lang !== "fr" ? o.map((x) => names[q.o.indexOf(x)]) : null;
+      const tr = qf ? [qf, `Respuesta: ${names[q.c]}`] : null;
+      return { id: `${t.id}:q${k}`, type: "question", t: "Q", fr: q.vf ? (lang === "fr" ? "¿Verdadero o falso?" : "Vrai ou faux ?") : "", q: q.q, qLang: lang, o, oLang: lang, c: o.indexOf(q.o[q.c]), full: null, listen: listen || undefined, why: "", tr, oTr };
     });
   }
 
@@ -103,16 +108,16 @@ export function createPracticaEngine(data) {
       if (others.length < 3) return;
       const o = shuffle([v.fr, ...others]);
       const line = t.lines[v.line].es.replace(new RegExp(`(^|[^\\p{L}])(${v.w})(?=[^\\p{L}]|$)`, "iu"), "$1<b>$2</b>");
-      items.push({ id: `${t.id}:v${k}`, type: "vocab", t: "Q", fr: `En el texto, ¿qué quiere decir «${v.w}» ?`, q: "", o, oLang: "fr", c: o.indexOf(v.fr), full: null, why: `<p lang="fr"><i>${line}</i></p>` });
+      items.push({ id: `${t.id}:v${k}`, type: "vocab", t: "Q", fr: `En el texto, ¿qué quiere decir «${v.w}» ?`, q: "", o, oLang: "fr", c: o.indexOf(v.fr), full: null, why: `<p lang="fr"><i>${line}</i></p>`, tr: [`${v.w}: ${v.fr}`, t.lines[v.line].fr] });
     });
     t.lines.forEach((ln, k) => {
       const pool = shuffle([...t.lines.filter((_, j) => j !== k), ...sameLevel.flatMap((x) => x.lines)].map((x) => x.fr)).filter((f) => f !== ln.fr);
       const o = shuffle([ln.fr, ...pool.slice(0, 3)]);
-      items.push({ id: `${t.id}:s${k}`, type: "sens", t: "Q", fr: "¿Qué quiere decir esta frase del texto?", q: ln.es, qLang: "es", say: ln.es, o, oLang: "fr", c: o.indexOf(ln.fr), full: ln.es, why: "" });
+      items.push({ id: `${t.id}:s${k}`, type: "sens", t: "Q", fr: "¿Qué quiere decir esta frase del texto?", q: ln.es, qLang: "es", say: ln.es, o, oLang: "fr", c: o.indexOf(ln.fr), full: ln.es, why: "", tr: ln.fr });
     });
     const titles = shuffle(sameLevel.map((x) => x.es)).slice(0, 3);
     const o = shuffle([t.es, ...titles]);
-    items.push({ id: `${t.id}:titre`, type: "titre", t: "Q", fr: "¿Cuál es el título de este texto?", q: "", o, oLang: "es", c: o.indexOf(t.es), full: null, why: "" });
+    items.push({ id: `${t.id}:titre`, type: "titre", t: "Q", fr: "¿Cuál es el título de este texto?", q: "", o, oLang: "es", c: o.indexOf(t.es), full: null, why: "", tr: t.fr, oTr: o.map((x) => data.lecturas.find((y) => y.es === x).fr) });
     return items;
   }
 
@@ -122,15 +127,15 @@ export function createPracticaEngine(data) {
     const sameLevel = byLevel(data.escuchas, t.lvl).filter((x) => x.id !== t.id);
     t.lines.forEach((ln, k) => {
       const audio = voiced(t, ln);
-      items.push({ id: `${t.id}:d${k}`, type: "dictee", t: "W", lang: "es", listen: audio, context: "Escribí lo que escuchás:", a: [ln.es], full: ln.es, why: `<p>${esc(ln.fr)}</p>` });
+      items.push({ id: `${t.id}:d${k}`, type: "dictee", t: "W", lang: "es", listen: audio, context: "Escribí lo que escuchás:", a: [ln.es], full: ln.es, why: "", tr: ln.fr });
       const pool = shuffle([...t.lines.filter((_, j) => j !== k), ...sameLevel.flatMap((x) => x.lines)].map((x) => x.fr)).filter((f) => f !== ln.fr);
       const o = shuffle([ln.fr, ...pool.slice(0, 3)]);
-      items.push({ id: `${t.id}:m${k}`, type: "sens", t: "Q", listen: audio, fr: "¿Qué quiere decir esta frase?", q: "", o, oLang: "fr", c: o.indexOf(ln.fr), full: ln.es, why: "" });
+      items.push({ id: `${t.id}:m${k}`, type: "sens", t: "Q", listen: audio, fr: "¿Qué quiere decir esta frase?", q: "", o, oLang: "fr", c: o.indexOf(ln.fr), full: ln.es, why: "", tr: ln.fr });
       if (k + 1 < t.lines.length) {
         const nxt = t.lines[k + 1].es;
         const others = shuffle(sameLevel.flatMap((x) => x.lines).map((x) => x.es)).filter((x) => x !== nxt).slice(0, 2);
         const o2 = shuffle([nxt, ...others]);
-        items.push({ id: `${t.id}:n${k}`, type: "suite", t: "Q", listen: audio, fr: "¿Qué viene justo después?", q: "", o: o2, oLang: "es", c: o2.indexOf(nxt), full: nxt, why: `<p>${esc(t.lines[k + 1].fr)}</p>` });
+        items.push({ id: `${t.id}:n${k}`, type: "suite", t: "Q", listen: audio, fr: "¿Qué viene justo después?", q: "", o: o2, oLang: "es", c: o2.indexOf(nxt), full: nxt, why: "", tr: t.lines[k + 1].fr, oTr: o2.map((x) => sameLevel.concat(t).flatMap((y) => y.lines).find((l) => l.es === x).fr) });
       }
     });
     return items;

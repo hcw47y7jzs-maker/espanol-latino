@@ -1,0 +1,98 @@
+a1-genre:13 | le tourisme: el turismo
+a1-genre:14 | la liberté: la libertad
+a1-genre:15 | le bonheur: la felicidad
+a1-articles:13 | Lundi, je vais au cinéma: el lunes voy al cine
+a1-articles:14 | L'eau est froide: el agua está fría
+a1-etre-avoir:9 | J'ai faim: tengo hambre
+a1-etre-avoir:10 | Elle est médecin: ella es médica
+a1-adjectifs:13 | un bel homme: un hombre lindo
+a1-adjectifs:14 | une jeune fille: una chica joven
+a1-negation:12 | J'ai pas faim: no tengo hambre
+a1-negation:13 | Je ne mange pas: no como
+a1-questions:13 | Viens-tu ? / Tu viens ?: ¿venís?
+a1-questions:14 | un point d'interrogation: un signo de pregunta
+a1-possessifs:12 | sa voiture: su auto (de él o de ella)
+a1-possessifs:13 | vos enfants: sus hijos (de usted o de ustedes)
+a1-demonstratifs:12 | cela, ça: eso
+a1-demonstratifs:13 | ces: estos, estas, esos, esas
+a1-partitifs:13 | Je mange du pain: como pan
+a1-partitifs:14 | Je déteste le café: odio el café
+a1-cest-ilya:12 | Ils ont deux chats: tienen dos gatos
+a1-cest-ilya:13 | C'est un médecin / Il est médecin: es médico
+a2-contractes:13 | Je vais au parc: voy al parque
+a2-lieux:14 | Je vais à la boulangerie: voy a la panadería
+a2-cod:11 | Je vais le voir: lo voy a ver
+a2-cod:12 | Il nous invite: nos invita
+a2-coi:10 | Je leur parle: les hablo
+a2-coi:11 | Je lui ai dit: le dije (a él o a ella)
+a2-reflechis:12 | Je me lave les mains: me lavo las manos
+a2-reflechis:13 | Je me suis levé: me levanté
+a2-futur-proche:9 | Je viens de manger: acabo de comer
+a2-comparatifs:12 | meilleur: mejor
+a2-comparatifs:13 | Ça va mieux: estoy mejor
+a2-quantite:12 | plusieurs: varios
+a2-quantite:13 | beaucoup de gens: mucha gente
+a2-temps:11 | J'habite ici depuis deux ans: vivo acá desde hace dos años
+a2-temps:12 | depuis: desde, desde hace
+a2-adverbes:12 | tout de suite: ahora mismo, ya
+a2-adverbes:13 | Il parle français couramment: habla francés de corrido
+a2-auxiliaire:10 | Je suis allé: fui (a un lugar)
+a2-auxiliaire:11 | J'ai voyagé en Italie: viajé por Italia
+b1-pc-imparfait:12 | Tous les étés, j'allais chez ma tante: todos los veranos iba a lo de mi tía
+b1-pc-imparfait:13 | Je connaissais Paul: conocía a Paul
+b1-y-en:12 | J'y vais: voy (para allá)
+b1-y-en:13 | Ça y est !: ¡listo!
+b1-relatifs:12 | Le train qui arrive: el tren que llega
+b1-relatifs:13 | qui: que, quien
+b1-toniques:11 | Je pense à lui: pienso en él
+b1-toniques:12 | sans toi: sin vos
+b1-double-pronoms:10 | Je le lui donne: se lo doy
+b1-double-pronoms:11 | Dis-le-moi: decímelo
+b1-indefinis:12 | Personne n'est venu: no vino nadie
+b1-indefinis:13 | chaque jour: cada día
+b1-subj-obligation:7 | Il faut que tu ailles: tenés que ir
+b1-subj-obligation:8 | Je préfère que vous restiez: prefiero que se queden
+b1-subj-doute:12 | J'espère que tu viendras: espero que vengas
+b1-subj-doute:13 | Je crois qu'il est malade: creo que está enfermo
+b1-si:10 | Si j'avais su: si hubiera sabido
+b1-si:11 | si on: si uno, si nosotros
+b1-discours:11 | Il m'a dit de venir: me dijo que viniera
+b1-discours:12 | Il demande si tu viens: pregunta si venís
+b1-pqp:10 | J'étais allé: había ido
+b1-pqp:11 | J'avais oublié: me había olvidado
+b1-connecteurs:11 | du coup: así que, entonces
+b1-connecteurs:12 | cependant: sin embargo / mais: pero
+b2-cond-passe:10 | Si j'avais su, je serais venu: si hubiera sabido, habría venido
+b2-cond-passe:11 | Si j'avais étudié, je serais médecin: si hubiera estudiado, sería médico
+b2-passif:11 | On a téléphoné à Paul: llamaron por teléfono a Paul
+b2-passif:12 | Ça ne se fait pas: eso no se hace
+b2-gerondif:11 | J'ai vu Paul en sortant: vi a Paul cuando yo salía
+b2-gerondif:12 | les gens habitant ici: la gente que vive acá
+b2-accord-cod:11 | Elle a mangé une pomme: ella comió una manzana
+b2-accord-cod:12 | Je l'ai vue: la vi
+b2-relatifs-composes:11 | auquel: al que, al cual
+b2-relatifs-composes:12 | les gens pour qui je travaille: la gente para la que trabajo
+b2-subj-conjonctions:12 | Bien que je sois fatigué: aunque esté cansado
+b2-subj-conjonctions:13 | après que: después de que
+b2-mise-en-relief:11 | C'est moi qui ai payé: pagué yo
+b2-mise-en-relief:12 | Elle est belle, cette ville: es linda, esta ciudad
+b2-negation:11 | Je n'ai que vingt ans: solo tengo veinte años
+b2-negation:12 | Je n'ai rien vu: no vi nada / Je n'ai vu personne: no vi a nadie
+b2-verbes-prepositions:13 | Je sais nager: sé nadar
+b2-verbes-prepositions:14 | Je rêve de voyager: sueño con viajar
+c1-concession:11 | J'ai beau chercher, je ne trouve pas: por más que busque, no encuentro
+c1-concession:12 | quoique: aunque / quoi que: lo que sea que
+c1-futur-anterieur:9 | Quand tu auras fini: cuando hayas terminado
+c1-futur-anterieur:10 | Il aura raté son train: habrá perdido el tren
+c1-inversion:10 | Peut-être qu'il viendra: a lo mejor viene
+c1-inversion:11 | Où vas-tu ? / Tu vas où ?: ¿adónde vas?
+c1-ne-expletif:11 | avant qu'il ne parte: antes de que se vaya
+c1-ne-expletif:12 | Je n'ose le dire: no me atrevo a decirlo
+c1-nominalisation:12 | la fermeture: el cierre
+c1-nominalisation:13 | Hausse des prix: suba de precios
+c2-passe-simple:10 | il alla, il est allé: él fue
+c2-passe-simple:11 | Dès qu'il eut fini: apenas hubo terminado
+c2-registres:11 | cela, ça: eso
+c2-registres:12 | salut: hola, chau
+c2-homophones:13 | Qu'elle vienne !: ¡que venga ella!
+c2-homophones:14 | J'ai mangé: comí

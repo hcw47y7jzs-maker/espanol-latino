@@ -34,16 +34,14 @@ export function createVocabEngine(data) {
   }
 
   function why(w) {
-    const parts = [];
-    if (w.g === "m") parts.push("masculino");
-    if (w.g === "f") parts.push("femenino");
-    const meaning = `<i lang="fr">${display(w)}</i>${parts.length ? ` (${parts.join(", ")})` : ""}: ${w.frFull}.`;
-    const note = w.note ? ` ${w.note.replace(/\*([^*]+)\*/g, "<i lang=\"fr\">$1</i>")}` : "";
-    return meaning + note;
+    // Le sens est donné par la traduction (tr) : ici, le genre et la remarque.
+    const gender = w.g === "m" ? "Sustantivo masculino." : w.g === "f" ? "Sustantivo femenino." : "";
+    const note = w.note ? w.note.replace(/\*([^*]+)\*/g, "<i lang=\"fr\">$1</i>") : "";
+    return [gender, note].filter(Boolean).join(" ");
   }
 
   function item(w, type, rnd = Math.random) {
-    const base = { id: `${w.id}:${type}`, wid: w.id, full: display(w), why: why(w) };
+    const base = { id: `${w.id}:${type}`, wid: w.id, full: display(w), tr: w.frFull, why: why(w) };
     if (type === "qes") {
       const ds = distractors(w, 3, rnd);
       const opts = shuffle([w, ...ds], rnd);
@@ -52,7 +50,7 @@ export function createVocabEngine(data) {
     if (type === "qfr") {
       const ds = distractors(w, 3, rnd);
       const opts = shuffle([w, ...ds], rnd);
-      return { ...base, t: "Q", type, fr: "¿Cómo se dice en francés?", q: w.fr, qLang: "fr", o: opts.map(display), oLang: "es", c: opts.indexOf(w) };
+      return { ...base, t: "Q", type, fr: "¿Cómo se dice en francés?", q: w.fr, qLang: "fr", o: opts.map(display), oLang: "es", oTr: opts.map((x) => x.fr), c: opts.indexOf(w) };
     }
     if (type === "vf") {
       const truth = rnd() < 0.5;

@@ -2,7 +2,8 @@
 // Module Prononciation : leçons sur les sons, exercices d'écoute et d'accent, dictées,
 // et répétition au micro corrigée par l'IA (Groq Whisper).
 
-import { h, es, icon, topbar, segmented, toast, fmtDate, fill } from "../../core/ui.js";
+import { h, es, icon, topbar, segmented, toast, fmtDate, fill, trSub } from "../../core/ui.js";
+import { translator } from "../../core/translate.js";
 import { go, refresh, current } from "../../core/router.js";
 import { normalize, shuffle, stripAccents } from "../../core/check.js";
 import { render as renderMd } from "../../core/md.js";
@@ -43,8 +44,9 @@ const TYPE_HINTS = {
 
 async function data() {
   if (!D) {
+    const T = await translator(C);
     D = await C.loadJSON(C.pack.pronunciation.data);
-    E = createPronEngine(D);
+    E = createPronEngine(D, T);
   }
 }
 
@@ -239,6 +241,7 @@ function speakTab() {
 function sayPage(target) {
   const w = E.byW[target.toLowerCase()];
   const item = w ? { target: w.w, kind: "palabra", syl: w.syl, st: w.st, full: w.w } : { target, kind: /\s/.test(target) ? "phrase" : "palabra", full: target };
+  item.tr = E.meaning(item.target);
   const other = () => {
     const pool = E.words.filter((x) => (w ? x.tags.some((t) => w.tags.includes(t)) : true) && x.w !== target);
     const n = pool[Math.floor(Math.random() * pool.length)];
@@ -335,7 +338,7 @@ function sessionView() {
         if (res.ok && item.type !== "pareil") speak(item.full);
         const btn = h("button", { class: "btn", type: "button", onclick: go2 }, last ? "Ver el resultado" : "Pregunta siguiente");
         const html = res.ok ? `${res.html || ""}${item.why}` : `${res.html}${(res.html || "").includes(item.why) ? "" : item.why}`;
-        fill(out, EX.feedback({ ...item, full: item.type === "pareil" ? null : item.full }, { ...res, html }, speak), h("div", { class: "actions" }, btn));
+        fill(out, EX.feedback({ ...item, full: item.type === "pareil" ? null : item.full }, { ...res, html }, speak, answer), h("div", { class: "actions" }, btn));
         setTimeout(() => btn.focus({ preventScroll: true }), 60);
       },
     });
@@ -362,7 +365,8 @@ function sessionView() {
         h("div", { class: `row recap-row ${r.res.ok ? "ok" : "ko"}` },
           h("div", { class: "row-text" },
             h("span", { class: "row-title" }, es(r.item.full)),
-            h("span", { class: "row-sub" }, `${TYPE_LABELS[r.item.type]}. `, r.res.ok ? "Correcta." : ["Tu respuesta: ", h("span", { lang: "es" }, answerText(r))])
+            h("span", { class: "row-sub" }, `${TYPE_LABELS[r.item.type]}. `, r.res.ok ? "Correcta." : ["Tu respuesta: ", h("span", { lang: "es" }, answerText(r))]),
+            trSub(r.item.tr)
           ),
           h("span", { class: "row-end" }, r.item.type === "pareil" ? h("button", { class: "icon-btn small", type: "button", "aria-label": "Escuchar", onclick: () => speakSeq(r.item.listen, 600) }, icon("speaker")) : say(r.item.full))
         )

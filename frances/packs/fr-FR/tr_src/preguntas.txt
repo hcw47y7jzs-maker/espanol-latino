@@ -1,0 +1,182 @@
+## b1-l1
+? ¿Qué creía saber el narrador? | Saludar con un beso | Hablar francés | Cocinar | Encontrar trabajo
+? ¿Por qué su compañera se quedó «con el cachete estirado»? | Dio un solo beso en vez de tres | Le dolían las muelas | Él le dio la mano | Él no le caía bien
+? ¿Qué hay que hacer con un jefe? | Dar la mano o decir buen día | Dar cuatro besos | No decir nada | Tutearlo
+? ¿Cuál es su consejo? | Observar al otro antes de actuar | Dar siempre tres | No aceptar el beso | Empezar por la izquierda
+?v La cantidad de besos cambia según la región.
+?v Todos empiezan por el mismo cachete.
+## b1-l2
+? ¿Dónde trabajó el narrador? | En un viñedo | En un restaurante | En una escuela | En una finca de montaña
+? ¿Qué le dolía la primera noche? | La espalda | La cabeza | Las muelas | Sufría por el frío
+? ¿Qué fue lo que más lo ayudó a aprender francés? | Las charlas con los demás | Un profesor | Una aplicación | La televisión
+? ¿Qué pasó el último día? | Una fiesta | Una pelea | Una tormenta | Un accidente
+?v Los compañeros le dijeron que el segundo día iba a ser más fácil.
+?v Almorzaban afuera.
+## b1-l3
+? ¿Cuántos trenes van a andar? | Uno de cada tres | Dos de cada tres | Ninguno | Todos
+? ¿Cuándo va a haber problemas en el subte? | A la tarde | A la mañana | Toda la semana | Nunca
+? ¿Qué aconseja la compañía? | Viajar otro día si se puede | Venir más temprano | Tomar el avión | Ir a la marcha
+? ¿Qué quieren los que hacen paro? | Mejores horarios y más compañeros | Pasajes gratis | Menos trenes | Un subte nuevo
+?v Se puede pedir que devuelvan la plata del pasaje.
+?v La marcha sale al mediodía.
+## b2-l1
+? ¿Qué llevaban esos aviones? | Correo | Turistas | Armas | Vino
+? ¿Qué función tenía Saint-Exupéry en Buenos Aires? | Organizar las líneas hacia la Patagonia | Enseñar francés | Construir aviones | Escribir para un diario
+? ¿Qué le pasó a Guillaumet? | Se estrelló en los Andes y sobrevivió | Desapareció en el mar | Se hizo escritor | Dejó la Aéropostale
+? ¿Qué libro está ligado a esa época? | Vuelo nocturno | El Principito | Los miserables | El extranjero
+?v El viento de la Patagonia era un verdadero problema para los pilotos.
+?v «El Principito» se escribió antes que «Vuelo nocturno».
+## b2-l2
+? ¿Por qué Nadia empezó esta experiencia? | El arreglo salía demasiado caro | Se había quedado sin carnet | Se mudó a la ciudad | Le robaron el auto
+? ¿Qué era difícil al principio? | Había que organizar todo con anticipación | La bici estaba rota | Sus vecinos se burlaban | Nevaba
+? ¿Cuál fue el efecto inesperado? | Conoció a sus vecinos | Perdió el trabajo | Engordó | Compró otro auto
+? ¿Qué dice de la ayuda de los demás? | Sin ella, habría abandonado | Era inútil | La pagó cara | No la aceptó
+?v Nadia vive en pleno centro de Dijon.
+?v Compró una bici nueva.
+## b2-l3
+? ¿Qué piensa el crítico de las quenelles? | Son excelentes | Son demasiado pesadas | Son demasiado caras | No las probó
+? ¿Qué lamenta? | Que haya pocos postres para elegir | El ruido | El precio de los platos | La decoración moderna
+? ¿Cómo es la atención? | Rápida pero un poco brusca | Lenta y amable | No hay | Muy ceremoniosa
+? ¿Qué puede hacer subir la cuenta? | El vino | El pan | El agua | El café
+?v «Qui ne paie pas de mine» quiere decir que el lugar no parece gran cosa.
+?v El crítico desaconseja este lugar.
+## c1-l1
+? Según el autor, ¿qué revela la pausa del almuerzo? | Un acuerdo sobre lo que importa | La vagancia de los franceses | Un problema económico | La influencia del extranjero
+? ¿Cómo se ve comer solo frente a una pantalla? | Como algo triste | Como un lujo | Como una señal de eficiencia | Como una obligación
+? ¿Qué cambio reconoce el autor? | La pausa se hizo más corta | Se come más tarde | Los restaurantes cierran | Se habla menos de política
+? ¿Qué significa «à ses dépens»? | Sufriendo las consecuencias | Con su plata | Con gusto | Sin saberlo
+?v «Il n'empêche que» introduce una oposición a lo que se dijo antes.
+?v Es normal organizar una reunión a la una de la tarde sin decir nada.
+## c1-l2
+? ¿Por qué la pregunta del principio termina pesando? | Porque vuelve todo el tiempo | Porque es mala | Porque el autor no la entiende | Porque es ilegal
+? ¿Qué tuvieron que hacer algunos periodistas? | Esconder su tonada regional | Aprender español | Irse de Francia | Hablar más fuerte
+? ¿Qué es la «glottophobie»? | El rechazo a alguien por su forma de hablar | El miedo a hablar en público | Una enfermedad de la garganta | El amor por los idiomas
+? ¿Cuál es la posición final del autor? | Asume su tonada | Toma clases para borrarla | Ya no habla | Le da vergüenza ser de Salta
+?v Según el texto, la tonada siempre se percibe como algo neutro.
+?v El autor asocia su tonada con la voz de su mamá.
+## c1-l3
+? ¿Qué puesto se ofrece? | Recepción bilingüe en la oficina de turismo | Guía de alta montaña | Profesora de español | Directora de hotel
+? ¿Qué cualidad destaca ella? | La calma ante los imprevistos | La rapidez | La fuerza física | La discreción
+? ¿Desde cuándo está disponible? | El 1.º de abril | El 1.º de mayo | Inmediatamente | El año que viene
+? ¿Qué adjunta a la carta? | Un CV y dos recomendaciones | Una foto | Su pasaporte | Un título traducido
+?v «Outre l'espagnol» significa «salvo el español».
+?v La candidata ya trabajó con francófonos.
+## c2-l1
+? ¿Qué lleva el viajero «en su equipaje»? | Una imagen soñada de París | Demasiada ropa | Libros de cocina | Un mapa del subte
+? ¿Qué hacen los viajeros «más sabios»? | Aceptan que el sueño y la realidad convivan | Se vuelven enseguida | Se quejan | Usan solo las guías
+? ¿Qué revela el rodeo que hacen los parisinos? | Un cariño que no confiesan | Que se orientan mal | Que les gusta el deporte | Que cerraron un puente
+? ¿Cuál es la tesis final? | Vivir en una ciudad es convivir con la idea que uno se había hecho de ella | París es una ciudad decepcionante | Hay que evitar las capitales | Las guías mienten
+?v «Il est des villes» equivale a «hay ciudades», en un registro cuidado.
+?v El autor aconseja renunciar al París imaginario.
+## c2-l2
+? ¿Qué hace la vecina desde el otoño? | Pone la mesa para dos | Se va de viaje | Cierra los postigos | Lee en la ventana
+? ¿Para quién es la segunda silla? | Para Marc | Para un hermano | Para un desconocido que llega tarde | Para nadie
+? ¿Qué siente Marc cuando ella lo mira? | Miedo de que lo descubran | Bronca | Indiferencia | Aburrimiento
+? ¿Qué sugiere la última frase? | Que a lo mejor Marc está yendo para allá | Que la vecina se muda | Que llueve | Que la calle está vacía
+?v «Il eût été incapable» equivale a «il aurait été incapable» (habría sido incapaz).
+?v Marc retuvo lo esencial de su lectura.
+## c2-l3
+? ¿Cuál es el argumento de los reformadores? | La ortografía actual no es tan lógica | La ortografía es sagrada | Hay que escribir en inglés | Los imprenteros salen caros
+? ¿Qué le critica el autor a la imagen de la catedral? | Que evita el verdadero debate | Que es fea | Que es demasiado religiosa | Que está mal escrita
+? ¿Qué papel social tuvo el dictado? | Sirvió para seleccionar a los chicos | Hizo iguales a todos | Desapareció en el siglo XIX | Ayudó a los imprenteros
+? ¿Cuál es la posición del autor? | A favor de un cambio moderado | A favor de eliminar todo | En contra de cualquier cambio | Indiferente
+?v «Sous couvert de» significa «con el pretexto de».
+?v Para el autor, Voltaire y Molière escribían de la misma manera.
+## b1-e1
+? ¿Qué experiencia tiene Nico? | Dos años en Salta y un verano en Saint-Malo | Dos veranos en París | Ninguna | Cinco años de cocina
+? ¿Por qué dejó la crepería? | Se le había terminado el contrato | Se peleó con el dueño | Estaba enfermo | Ganaba muy poco
+? ¿Por qué le quedan bien los horarios? | Estudia durante el día | Le gusta dormir a la mañana | Tiene otro trabajo a la noche | Vive al lado
+? ¿Qué va a pasar el viernes? | Una noche de prueba | La firma del contrato | Una fiesta | Una clase de francés
+?v Nico no acepta trabajar los fines de semana.
+?v Si le va bien en la prueba, va a tener un contrato.
+## b1-e2
+? ¿De qué se queja Inès? | Jules se comió su queso | Jules rompió un vaso | Jules hace ruido | Jules no pagó el alquiler
+? ¿Qué excusa da Jules? | Volvió tarde y tenía hambre | No vio a Inès | No le gusta el queso | Era su cumpleaños
+? ¿Cuántas veces pasó este mes? | Tres | Una | Dos | Diez
+? ¿Qué propone Jules al final? | Un pedazo de queso y lavar los platos | Mudarse | Pagar el alquiler | Nada
+?v El nombre de Inès estaba escrito en el queso.
+?v Un queso comté entero es barato.
+## b1-e3
+? ¿Cuándo cosecharon los tomates? | Esta mañana | Anoche | La semana pasada | No se sabe
+? ¿Qué cantidad compra la clienta? | Un kilo y medio | Seis kilos | Medio kilo | Un kilo
+? ¿Qué le regala el vendedor? | Albahaca | Aceite | Un tomate | Una bolsa
+? ¿Dónde se consigue el aceite de oliva? | En lo del primo del vendedor | En el supermercado | En la casa de él | No hay más
+?v La clienta prepara una ensalada para seis.
+?v Los tomates vienen de España.
+## b2-e1
+? ¿Qué defiende Élodie? | El tren en vez del avión para los viajes cortos | El avión para todos | Prohibir los viajes | El auto eléctrico
+? ¿Cuál es el argumento de Pascal? | El tren muchas veces sale demasiado caro | El avión es más cómodo | El tren es lento | Le tiene miedo al tren
+? ¿Qué significa acá «trinquer»? | Pagar los platos rotos | Tomar una copa | Viajar lejos | Ganar plata
+? ¿En qué terminan poniéndose de acuerdo? | Cobrarle un impuesto al avión para financiar el tren | Eliminar los impuestos | No cambiar nada | Cerrar las estaciones
+?v Pascal pone una condición.
+?v Élodie piensa que el avión paga su verdadero precio ecológico.
+## b2-e2
+? ¿Por qué Matías necesita una cuenta? | Para que su empleador le pague | Para comprar una casa | Para irse de viaje | Para ayudar a un amigo
+? ¿Cuál es el problema? | No tiene comprobante de domicilio | No tiene trabajo | Tiene deudas | Perdió el pasaporte
+? ¿Qué quiere decir «le serpent qui se mord la queue»? | Una situación que parece sin salida | Una mala persona | Una larga espera | Un animal de zoológico
+? ¿Cuál es la solución? | Un certificado firmado por su amigo | Un préstamo | Cambiar de banco | Esperar un mes
+?v Matías vive solo.
+?v Va a volver al día siguiente.
+## b2-e3
+? ¿Por qué se atrasó el proyecto? | El cliente cambia de idea seguido | Yann estaba enfermo | Se cayó el sitio | Faltan fotos
+? ¿Qué significa «faire la sourde oreille»? | Hacerse el sordo | Tener dolor de oídos | Hablar demasiado fuerte | Escuchar con atención
+? ¿Qué va a hacer Camille? | Ocuparse ella misma del cliente | Cancelar el proyecto | Cambiar de equipo | Tomarse vacaciones
+? ¿Qué están dispuestos a dejar de lado? | La animación | La página de inicio | La fecha del veinte | El cliente
+?v La fecha de entrega no cambia.
+?v Todas las modificaciones son gratis.
+## c1-e1
+? ¿Cuál es la fuerza de la librería, según la señora Duval? | La charla con los lectores | Precios más bajos | La venta por internet | Su gran tamaño
+? ¿Qué papel le atribuye a la ley del precio único? | Un papel decisivo | Un papel negativo | Ningún papel | Un papel simbólico
+? ¿Qué piensa de la idea de que los jóvenes ya no leen? | Es un lugar común | Es algo evidente | Es un drama | Es culpa de las pantallas
+? ¿Por qué aconseja un libro que se dejó por la mitad? | Porque mientras tanto el lector cambió | Porque es más barato | Porque es más corto | Por nostalgia del pasado
+?v Una «rengaine» es una idea que se repite todo el tiempo.
+?v Sobrevivió imitando a los gigantes de internet.
+## c1-e2
+? ¿De qué se queja sobre todo la señora Ferrand? | De la batería | De los pasos | De la televisión | De una fiesta
+? ¿Cuál es la actitud del señor Costa? | Conciliadora | Agresiva | Indiferente | Burlona
+? ¿A qué acuerdo llegan? | Nada de ruido después de las 21 ni los domingos | Nunca más batería | Una mudanza | Una multa
+? ¿Qué quiere decir «passe encore»? | Eso todavía se puede aceptar | Vuelva más tarde | Siga caminando | Es insoportable
+?v El hijo se prepara para un concurso.
+?v La señora Ferrand exige silencio total.
+## c1-e3
+? ¿Qué resultado positivo menciona la socióloga? | Menos ausencias | Mejores sueldos | Más pedidos | Menos desempleo
+? ¿Qué objeción hace el empresario? | A algunos oficios les queda mal | Los empleados no quieren | Es ilegal | Le cuesta demasiado al Estado
+? ¿En qué punto coinciden? | En la importancia de que el trabajo tenga sentido | En la duración ideal | En el salario mínimo | En las vacaciones
+? ¿Qué significa «une lubie»? | Un capricho | Una ley | Una encuesta | Un error de cálculo
+?v La socióloga quiere el mismo modelo para todos.
+?v Según él, sus mejores empleados se van para ganar más.
+## c2-e1
+? ¿Qué dice de su miedo escénico? | Era real y físico | Era inventado | Desapareció rápido | Le divertía
+? ¿Qué la atraía del escenario? | El silencio antes de la primera palabra | Los aplausos | La plata | El vestuario
+? ¿Qué denuncia su respuesta sobre «difícil»? | Un trato distinto según el sexo | La severidad de los críticos | La vagancia de los directores | El ruido del público
+? Según ella, ¿qué hay que aprender? | A fracasar con elegancia | A no fracasar nunca | A hablar fuerte | A elegir sus papeles
+?v «Si seulement !» expresa acá un lamento irónico.
+?v Actuó durante cuatro años.
+## c2-e2
+? ¿Qué pasó con el inspector? | Samy pagó una multa | Samy compró un boleto | Inès se peleó | El tren se rompió
+? ¿Qué quiere decir «j'avais plus une thune»? | No tenía un mango | Me había quedado sin batería | Estaba cansado | Estaba apurado
+? ¿Qué propone Inès? | Pagarle la comida | Volver a pie | Hacer la denuncia | Prestarle un boleto
+? El tono de «Bien joué, champion» es: | irónico | de admiración | triste | solemne
+?v «Vénère» es «énervé» (enojado) en verlan.
+?v «Grailler» quiere decir dormir.
+## c2-e3
+? ¿Qué contiene el documento? | Una propuesta de acuerdo | Una factura | Una condena | Una invitación
+? ¿Qué opina la abogada de la oferta? | Correcta, nada más | Excepcional | Escandalosa | Ilegal
+? ¿Qué recomienda sobre el exsocio? | No decirle nada | Llamarlo | Amenazarlo | Almorzar con él
+? ¿Hasta cuándo lo puede pensar? | Hasta el 30 | Hasta el 13 | Hasta el día siguiente | Sin límite
+?v «À tête reposée» quiere decir «con calma».
+?v Tiene que contestar inmediatamente.
+## c2-e4
+? ¿Qué significa contradecir a alguien, según la conferencista? | Tomarlo en serio | Despreciarlo | Ignorarlo | Halagarlo
+? ¿Cómo se puede entender un silencio largo en París? | Como aburrimiento | Como respeto | Como timidez | Como un acuerdo
+? ¿Quién dirigía los salones del siglo XVIII? | Mujeres | Ministros | Extranjeros | Actores
+? ¿Qué límite hay que respetar? | Parar antes de la pelea | No sonreír nunca | Hablar menos de diez minutos | Evitar la política
+?v «Faute de quoi» quiere decir «si no».
+?v La conferencista critica la costumbre de interrumpir.
+## c2-e5
+? ¿Qué le reprocha Claire a Antoine? | Que no se decide | Que trabaja demasiado | Que miente | Que gasta demasiado
+? ¿Cuál es el pretexto de Antoine? | La escuela de los chicos | El precio de la casa | El clima de Bretaña | La salud de su mamá
+? ¿Qué descubre? | Los chicos ya están de acuerdo | La casa se vendió | Claire ya firmó | La escuela cierra
+? ¿Cuál es el tono de «comme de juste»? | Irónico | Sincero | Amenazante | Neutro
+?v «Tergiverser» significa dar vueltas para ganar tiempo.
+?v Antoine nunca había hablado de Bretaña.

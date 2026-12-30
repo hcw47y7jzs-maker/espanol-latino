@@ -130,6 +130,7 @@ Même moteur, progression séparée sur le téléphone, interface en espagnol d'
 
 - `frances/core` et `frances/modules` sont **fabriqués** à partir de `core/` et `modules/` : ne jamais les modifier à la main.
 - `i18n/es.json` : traductions de l'interface ; `i18n/es.config.json` : adaptations ; `i18n/*.fr.js` : diagnostic de prononciation, consignes de correction et paysage propres au français.
+- Traduction en espagnol après chaque réponse : `i18n/translate.fr.js`, sources dans `frances/packs/fr-FR/tr_src`, `python3 tools/fr/build_translations.py` (conjugaisons : `tools/fr/conjugar.py`). `tests/frances-traducciones.test.mjs` refuse un exercice sans traduction.
 - `frances/packs/fr-FR` : le contenu. Dans ses données, `es` désigne la langue apprise (le français) et `fr` la langue de l'élève (l'espagnol).
 - Tout reconstruire : `sh tools/fr/build_all.sh` (il faut `acorn`, voir `ACORN_FROM` dans `tools/build_lang_app.mjs`, et les données Lexique et Lefff indiquées en haut de `tools/fr/*.py`).
 - Nouvelle version : `python3 tools/release.py frances`.

@@ -1,9 +1,9 @@
 // Fichier fabriqué par tools/build_lang_app.mjs : ne pas modifier ici.
 // Cartes de Práctica corrigées par l'IA : traduction (phrase ou texte) et expression écrite.
 
-import { h, icon, fill } from "../../core/ui.js";
+import { h, icon, fill, trLine } from "../../core/ui.js";
 import { checkTranslation, wordDiff, countWords } from "./engine.js";
-import { correctTranslation, correctWriting } from "./correct.js";
+import { correctTranslation, correctWriting, translateText } from "./correct.js";
 
 const esc = (t) => String(t).replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" })[c]);
 const LABEL = { es: "francés", fr: "español" };
@@ -45,9 +45,11 @@ export function renderTranslate(item, { C, E, onResult, test = false }) {
   const btn = h("button", { class: "btn", type: "button" }, "Corregir");
   let done = false;
 
+  const french = item.from === "fr" ? item.source : item.refs[0];
   const finish = (res) => {
     if (done) return;
     done = true;
+    out.append(trLine(french));
     area.readOnly = true;
     btn.remove();
     onResult(res);
@@ -87,7 +89,7 @@ export function renderTranslate(item, { C, E, onResult, test = false }) {
         r.correction && r.verdict !== "correct" ? h("div", { class: "tr-diff" }, h("p", { class: "small muted" }, "Tu traducción corregida"), h("p", { class: "diff-text", lang: item.to, html: wordDiff(answer, r.correction) })) : null,
         errorList(r.erreurs),
         lessonBox(C, E, r.lecon, r.point || (r.verdict !== "correct" ? item.point : null)),
-        h("p", { class: "small muted" }, `Traducción de referencia: ${item.refs[0]}`)
+        item.to === "es" ? h("p", { class: "small muted" }, "Traducción de referencia: ", h("span", { lang: "es" }, item.refs[0])) : null
       );
       finish({ ok: r.verdict === "correct", half: r.verdict === "presque", note: r.note, verdict: r.verdict, answer });
     } catch (e) {
@@ -134,7 +136,7 @@ export function renderWriting(task, { C, E, onResult, draft = "", onDraft = () =
     const text = area.value.trim();
     if (countWords(text) < Math.min(10, task.min)) return fill(out, h("p", { class: "speak-msg" }, "Escribí un poco más antes de pedir la corrección."));
     if (!C.ai.hasKey()) {
-      fill(out, h("div", { class: "mini-lesson" }, h("p", { class: "note-title" }, "Releé tu texto con esta lista"), h("ul", {}, ["¿Respondiste toda la consigna?", "¿Los verbos están bien conjugados y en el tiempo correcto?", "¿Las concordancias (género, número) están bien?", "¿Uniste tus ideas con conectores?", task.defi ? `Desafío: ${task.defi}` : null].filter(Boolean).map((x) => h("li", {}, x))), h("p", { class: "small muted" }, "Agregá tu clave de Groq en Ajustes para una corrección detallada.")));
+      fill(out, h("div", { class: "mini-lesson" }, h("p", { class: "note-title" }, "Releé tu texto con esta lista"), h("ul", {}, ["¿Respondiste toda la consigna?", "¿Los verbos están bien conjugados y en el tiempo correcto?", "¿Las concordancias (género, número) están bien?", "¿Uniste tus ideas con conectores?", task.defi ? `Desafío: ${task.defi}` : null].filter(Boolean).map((x) => h("li", {}, x))), h("p", { class: "small muted" }, "Agregá tu clave de Groq en Ajustes para una corrección detallada y la traducción de tu texto al español.")));
       return onResult(null, text);
     }
     btn.disabled = true;
@@ -142,7 +144,7 @@ export function renderWriting(task, { C, E, onResult, draft = "", onDraft = () =
     fill(out, spinner("El profe IA lee tu texto… (entre 10 y 30 segundos)"));
     try {
       const r = await correctWriting(C.ai, { prompt: task.prompt, defi: task.defi, level: task.lvl, min: task.min, max: task.max, text, points: E.pointsNear(task.lvl) });
-      fill(out, writingResult(C, E, r, text));
+      fill(out, writingResult(C, E, r, text, true));
       btn.remove();
       onResult(r, text);
     } catch (e) {
@@ -163,8 +165,22 @@ export function renderWriting(task, { C, E, onResult, draft = "", onDraft = () =
   return wrap;
 }
 
+/** Le texte corrigé en français : demandé tout de suite après la correction, ou au toucher dans l'historique. */
+function frenchBox(C, text, now) {
+  const box = h("div");
+  const run = async () => {
+    fill(box, spinner("Traduciendo al español…"));
+    try { fill(box, trLine(await translateText(C.ai, text))); }
+    catch (e) { fill(box, h("p", { class: "small muted" }, e.message), btn); }
+  };
+  const btn = h("button", { class: "btn secondary", type: "button", onclick: run }, "Traducir mi texto al español");
+  if (!C.ai.hasKey()) return null;
+  now ? run() : fill(box, btn);
+  return box;
+}
+
 /** Affichage d'une correction d'expression écrite (aussi utilisé pour relire l'historique). */
-export function writingResult(C, E, r, text) {
+export function writingResult(C, E, r, text, now = false) {
   const firstPoint = r.erreurs.find((e) => e.point)?.point;
   return h(
     "div",
@@ -175,6 +191,7 @@ export function writingResult(C, E, r, text) {
     r.defi === true ? h("p", { class: "small good" }, "Desafío logrado.") : r.defi === false ? h("p", { class: "small warn" }, "Desafío todavía no logrado.") : null,
     r.forts.length ? h("div", { class: "forts" }, h("p", { class: "note-title" }, "Puntos fuertes"), h("ul", {}, r.forts.map((x) => h("li", {}, x)))) : null,
     h("div", { class: "tr-diff" }, h("p", { class: "small muted" }, "Tu texto corregido"), h("p", { class: "diff-text", lang: "es", html: wordDiff(text, r.corrige) })),
+    frenchBox(C, r.corrige, now),
     r.erreurs.length ? [h("p", { class: "note-title" }, "Los errores explicados"), errorList(r.erreurs)] : null,
     lessonBox(C, E, r.lecon, firstPoint)
   );

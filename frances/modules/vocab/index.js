@@ -358,7 +358,7 @@ function sessionView() {
         if (res.ok) speak(item.full);
         const last = S.index + 1 >= S.items.length;
         const btn = h("button", { class: "btn", type: "button", onclick: () => { S.index++; next(); } }, last ? "Ver el resultado" : "Pregunta siguiente");
-        fill(out, EX.feedback({ ...item, full: item.full }, { ...res, html: res.ok ? res.html : `${res.html}${res.html.includes(item.why) ? "" : `<p>${item.why}</p>`}` }, speak), h("div", { class: "actions" }, btn));
+        fill(out, EX.feedback({ ...item, full: item.full }, { ...res, html: res.ok ? res.html : `${res.html}${res.html.includes(item.why) ? "" : `<p>${item.why}</p>`}` }, speak, answer), h("div", { class: "actions" }, btn));
         setTimeout(() => btn.focus({ preventScroll: true }), 60);
       },
     });

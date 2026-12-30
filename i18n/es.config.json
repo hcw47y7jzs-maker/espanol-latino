@@ -8,6 +8,7 @@
  "name": "Apprendre, francés para argentinos",
  "description": "Aplicación para aprender francés desde el español de Salta.",
  "replace": {
+  "core/translate.js": "i18n/translate.fr.js",
   "modules/pron/diagnose.js": "i18n/diagnose.fr.js",
   "modules/practica/correct.js": "i18n/correct.fr.js",
   "core/journey/scene.js": "i18n/scene.fr.js"

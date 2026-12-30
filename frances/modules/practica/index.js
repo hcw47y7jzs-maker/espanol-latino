@@ -1,7 +1,8 @@
 // Fichier fabriqué par tools/build_lang_app.mjs : ne pas modifier ici.
 // Module Práctica : phrases, textes, écoute, lecture, écriture — corrigés par l'IA quand une clé Groq est enregistrée.
 
-import { h, es, icon, topbar, segmented, toast, fmtDate, fill } from "../../core/ui.js";
+import { h, es, icon, topbar, segmented, toast, fmtDate, fill, trSub } from "../../core/ui.js";
+import { translator } from "../../core/translate.js";
 import { go, refresh, current } from "../../core/router.js";
 import { shuffle } from "../../core/check.js";
 import * as EX from "../../core/exercise.js";
@@ -35,8 +36,9 @@ const LABELS = { question: "Comprensión", vocab: "Vocabulario en contexto", sen
 
 async function data() {
   if (!D) {
+    const T = await translator(C);
     D = await C.loadJSON(C.pack.practica.data);
-    E = createPracticaEngine(D);
+    E = createPracticaEngine(D, T);
   }
 }
 
@@ -421,7 +423,7 @@ function sessionView() {
         record(item.id, res.ok);
         if (S.test) { S.index++; return setTimeout(next, 150); }
         const btn = nextBtn();
-        fill(out, EX.feedback(item, { ...res, html: `${res.html || ""}${res.ok || (res.html || "").includes(item.why) ? "" : item.why || ""}` }, speak), h("div", { class: "actions" }, btn));
+        fill(out, EX.feedback(item, { ...res, html: `${res.html || ""}${res.ok || (res.html || "").includes(item.why) ? "" : item.why || ""}` }, speak, answer), h("div", { class: "actions" }, btn));
         setTimeout(() => btn.focus({ preventScroll: true }), 60);
       },
     });
@@ -450,7 +452,8 @@ function sessionView() {
           h("div", { class: "row-text" },
             h("span", { class: "row-title" }, r.item.t === "TR" ? r.item.source : r.item.fr || r.item.q || ""),
             r.item.t === "Q" ? h("span", { class: "row-sub" }, `Respuesta: ${r.item.o[r.item.c]}`) : r.item.t === "W" ? h("span", { class: "row-sub" }, es(r.item.full)) : h("span", { class: "row-sub" }, `Referencia: ${r.item.refs[0]}`),
-            !r.res.ok ? h("span", { class: "row-sub" }, "Tu respuesta: ", answerText(r)) : null
+            !r.res.ok ? h("span", { class: "row-sub" }, "Tu respuesta: ", answerText(r)) : null,
+            trSub(r.item.t === "TR" ? null : r.item.tr)
           ),
           r.item.full ? h("span", { class: "row-end" }, say(r.item.listen && typeof r.item.listen === "string" ? r.item.listen : r.item.full)) : null
         )
