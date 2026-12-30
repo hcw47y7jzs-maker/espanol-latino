@@ -2,11 +2,12 @@
 
 import { createPracticaEngine, promptVariant } from "./engine.js";
 import { shuffle } from "../../core/check.js";
+import { translator } from "../../core/translate.js";
 import { LEVELS, chunk, order } from "../../core/journey/util.js";
 
 export async function createPath(C) {
   const D = await C.loadJSON(C.pack.practica.data);
-  const E = createPracticaEngine(D);
+  const E = createPracticaEngine(D, await translator(C));
   const statsKey = C.key("practica/stats");
   const info = {};
   const rec = (x) => ({ ...x, rec: [statsKey, x.id] });

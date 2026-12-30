@@ -100,6 +100,17 @@ Les audios sont enregistrés gratuitement par GitHub avec la voix Piper `es_AR-d
 2. Pousser ce fichier sur GitHub lance le workflow **Audios** (onglet Actions) : 8 parties en parallèle, puis fusion, enregistrement dans le dépôt et republication du site. Seuls les textes nouveaux sont enregistrés.
 3. L'app lit `audio/index.json` ; un texte absent est lu par la voix de l'iPhone.
 
+## Traduction après chaque réponse
+
+Après chaque réponse, juste ou fausse, l'app affiche la traduction française (`core/translate.js`).
+
+- Vocabulaire, expressions, dialogues, textes et phrases à traduire : la traduction vient de leurs propres données.
+- Grammaire, prononciation, questions des textes B1 à C2 : sources dans `packs/es-419/tr_src/*.txt`.
+- Verbes : conjugués en français dans l'app, à partir des formes de Lefff.
+- Expression écrite : le texte corrigé est traduit par l'IA (clé Groq).
+
+Après un ajout de contenu : `CONJ=conj.json python3 tools/build_translations.py` (signale tout ce qui manque et génère `translations.json`). `tests/translations.test.mjs` refuse un exercice sans traduction.
+
 ## Conventions des leçons
 
 - `*texte*` : espagnol (italique, police à empattements, lu à voix haute au toucher)

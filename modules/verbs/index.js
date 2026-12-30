@@ -1,6 +1,7 @@
 // Module Verbes : leçons, tableaux de conjugaison, marquage des temps révisés, entraînement et tests.
 
-import { h, es, icon, topbar, segmented, toast, accentBar, answerInput, fmtDate, fill } from "../../core/ui.js";
+import { h, es, icon, topbar, segmented, toast, accentBar, answerInput, fmtDate, fill, trSub, trLine } from "../../core/ui.js";
+import { translator } from "../../core/translate.js";
 import { render as md } from "../../core/md.js";
 import { go, refresh, current } from "../../core/router.js";
 import { stripAccents } from "../../core/check.js";
@@ -26,7 +27,7 @@ const rowSpeech = (t, slot) => (t === "imperativo" ? firstForm(slot.form) : E.jo
 const pairKey = (inf, t) => `${inf}|${t}`;
 
 async function engine() {
-  if (!E) E = createVerbEngine({ pack: C.pack, data: await C.loadJSON(C.pack.verbs.data), lang: C.lang });
+  if (!E) E = createVerbEngine({ pack: C.pack, data: await C.loadJSON(C.pack.verbs.data), lang: C.lang, tr: await translator(C) });
   return E;
 }
 
@@ -509,6 +510,7 @@ function sessionView() {
       { class: `feedback ${res.ok ? "ok" : "ko"}`, role: "status" },
       h("p", { class: "feedback-title" }, res.ok ? "Correct" : res.accentOnly ? "Presque" : "Pas tout à fait"),
       h("p", { class: "feedback-answer" }, es(res.correct, "big"), sayBtn),
+      trLine(item.tr),
       res.html ? h("div", { class: "feedback-text", html: res.html }) : null
     );
   }
@@ -633,7 +635,7 @@ function sessionView() {
       S.results.push({ item, answer: `${okCount}/${rows.length}`, res: { ok, correct: rows.map((r) => r.s.form).join(", ") } });
       submit.remove();
       fill(out, 
-        h("div", { class: `feedback ${ok ? "ok" : "ko"}` }, h("p", { class: "feedback-title" }, ok ? "Tableau complet, sans faute" : `${okCount} formes justes sur ${rows.length}`), ...notes.slice(0, 3)),
+        h("div", { class: `feedback ${ok ? "ok" : "ko"}` }, h("p", { class: "feedback-title" }, ok ? "Tableau complet, sans faute" : `${okCount} formes justes sur ${rows.length}`), trLine(rows.map(({ s }) => s.tr && `${s.form.split("|")[0]} : ${s.tr}`)), ...notes.slice(0, 3)),
         continueBtn()
       );
     });
@@ -674,6 +676,7 @@ function sessionView() {
             { class: "row-text" },
             h("span", { class: "row-title" }, es(it.verb.inf), h("span", { class: "muted" }, `, ${E.tenseById[it.tense].fr.toLowerCase()}, `), es(who)),
             h("span", { class: "row-sub" }, r.res.ok ? "Juste : " : "Ta réponse : ", es(r.answer || "(vide)"), r.res.ok ? null : [" ; attendu : ", es(r.res.correct)]),
+            trSub(it.tr),
             !r.res.ok && r.res.html && S.mode === "test" ? h("div", { class: "feedback-text small", html: r.res.html }) : null
           )
         );

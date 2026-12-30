@@ -28,6 +28,19 @@ export function fill(el, ...kids) {
 /** Texte dans la langue étudiée (police à empattements, attribut lang). */
 export const es = (text, cls = "") => h("span", { lang: "es", class: `es ${cls}`.trim() }, text);
 
+/** Traduction dans la langue maternelle, montrée après chaque réponse (juste ou fausse). */
+export function trLine(tr, chosen = null) {
+  const lines = [].concat(tr || []).filter(Boolean);
+  if (!lines.length) return null;
+  return h("div", { class: "tr-line", lang: "fr" }, h("b", {}, "Traduction"), lines.map((x) => h("p", {}, x)), chosen ? h("p", { class: "tr-mine" }, `Ta réponse voulait dire : ${chosen}`) : null);
+}
+
+/** La même chose sur une ligne, pour les bilans de fin de série. */
+export const trSub = (tr) => {
+  const lines = [].concat(tr || []).filter(Boolean);
+  return lines.length ? h("span", { class: "row-sub tr-sub", lang: "fr" }, lines.join(" / ")) : null;
+};
+
 export const ICONS = {
   back: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
   speaker: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5h3.5L12 6v12l-4.5-3.5H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 010 6M18 6.5a7.5 7.5 0 010 11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',

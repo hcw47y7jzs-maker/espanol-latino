@@ -26,7 +26,11 @@ export function ruleText(w) {
   return `${it(w.w)} (${shown}) : ${r.replace(/\*([^*]+)\*/g, (_, x) => it(x))}.`;
 }
 
-export function createPronEngine(data) {
+export function createPronEngine(data, T = null) {
+  const word = (w) => T?.word(w) || null;
+  /** Plusieurs mots : chacun avec son sens. */
+  const list = (ws) => (T?.on ? ws.map((w) => `${w} : ${word(w)}`) : null);
+  const phrase = (s) => s.fr || T?.sentence(s.s) || null;
   const SOUND_TAGS = new Set(data.soundTags || ES_TAGS);
   key.init?.(data); // certaines langues ont besoin d'un dictionnaire de prononciation
   const lessons = data.lessons;
@@ -68,25 +72,25 @@ export function createPronEngine(data) {
     const c = { ecoute: [], pareil: [], syllabe: [], tilde: [], dictee: [], repetir: [] };
     for (const l of ls) {
       for (const g of l.pairs) {
-        for (const w of g) c.ecoute.push({ id: `ec:${w}:${g.join("/")}`, lvl: l.level, make: (rnd) => ({ t: "Q", listen: w, q: "", fr: "Quel mot entends-tu ?", o: shuffle(g, rnd), oLang: "es", full: w, why: `<p>Tu as entendu ${it(w)}. Compare : ${g.map(it).join(", ")}.</p><p>${link(l)}</p>` }) });
-        for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) c.pareil.push({ id: `pa:${g[i]}/${g[j]}`, lvl: l.level, make: () => ({ t: "Q", listen: [g[i], g[j]], q: "", fr: "Ces deux mots se prononcent-ils pareil ?", o: ["Pareil", "Différent"], oLang: "fr", ans: "Différent", full: `${g[i]} / ${g[j]}`, why: `<p>${it(g[i])} et ${it(g[j])} se prononcent différemment.</p><p>${link(l)}</p>` }) });
+        for (const w of g) c.ecoute.push({ id: `ec:${w}:${g.join("/")}`, lvl: l.level, make: (rnd) => ({ t: "Q", listen: w, q: "", fr: "Quel mot entends-tu ?", o: shuffle(g, rnd), oLang: "es", full: w, tr: list(g), why: `<p>Tu as entendu ${it(w)}. Compare : ${g.map(it).join(", ")}.</p><p>${link(l)}</p>` }) });
+        for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) c.pareil.push({ id: `pa:${g[i]}/${g[j]}`, lvl: l.level, make: () => ({ t: "Q", listen: [g[i], g[j]], q: "", fr: "Ces deux mots se prononcent-ils pareil ?", o: ["Pareil", "Différent"], oLang: "fr", ans: "Différent", full: `${g[i]} / ${g[j]}`, tr: list([g[i], g[j]]), why: `<p>${it(g[i])} et ${it(g[j])} se prononcent différemment.</p><p>${link(l)}</p>` }) });
       }
-      for (const g of l.same) for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) c.pareil.push({ id: `pa:${g[i]}/${g[j]}`, lvl: l.level, make: () => ({ t: "Q", listen: [g[i], g[j]], q: "", fr: "Ces deux mots se prononcent-ils pareil ?", o: ["Pareil", "Différent"], oLang: "fr", ans: "Pareil", full: `${g[i]} / ${g[j]}`, why: `<p>${it(g[i])} et ${it(g[j])} se prononcent exactement pareil en Amérique latine : seule l'orthographe change.</p><p>${link(l)}</p>` }) });
-      for (const s of sentencesFor(l)) c.repetir.push({ id: `re:${s.s}`, lvl: s.lvl, make: () => ({ t: "R", target: s.s, kind: "phrase", fr: s.fr || null, full: s.s, lesson: l.id }) });
+      for (const g of l.same) for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) c.pareil.push({ id: `pa:${g[i]}/${g[j]}`, lvl: l.level, make: () => ({ t: "Q", listen: [g[i], g[j]], q: "", fr: "Ces deux mots se prononcent-ils pareil ?", o: ["Pareil", "Différent"], oLang: "fr", ans: "Pareil", full: `${g[i]} / ${g[j]}`, tr: list([g[i], g[j]]), why: `<p>${it(g[i])} et ${it(g[j])} se prononcent exactement pareil en Amérique latine : seule l'orthographe change.</p><p>${link(l)}</p>` }) });
+      for (const s of sentencesFor(l)) c.repetir.push({ id: `re:${s.s}`, lvl: s.lvl, make: () => ({ t: "R", target: s.s, kind: "phrase", fr: s.fr || null, tr: phrase(s), full: s.s, lesson: l.id }) });
     }
     for (const w of ws) {
       const l = lessonOf(w);
       // Langue sans accent tonique mobile : reconnaître le son à la place de la syllabe forte.
       if (data.sounds) {
         const s = w.son && data.sounds[w.son];
-        if (s) c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Quelle syllabe est accentuée ?", o: shuffle(s.o, rnd), oLang: "es", ans: s.ans, full: w.w, why: `<p>${ruleText(w)}</p><p>${link(l)}</p>` }) });
+        if (s) c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Quelle syllabe est accentuée ?", o: shuffle(s.o, rnd), oLang: "es", ans: s.ans, full: w.w, tr: word(w.w), why: `<p>${ruleText(w)}</p><p>${link(l)}</p>` }) });
       } else if (w.syl.length >= 2 && !/[áéíóú]/.test(w.w) && new Set(w.syl).size === w.syl.length)
-        c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: () => ({ t: "Q", q: w.syl.join(" · "), qLang: "es", fr: "Quelle syllabe est accentuée ?", o: w.syl, oLang: "es", c: w.st, full: w.w, why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
-      if (w.alt) c.tilde.push({ id: `ti:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Écoute : comment s'écrit ce mot ?", o: shuffle([w.w, ...w.alt], rnd), oLang: "es", full: w.w, why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
-      if (w.w.length >= 3) c.dictee.push({ id: `di:${w.w}`, lvl: w.lvl, make: () => ({ t: "W", lang: "es", listen: w.w, context: "Écris le mot que tu entends :", a: spellings(w), full: w.w, why: `<p>${ruleText(w)}</p>${spellings(w).length > 1 ? `<p>Ces orthographes se prononcent pareil : ${spellings(w).map(it).join(", ")}.</p>` : ""}${l && l.id !== "acento" ? `<p>${link(l)}</p>` : ""}` }) });
-      c.repetir.push({ id: `re:${w.w}`, lvl: w.lvl, make: () => ({ t: "R", target: w.w, kind: "mot", syl: w.syl, st: w.st, full: w.w, lesson: l?.id }) });
+        c.syllabe.push({ id: `sy:${w.w}`, lvl: w.lvl, make: () => ({ t: "Q", q: w.syl.join(" · "), qLang: "es", fr: "Quelle syllabe est accentuée ?", o: w.syl, oLang: "es", c: w.st, full: w.w, tr: word(w.w), why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
+      if (w.alt) c.tilde.push({ id: `ti:${w.w}`, lvl: w.lvl, make: (rnd) => ({ t: "Q", listen: w.w, q: "", fr: "Écoute : comment s'écrit ce mot ?", o: shuffle([w.w, ...w.alt], rnd), oLang: "es", full: w.w, tr: word(w.w), why: `<p>${ruleText(w)}</p><p>${link(lessonById.acento)}</p>` }) });
+      if (w.w.length >= 3) c.dictee.push({ id: `di:${w.w}`, lvl: w.lvl, make: () => ({ t: "W", lang: "es", listen: w.w, context: "Écris le mot que tu entends :", a: spellings(w), full: w.w, tr: spellings(w).length > 1 ? list(spellings(w)) : word(w.w), why: `<p>${ruleText(w)}</p>${spellings(w).length > 1 ? `<p>Ces orthographes se prononcent pareil : ${spellings(w).map(it).join(", ")}.</p>` : ""}${l && l.id !== "acento" ? `<p>${link(l)}</p>` : ""}` }) });
+      c.repetir.push({ id: `re:${w.w}`, lvl: w.lvl, make: () => ({ t: "R", target: w.w, kind: "mot", syl: w.syl, st: w.st, full: w.w, tr: word(w.w), lesson: l?.id }) });
     }
-    if (scope === "level") for (const s of ss) c.repetir.push({ id: `re:${s.s}`, lvl: s.lvl, make: () => ({ t: "R", target: s.s, kind: "phrase", fr: s.fr || null, full: s.s }) });
+    if (scope === "level") for (const s of ss) c.repetir.push({ id: `re:${s.s}`, lvl: s.lvl, make: () => ({ t: "R", target: s.s, kind: "phrase", fr: s.fr || null, tr: phrase(s), full: s.s }) });
     return c;
   }
 
@@ -138,5 +142,8 @@ export function createPronEngine(data) {
     return Object.fromEntries(Object.entries(c).map(([k, v]) => [k, v.length]));
   };
 
-  return { lessons, lessonById, words, byW, wordsFor, sentencesFor, candidates, build, count, spellings };
+  /** Sens d'un mot ou d'une phrase de la banque. */
+  const meaning = (t) => { const s = data.sentences.find((x) => x.s === t); return s ? phrase(s) : word(t); };
+
+  return { meaning, lessons, lessonById, words, byW, wordsFor, sentencesFor, candidates, build, count, spellings };
 }

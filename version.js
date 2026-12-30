@@ -1,1 +1,1 @@
-self.APP_VERSION = "2026-12-29-3";
+self.APP_VERSION = "2026-12-30-1";

@@ -366,7 +366,7 @@ function sessionView() {
           const override = !result.res.ok && item.selfGrade && !result.res.accentOnly
             ? h("button", { class: "btn ghost", type: "button", onclick: () => { result.res = { ...result.res, ok: true, html: `<p>Compté comme juste.</p>${item.why}` }; record(item.id, true, true); draw(); } }, "J'avais juste, compter comme bon")
             : null;
-          fill(out, EX.feedback(item, { ...result.res, html: result.res.ok && !res.ok ? result.res.html : html }, speak), h("div", { class: "actions" }, nextBtn, override));
+          fill(out, EX.feedback(item, { ...result.res, html: result.res.ok && !res.ok ? result.res.html : html }, speak, answer), h("div", { class: "actions" }, nextBtn, override));
         };
         draw();
         setTimeout(() => nextBtn.focus({ preventScroll: true }), 60);

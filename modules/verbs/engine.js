@@ -3,7 +3,7 @@
 
 import { compare, diffHtml, pick, shuffle, normalize, answers } from "../../core/check.js";
 
-export function createVerbEngine({ pack, data, lang }) {
+export function createVerbEngine({ pack, data, lang, tr = null }) {
   const P = pack.persons.order;
   const tenses = pack.verbs.tenses;
   const allTenses = [...tenses, ...pack.verbs.auxTenses];
@@ -37,12 +37,14 @@ export function createVerbEngine({ pack, data, lang }) {
     if (!twoYou) return f.map((form, i) => ({ i, key: P[i], label: label(tense, i), form })).filter((s) => s.form != null);
     const same = f[1] && f[1] === f[2];
     const out = [];
+    // « Llueve » : verbe sans sujet, jamais « usted llueve ».
+    const none = f.filter(Boolean).length === 1;
     f.forEach((form, i) => {
       if (form == null) return;
       if (i === 1 && !prefs.tu) return; // la forme commune tú / vos passe alors par vos
       if (i === 2 && (!prefs.vos || (same && prefs.tu))) return;
       const collapsed = i === 1 && same && prefs.vos && prefs.tu;
-      out.push({ i, key: P[i], label: label(tense, i, collapsed), form });
+      out.push({ i, key: P[i], label: label(tense, i, collapsed), form, ...(none ? { none } : {}) });
     });
     return out;
   }
@@ -110,14 +112,14 @@ export function createVerbEngine({ pack, data, lang }) {
   function phrasePrompt(verb, tense, slot, rnd) {
     if (tense === "imperativo") {
       const who = pack.persons.imperativeAddressees[slot.key];
-      return { before: "¡", after: ` (${verb.inf}), por favor!`, context: `Tu parles ${who}.` };
+      return { tr: tr?.verb(verb.inf, tense, slot.key), before: "¡", after: ` (${verb.inf}), por favor!`, context: `Tu parles ${who}.` };
     }
     const t = tenseById[tense];
-    const subj = slot.label === "tú / vos" ? pick(["tú", "vos"], rnd) : pick(pack.persons.subjects[slot.key], rnd);
+    const subj = slot.none ? "" : slot.label === "tú / vos" ? pick(["tú", "vos"], rnd) : pick(pack.persons.subjects[slot.key], rnd);
     const marker = pick(t.markers, rnd);
     const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
     // « En tu lugar, yo… » : le marqueur ouvre la phrase.
-    return { who: subj, before: `${cap(marker)} ${join(subj, "", forms(verb, tense)[slot.i])}`.replace(/([^' ])$/, "$1 "), after: ` (${verb.inf}).`, context: null };
+    return { who: subj, tr: tr?.verb(verb.inf, tense, slot.key, subj, marker), before: `${cap(marker)} ${subj && join(subj, "", forms(verb, tense)[slot.i])}`.replace(/([^' ])$/, "$1 "), after: ` (${verb.inf}).`, context: null };
   }
 
   function qcmOptions(verb, tense, i, rnd) {
@@ -141,7 +143,7 @@ export function createVerbEngine({ pack, data, lang }) {
   }
 
   function makeItem(type, verb, tense, slot, rnd = Math.random) {
-    const base = { type, verb, tense, i: slot.i, personLabel: slot.label };
+    const base = { type, verb, tense, i: slot.i, personLabel: slot.label, tr: tr?.verbForm(verb.inf, tense, slot.key) };
     if (type === "phrase") return { ...base, ...phrasePrompt(verb, tense, slot, rnd) };
     if (type === "qcm") return { ...base, shown: display(forms(verb, tense)[slot.i]).split(" / ")[0], options: qcmOptions(verb, tense, slot.i, rnd) };
     return base;
@@ -158,7 +160,7 @@ export function createVerbEngine({ pack, data, lang }) {
     if (!usable.length) return items;
     if (type === "table") {
       for (const [inf, t] of shuffle(usable, rnd).slice(0, count))
-        items.push({ type: "table", verb: byInf[inf], tense: t, slots: slots(byInf[inf], t, prefs) });
+        items.push({ type: "table", verb: byInf[inf], tense: t, slots: slots(byInf[inf], t, prefs).map((s) => ({ ...s, tr: tr?.verbForm(inf, t, s.key) })) });
       return items;
     }
     const types = type === "mix" ? ["form", "phrase", "qcm"] : [type];

@@ -2,7 +2,7 @@
 // Avec une clé Groq : Whisper transcrit, diagnose() repère les sons à retravailler, puis un modèle
 // de langage explique l'erreur en français. Sans clé : on se réécoute et on s'évalue soi-même.
 
-import { h, icon, fill, es } from "../../core/ui.js";
+import { h, icon, fill, es, trLine } from "../../core/ui.js";
 import * as REC from "../../core/recorder.js";
 import { diagnose, TIPS } from "./diagnose.js";
 
@@ -69,6 +69,10 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
     busy = false;
   });
 
+  // Une fois la réponse donnée, la traduction rejoint la correction.
+  const before = item.fr ? h("p", { class: "small muted" }, item.fr) : null;
+  const meaning = () => { before?.remove(); return trLine(item.tr || item.fr); };
+
   const playMine = () => {
     if (!lastUrl) return;
     C.audio.stop();
@@ -92,7 +96,7 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
       h("p", { class: "small muted" }, "Pour une correction automatique, ajoute ta clé Groq gratuite dans les Réglages.")
     );
     const grade = (ok) => {
-      fill(result, h("p", { class: `speak-verdict ${ok ? "ok" : "ko"}` }, ok ? "Noté : bien prononcé." : "Noté : à retravailler."), compareBtns());
+      fill(result, h("p", { class: `speak-verdict ${ok ? "ok" : "ko"}` }, ok ? "Noté : bien prononcé." : "Noté : à retravailler."), meaning(), compareBtns());
       onResult({ ok, score: ok ? 1 : 0, self: true });
     };
   }
@@ -120,6 +124,7 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
       h("p", { class: `speak-verdict ${cls}` }, verdict),
       h("p", { class: "speak-heard" }, h("span", { class: "small muted" }, "J'ai entendu : "), h("span", { lang: "es", class: "es" }, `« ${tr.text} »`)),
       item.kind === "phrase" ? h("p", { class: "speak-words", lang: "es" }, d.words.map((w) => h("span", { class: `sw ${w.ok ? "ok" : "ko"}`, title: w.h ? `entendu : ${w.h}` : "non entendu" }, w.t))) : null,
+      meaning(),
       cats.length
         ? h("div", { class: "speak-tips" }, cats.map((c) => {
             const t = TIPS[c];
@@ -152,7 +157,7 @@ export function renderSpeak(item, { C, lessonTitle = () => "", onResult = () => 
     wrap,
     h("p", { class: "item-context" }, item.kind === "mot" ? "Écoute, puis répète le mot :" : "Écoute, puis répète la phrase :"),
     targetView,
-    item.fr ? h("p", { class: "small muted" }, item.fr) : null,
+    before,
     h("div", { class: "speak-listen" },
       h("button", { class: "btn secondary", type: "button", onclick: () => listen() }, icon("speaker"), " Écouter"),
       h("button", { class: "btn ghost", type: "button", onclick: () => listen(0.75) }, "Plus lentement")

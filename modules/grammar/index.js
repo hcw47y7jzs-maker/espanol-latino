@@ -1,12 +1,13 @@
 // Module Grammaire : leçons par niveau, points révisés, entraînement et tests.
 
-import { h, es, icon, topbar, segmented, toast, fmtDate, fill } from "../../core/ui.js";
+import { h, es, icon, topbar, segmented, toast, fmtDate, fill, trSub } from "../../core/ui.js";
+import { translator } from "../../core/translate.js";
 import { render as md } from "../../core/md.js";
 import { go, refresh, current } from "../../core/router.js";
 import { shuffle } from "../../core/check.js";
 import * as EX from "../../core/exercise.js";
 
-let C, M, D; // contexte, description du module, données (points + exercices)
+let C, M, D, T; // contexte, description du module, données (points + exercices)
 let session = null;
 const SESSION = "/grammar/serie/en-cours";
 
@@ -22,6 +23,7 @@ const reviewed = () => C.store.get(K.reviewed(), {});
 const byId = () => Object.fromEntries(D.points.map((p) => [p.id, p]));
 
 async function data() {
+  T ||= await translator(C);
   if (!D) D = await C.loadJSON(C.pack.grammar.data);
   return D;
 }
@@ -164,7 +166,7 @@ function poolFor({ scope, point, level }) {
   if (scope === "point") pids = [point];
   else if (scope === "level") pids = D.points.filter((p) => p.level === level).map((p) => p.id);
   else pids = Object.keys(rev).filter((k) => D.ex[k]);
-  return pids.flatMap((pid) => D.ex[pid].map((it) => ({ ...it, pid })));
+  return pids.flatMap((pid) => D.ex[pid].map((it) => ({ ...it, tr: T.grammar(it), pid })));
 }
 
 function practiceTab() {
@@ -282,7 +284,7 @@ function sessionView() {
         if (test) { S.index++; return setTimeout(next, 150); }
         const last = S.index + 1 >= S.items.length;
         const btn = h("button", { class: "btn", type: "button", onclick: () => { S.index++; next(); } }, last ? "Voir le bilan" : "Question suivante");
-        fill(out, EX.feedback(item, res, (t) => C.audio.speak(t)), h("div", { class: "actions" }, btn));
+        fill(out, EX.feedback(item, res, (t) => C.audio.speak(t), answer), h("div", { class: "actions" }, btn));
         setTimeout(() => btn.focus({ preventScroll: true }), 60);
       },
     });
@@ -317,6 +319,7 @@ function sessionView() {
               { class: "row-text" },
               h("span", { class: "row-title" }, r.item.t === "V" ? h("span", { html: r.item.q }) : es(r.item.full || r.item.a?.[0] || r.item.q)),
               h("span", { class: "row-sub" }, r.res.ok ? "Juste : " : "Ta réponse : ", es(answerText(r)), r.res.ok ? null : [" ; attendu : ", es(r.res.correct)]),
+              trSub(r.item.tr),
               !r.res.ok && r.res.html ? h("div", { class: "feedback-text small", html: r.res.html }) : null
             )
           )

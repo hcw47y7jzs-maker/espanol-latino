@@ -1,4 +1,10 @@
 {
+"Ta réponse voulait dire : ": "Tu respuesta quería decir: ",
+"Nom masculin.": "Sustantivo masculino.",
+"Nom féminin.": "Sustantivo femenino.",
+"Traduction en français…": "Traduciendo al español…",
+"Traduire mon texte en français": "Traducir mi texto al español",
+"Ajoute ta clé Groq dans les Réglages pour une correction détaillée et la traduction de ton texte en français.": "Agregá tu clave de Groq en Ajustes para una corrección detallada y la traducción de tu texto al español.",
 "Ajoute ta clé Groq dans les Réglages pour activer la correction.": "Agregá tu clave de Groq en Ajustes para activar la corrección.",
 "Pas de connexion : la correction par l'IA a besoin d'internet.": "Sin conexión: la corrección con IA necesita internet.",
 "La clé Groq est refusée. Vérifie-la dans les Réglages.": "Groq rechazó la clave. Revisala en Ajustes.",

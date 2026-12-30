@@ -8,7 +8,7 @@ import datetime, json, pathlib, sys
 # « python3 tools/release.py frances » prépare l'app de français (dossier frances/), sans toucher à l'autre.
 REPO = pathlib.Path(__file__).resolve().parent.parent
 ROOT = REPO / sys.argv[1] if len(sys.argv) > 1 else REPO
-SKIP_DIRS = {".git", ".github", "tools", "tests", "source", "src", "vocab_src", "expr_src", "practica_src", "cards_src", "pron_src", "node_modules", "i18n", "frances"}
+SKIP_DIRS = {".git", ".github", "tools", "tests", "source", "src", "vocab_src", "expr_src", "practica_src", "cards_src", "pron_src", "tr_src", "node_modules", "i18n", "frances"}
 SKIP_FILES = {"package.json", "README.md", ".gitignore", "sw.js", ".nojekyll"}
 
 files = ["./"]

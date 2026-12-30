@@ -286,6 +286,7 @@
   "origin": "Argentine",
   "credit": "Voix Daniela (Piper, données OpenSLR 61, licence CC BY-SA 4.0)"
  },
+ "translations": "translations.json",
  "grammar": {
   "data": "grammar/grammar.json"
  },

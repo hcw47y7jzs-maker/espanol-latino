@@ -1,11 +1,12 @@
 // Chemin du module Prononciation : quatre étapes par son, puis une banque de mots par niveau.
 
 import { createPronEngine } from "./engine.js";
+import { translator } from "../../core/translate.js";
 import { LEVELS, weave } from "../../core/journey/util.js";
 
 export async function createPath(C) {
   const D = await C.loadJSON(C.pack.pronunciation.data);
-  const E = createPronEngine(D);
+  const E = createPronEngine(D, await translator(C));
   const cards = (await C.loadJSON(C.pack.cards.data)).pron;
   const cfg = C.pack.journey.pronunciation;
   const statsKey = C.key("pron/stats");

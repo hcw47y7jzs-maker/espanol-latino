@@ -2,11 +2,13 @@
 
 import { createVerbEngine } from "./engine.js";
 import { shuffle, pick, answers } from "../../core/check.js";
+import { translator } from "../../core/translate.js";
 import { LEVELS, chunk, match, weakIds } from "../../core/journey/util.js";
 
 export async function createPath(C) {
   const data = await C.loadJSON(C.pack.verbs.data);
-  const E = createVerbEngine({ pack: C.pack, data, lang: C.lang });
+  const T = await translator(C);
+  const E = createVerbEngine({ pack: C.pack, data, lang: C.lang, tr: T });
   const cards = (await C.loadJSON(C.pack.cards.data)).verbs;
   const cfg = C.pack.journey.verbs;
   const statsKey = C.key("verbs/stats");
@@ -43,8 +45,8 @@ export async function createPath(C) {
   }
 
   const slotsOf = (v, t) => E.slots(v, t, C.prefs());
-  const withPerson = (slot) => (slot.label.includes("/") && slot.key !== "vos" ? pick(subject[slot.key]) : slot.label.split(" / ")[0]);
-  const gap = (who, slot) => E.join(who, "___", form(slot.form));
+  const withPerson = (slot) => slot.none ? "" : (slot.label.includes("/") && slot.key !== "vos" ? pick(subject[slot.key]) : slot.label.split(" / ")[0]);
+  const gap = (who, slot) => !who ? "___" : E.join(who, "___", form(slot.form));
   /** Phrase à compléter pour un verbe, un temps, une personne. */
   const polish = C.lang.polish || ((s) => s); // élisions entre mots (« qu'il »)
   function frame(v, tense, slot) {
@@ -54,18 +56,19 @@ export async function createPath(C) {
   function rawFrame(v, tense, slot) {
     const who = withPerson(slot);
     if (tense === "imperativo") return { q: `¡___ (${v.inf}), por favor!`, ctx: `Tu parles ${C.pack.persons.imperativeAddressees[slot.key]}.` };
-    if (cfg.auxFrames[tense]) return { who, q: `${pick(cfg.auxFrames[tense])} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
-    return { who, q: `${cap(pick(E.tenseById[tense].markers))} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    const marker = pick(cfg.auxFrames[tense] || E.tenseById[tense].markers);
+    if (cfg.auxFrames[tense]) return { who, marker, q: `${marker} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
+    return { who, marker, q: `${cap(marker)} ${gap(who, slot)} (${v.inf}).`, ctx: E.tenseById[tense].fr };
   }
   const form = (f) => f.split("|")[0];
-  const say = (tense, slot) => (tense === "imperativo" ? form(slot.form) : E.join(slot.label === "vos" ? C.pack.persons.speech.vos : (C.lang.agree && slot.who) || C.pack.persons.speech[slot.key], form(slot.form), form(slot.form)));
+  const say = (tense, slot) => (tense === "imperativo" || slot.none ? form(slot.form) : E.join(slot.label === "vos" ? C.pack.persons.speech.vos : (C.lang.agree && slot.who) || C.pack.persons.speech[slot.key], form(slot.form), form(slot.form)));
   const common = (v, tense, slot) => ({ rec: [statsKey, `${v.inf}|${tense}`], full: say(tense, slot), sayText: form(slot.form) });
 
   function typed(v, tense, slot) {
     const f = frame(v, tense, slot);
     slot = f.slot;
     const it = { verb: v, tense, i: slot.i, who: f.who };
-    return { t: "T", q: f.q, fr: f.ctx, a: answers(slot.form), grade: (ans) => E.check(it, ans), ...common(v, tense, slot) };
+    return { t: "T", q: f.q, fr: f.ctx, a: answers(slot.form), grade: (ans) => E.check(it, ans), tr: T.verb(v.inf, tense, slot.key, f.who, f.marker), ...common(v, tense, slot) };
   }
   function choose(v, tense, slot) {
     const f = frame(v, tense, slot);
@@ -81,7 +84,7 @@ export async function createPath(C) {
     const o = shuffle([form(slot.form), ...new Set([...same, ...pool])].slice(0, 4));
     if (o.length < 3) return typed(v, tense, slot);
     const c = o.indexOf(form(slot.form));
-    return { t: "Q", q: f.q, fr: f.ctx, o, oLang: "es", c, why: "", explain: (ans) => E.check({ verb: v, tense, i: slot.i, who: f.who }, o[ans]).html, ...common(v, tense, slot) };
+    return { t: "Q", q: f.q, fr: f.ctx, o, oLang: "es", c, why: "", explain: (ans) => E.check({ verb: v, tense, i: slot.i, who: f.who }, o[ans]).html, tr: T.verb(v.inf, tense, slot.key, f.who, f.marker), ...common(v, tense, slot) };
   }
   /** « Qui parle ? » : reconnaître la personne à la terminaison. */
   function who(v, tense, slot) {
@@ -90,7 +93,7 @@ export async function createPath(C) {
     const label = (j) => (tense === "imperativo" ? C.pack.persons.imperativeLabels : C.pack.persons.labels)[C.pack.persons.order[j]];
     const o = shuffle([label(slot.i), ...shuffle(others).slice(0, 3).map((y) => label(y.j))]);
     if (o.length < 3) return null;
-    return { t: "Q", q: form(slot.form), say: form(slot.form), fr: tense === "imperativo" ? "À qui donne-t-on cet ordre ?" : "Qui fait l'action ?", o, oLang: "es", c: o.indexOf(label(slot.i)), why: `<p><i lang="es">${form(slot.form)}</i> : ${shortFr(v)}, forme de <i lang="es">${label(slot.i)}</i>.</p>`, ...common(v, tense, slot) };
+    return { t: "Q", q: form(slot.form), say: form(slot.form), fr: tense === "imperativo" ? "À qui donne-t-on cet ordre ?" : "Qui fait l'action ?", o, oLang: "es", c: o.indexOf(label(slot.i)), why: `<p><i lang="es">${form(slot.form)}</i> : ${shortFr(v)}, forme de <i lang="es">${label(slot.i)}</i>.</p>`, tr: T.verbForm(v.inf, tense, slot.key), ...common(v, tense, slot) };
   }
 
   function items(step) {

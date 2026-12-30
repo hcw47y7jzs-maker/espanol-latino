@@ -1,0 +1,110 @@
+a1-genero:18 | el día : le jour
+a1-genero:19 | la foto : la photo
+a1-genero:20 | el estudiante : l'étudiant ; la estudiante : l'étudiante
+a1-articulos:16 | el agua : l'eau
+a1-articulos:17 | Viajo a El Salvador : je voyage au Salvador
+a1-articulos:18 | otro día : un autre jour
+a1-adjetivos:15 | un viejo amigo : un vieil ami, un ami de longue date
+a1-adjetivos:16 | una chica feliz : une fille heureuse
+a1-ser-estar:18 | está muerto : il est mort
+a1-ser-estar:19 | El concierto es en el teatro : le concert a lieu au théâtre
+a1-hay:15 | hay muchos problemas : il y a beaucoup de problèmes
+a1-hay:16 | había muchas personas : il y avait beaucoup de gens
+a1-hay:17 | El banco está en esta calle : la banque est dans cette rue
+a1-preguntas:16 | No veo nada : je ne vois rien
+a1-preguntas:17 | No sé dónde vive : je ne sais pas où il habite
+a1-posesivos:14 | mis : mes
+a1-posesivos:15 | su casa : sa maison, leur maison, votre maison
+a1-posesivos:16 | atrás mío : derrière moi
+a1-demostrativos:13 | esto : ceci, ça
+a1-demostrativos:14 | Quiero este, no ese : je veux celui-ci, pas celui-là
+a1-demostrativos:15 | acá, aquí : ici
+a1-gustar:15 | Me gusta el chocolate : j'aime le chocolat
+a1-gustar:16 | A mi mamá le gusta cantar : ma mère aime chanter
+a2-od:14 | lo vi : je l'ai vu
+a2-od:15 | Lo vi a Juan : j'ai vu Juan
+a2-od:16 | No lo sé : je ne le sais pas
+a2-oi:13 | Se lo di : je le lui ai donné
+a2-oi:14 | Le escribí a mi hermana : j'ai écrit à ma sœur
+a2-oi:15 | Se los dije : je le leur ai dit
+a2-posicion:14 | Lo estoy leyendo, estoy leyéndolo : je suis en train de le lire
+a2-posicion:15 | Dígame : dites-moi ; decime : dis-moi
+a2-reflexivos:15 | ir : aller ; irse : s'en aller
+a2-reflexivos:16 | Fijate : regarde, fais attention
+a2-a-personal:15 | Voy a Salta : je vais à Salta
+a2-a-personal:16 | Busco mis llaves : je cherche mes clés
+a2-comparativos:15 | mejor que : meilleur que
+a2-comparativos:16 | re lindo : très beau, super joli
+a2-comparativos:17 | No tengo más que diez pesos : je n'ai que dix pesos
+a2-perifrasis:12 | Hay que : il faut
+a2-perifrasis:13 | Acabo de comer : je viens de manger
+a2-indefinidos:15 | No tengo ningún amigo : je n'ai aucun ami
+a2-indefinidos:16 | No me gustó nada : ça ne m'a pas plu du tout
+a2-por-para:16 | Gracias por tu ayuda : merci pour ton aide
+a2-por-para:17 | Te llamo a la noche : je t'appelle ce soir
+a2-preposiciones:15 | Vivo en Salta : j'habite à Salta
+a2-preposiciones:16 | Entré a la casa : je suis entré dans la maison
+b1-subj-forma:15 | yo : je
+b1-subj-forma:16 | haya : qu'il y ait, qu'il ait
+b1-subj-deseo:17 | Quiero ir : je veux y aller
+b1-subj-deseo:18 | Me dijo que viniera : il m'a dit de venir
+b1-subj-emocion:16 | Me alegra que estés acá : je suis content que tu sois là
+b1-subj-emocion:17 | Es cierto que : c'est vrai que
+b1-subj-duda:16 | A lo mejor : peut-être
+b1-subj-duda:17 | Capaz que llueve : peut-être qu'il va pleuvoir
+b1-subj-tiempo:16 | Cuando llegues, avisame : quand tu arriveras, préviens-moi
+b1-subj-tiempo:17 | Cuando llueve, me quedo en casa : quand il pleut, je reste à la maison
+b1-relativos:15 | el amigo con el que viajé : l'ami avec qui j'ai voyagé
+b1-relativos:16 | lo que : ce que, ce qui
+b1-ser-estar-2:17 | Soy aburrido : je suis ennuyeux ; estoy aburrido : je m'ennuie
+b1-ser-estar-2:18 | ¡Qué linda estás! : que tu es belle !
+b1-perfecto:14 | Hoy me levanté temprano : aujourd'hui, je me suis levé tôt
+b1-perfecto:15 | he comido, comí : j'ai mangé
+b1-perfecto:16 | Las he visto : je les ai vues
+b1-estilo-indirecto:12 | Me dijo que es de Salta : il m'a dit qu'il est de Salta
+b1-estilo-indirecto:13 | dónde : où
+b1-se-impersonal:13 | Se venden departamentos : appartements à vendre
+b1-se-impersonal:14 | Dicen que : on dit que
+b2-subj-imperfecto:15 | hablaron, que yo hablara : ils ont parlé, que je parle (au passé)
+b2-subj-imperfecto:16 | hablara, hablase : que je parle (au passé)
+b2-condicionales:15 | Si tuviera tiempo, iría : si j'avais le temps, j'irais
+b2-condicionales:16 | Si me hubieras avisado, te hubiera esperado : si tu m'avais prévenu, je t'aurais attendu
+b2-subj-relativo:15 | Busco un hotel que tenga pileta : je cherche un hôtel avec piscine
+b2-subj-relativo:16 | No hay nadie que sepa : il n'y a personne qui sache
+b2-concesivas:13 | Aunque llueve : bien qu'il pleuve
+b2-concesivas:14 | Aunque : bien que, même si
+b2-perifrasis:14 | Sigo trabajando : je continue à travailler
+b2-perifrasis:15 | Está por llover : il va bientôt pleuvoir
+b2-cambio:13 | Se volvió loco : il est devenu fou
+b2-cambio:14 | Se hizo médico : il est devenu médecin
+b2-pasiva:12 | fue construido : il a été construit
+b2-pasiva:13 | La puerta está cerrada : la porte est fermée
+b2-se-involuntario:12 | Se me rompió el vaso : j'ai cassé le verre sans le vouloir
+b2-se-involuntario:13 | Se me olvidó la llave : j'ai oublié la clé
+b2-regimen:15 | Pienso en vos : je pense à toi
+b2-regimen:16 | Me acuerdo (de) que : je me souviens que
+b2-por-para-2:15 | Por las dudas : au cas où
+b2-por-para-2:16 | Para ser francés, habla bien : pour un Français, il parle bien
+c1-concordancia:13 | Me pidió que lo llame mañana : il m'a demandé de l'appeler demain
+c1-concordancia:14 | No creí que viniera : je n'ai pas cru qu'il viendrait
+c1-subj-avanzado:14 | Como llueva, no vamos : s'il pleut, on n'y va pas
+c1-subj-avanzado:15 | El hecho de que : le fait que
+c1-lo:13 | Lo bueno de la vida : ce qu'il y a de bon dans la vie
+c1-lo:14 | En lo de Juan : chez Juan
+c1-duplicacion:12 | El libro lo compré ayer : le livre, je l'ai acheté hier
+c1-duplicacion:13 | Lo vi a Juan : j'ai vu Juan
+c1-gerundio:12 | Una caja con libros : une caisse de livres
+c1-gerundio:13 | Agua hirviendo : de l'eau bouillante
+c1-conectores:14 | No es rojo, sino azul : il n'est pas rouge, mais bleu
+c1-conectores:15 | O sea : c'est-à-dire, enfin
+c2-modo-matices:13 | Siento que no puedas venir : je regrette que tu ne puisses pas venir
+c2-modo-matices:14 | Dice que vengas : il te dit de venir ; dice que venís : il dit que tu viens
+c2-conjetura:12 | Estará en casa : il doit être chez lui
+c2-conjetura:13 | si alguien hiciere : si quelqu'un faisait
+c2-sufijos:12 | un cafecito : un petit café
+c2-sufijos:13 | Un golazo : un but magnifique
+c2-variacion:10 | ustedes, vosotros : vous
+c2-variacion:11 | la dije : je lui ai dit (à elle), usage d'Espagne
+c2-variacion:12 | vos sabés, vos sabís : tu sais
+c2-errores:15 | Pienso que : je pense que
+c2-errores:16 | Hubo problemas : il y a eu des problèmes

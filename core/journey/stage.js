@@ -1,7 +1,7 @@
 // Une étape : cartes, mots, dialogues et questions s'enchaînent. Une question ratée revient à la fin.
 
-import { h, fill } from "../ui.js";
-import { check } from "../exercise.js";
+import { h, fill, trLine } from "../ui.js";
+import { check, chosenTr } from "../exercise.js";
 import { shuffle } from "../check.js";
 import { svg } from "./icons.js";
 import { inline, marked, esc } from "./util.js";
@@ -115,6 +115,7 @@ export function stage({ C, M, items, test = false, engine, onEnd, onQuit, lesson
       h("h2", {}, h("span", { lang: res.ok ? "es" : "fr" }, res.ok ? BRAVO[run.done % BRAVO.length] : res.accentOnly ? "Presque" : "Pas encore"), g ? h("span", {}, `+${g}`) : null),
       h("div", { class: "j-fb-body" },
         shown && (!res.ok || it.t !== "Q" || it.full) ? h("p", { class: "j-right", lang: it.oLang === "fr" && !it.full ? "fr" : it.lang === "fr" && !it.full ? "fr" : "es" }, shown, sound ? sayBtn(sound, "sm") : null) : null,
+        trLine(it.tr, res.chosen),
         h("div", { html: body }),
         retry ? h("p", { class: "j-soft" }, "La question reviendra à la fin.") : null),
       b,
@@ -135,6 +136,7 @@ export function stage({ C, M, items, test = false, engine, onEnd, onQuit, lesson
 
   const grade = (it, ans) => {
     const res = it.grade ? it.grade(ans) : check(it, ans, { lessonLink: it.lessonLink || "" });
+    res.chosen = chosenTr(it, res, ans);
     if (!res.ok && it.explain) res.html = it.explain(Number(ans));
     if (res.ok && it.t !== "T" && it.t !== "W" && it.t !== "O" && it.why && !res.html) res.html = it.t === "Q" && it.full ? "" : it.why.startsWith("<") ? it.why : `<p>${it.why}</p>`;
     return res;
